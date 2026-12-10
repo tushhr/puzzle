@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Puzzle variant examples</title>
+  <meta name="description"
+    content="Example puzzles for logic puzzle variants: rules, puzzle and solution images, and penpa links.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preload" href="data/site.json" as="fetch" crossorigin>
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'><rect width='9' height='9' rx='1.5' fill='%231a1a1a'/><path d='M3 0v9M6 0v9M0 3h9M0 6h9' stroke='%23fff' stroke-width='.4'/></svg>">
+  <script>
+    // theme before first paint: saved choice, else the system setting
+    (function () { var t = localStorage.getItem('theme'); if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; document.documentElement.dataset.theme = t })();
+  </script>
+  <style>
+    :root {
+      --ink: #1a1a1a;
+      --mute: #6b6b6b;
+      --line: #e4e4e2;
+      --bg: #fff;
+      --card: #fff;
+      --soft: #f5f5f3;
+      --img-filter: none;
+      --shadow: rgba(0, 0, 0, .08)
+    }
+
+    [data-theme=dark] {
+      --ink: #ececea;
+      --mute: #9a9a96;
+      --line: #2e2e2c;
+      --bg: #141414;
+      --card: #1b1b1a;
+      --soft: #232322;
+      --img-filter: invert(.92) hue-rotate(180deg);
+      --shadow: rgba(0, 0, 0, .5)
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      background: var(--bg)
+    }
+
+    body {
+      margin: 0;
+      font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--bg)
+    }
+
+    button,
+    input {
+      font: inherit;
+      color: inherit
+    }
+
+    button {
+      cursor: pointer
+    }
+
+    svg.i {
+      width: 16px;
+      height: 16px;
+      flex: none;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    header {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 28px 24px 8px
+    }
+
+    .head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px
+    }
+
+    h1 {
+      font-size: 22px;
+      margin: 0;
+      font-weight: 650;
+      letter-spacing: -.01em
+    }
+
+    .sub {
+      color: var(--mute)
+    }
+
+    .bar {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin: 18px 0 10px
+    }
+
+    .search {
+      flex: 1;
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 9px 12px;
+      outline: none;
+      background: var(--card)
+    }
+
+    .search:focus {
+      border-color: var(--ink)
+    }
+
+    .seg {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      flex: none;
+      background: var(--card)
+    }
+
+    .seg button {
+      border: 0;
+      background: none;
+      padding: 8px 13px;
+      font-size: 13px
+    }
+
+    .seg button.on {
+      background: var(--ink);
+      color: var(--bg)
+    }
+
+    .seg button:disabled {
+      opacity: .35;
+      cursor: default
+    }
+
+    .chips {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap
+    }
+
+    .chip {
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 2px 11px;
+      font-size: 12px;
+      background: var(--card)
+    }
+
+    .chip.on {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink)
+    }
+
+    .clear {
+      border: 0;
+      background: none;
+      color: var(--mute);
+      font-size: 12px;
+      text-decoration: underline
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card);
+      color: var(--mute);
+      flex: none
+    }
+
+    .icon-btn:hover,
+    .link-btn:hover {
+      color: var(--ink);
+      border-color: var(--ink)
+    }
+
+    .head-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex: none
+    }
+
+    .link-btn {
+      display: inline-flex;
+      align-items: center;
+      height: 32px;
+      padding: 0 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card);
+      color: var(--mute);
+      font-size: 13px;
+      text-decoration: none;
+      white-space: nowrap
+    }
+
+    .icon-btn.sm {
+      width: 26px;
+      height: 26px;
+      border-color: transparent;
+      background: none
+    }
+
+    .icon-btn.sm:hover {
+      border-color: var(--line)
+    }
+
+    .icon-btn.sm svg.i {
+      width: 14px;
+      height: 14px
+    }
+
+    /* every card is the same size: square image box + two-line title box */
+    .gallery {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 14px 24px 64px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+      gap: 20px 18px
+    }
+
+    .card {
+      display: block;
+      min-width: 0;
+      border: 0;
+      background: none;
+      padding: 0;
+      text-align: left;
+      content-visibility: auto;
+      contain-intrinsic-size: auto 240px
+    }
+
+    .thumb {
+      aspect-ratio: 1;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px;
+      background: var(--card);
+      transition: border-color .15s
+    }
+
+    .thumb img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: var(--img-filter)
+    }
+
+    .card:hover .thumb,
+    .card:focus-visible .thumb {
+      border-color: var(--ink)
+    }
+
+    .card:focus-visible {
+      outline: none
+    }
+
+    .card .n {
+      margin-top: 8px;
+      font-size: 13px;
+      font-weight: 550;
+      line-height: 1.3;
+      height: 2.6em;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical
+    }
+
+    .empty {
+      grid-column: 1/-1;
+      color: var(--mute);
+      padding: 40px 0;
+      text-align: center
+    }
+
+    /* footer: one line, items spaced by gap, no separator characters */
+    footer {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px 32px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      font-size: 13px;
+      color: var(--mute)
+    }
+
+    footer nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 20px
+    }
+
+    footer a,
+    .about a {
+      color: inherit
+    }
+
+    footer a:hover {
+      color: var(--ink)
+    }
+
+    .about h2 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 650;
+      letter-spacing: -.01em
+    }
+
+    .about p,
+    .about ul {
+      margin: 6px 0 0;
+      line-height: 1.6
+    }
+
+    .about ul {
+      padding-left: 18px
+    }
+
+    .about li+li {
+      margin-top: 4px
+    }
+
+    /* detail drawer */
+    .scrim {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, .25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s;
+      z-index: 50
+    }
+
+    .scrim.open {
+      opacity: 1;
+      pointer-events: auto
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 100%;
+      width: min(480px, 100vw);
+      background: var(--bg);
+      border-left: 1px solid var(--line);
+      box-shadow: -20px 0 40px var(--shadow);
+      transform: translateX(100%);
+      transition: transform .2s ease;
+      z-index: 60;
+      overflow: auto;
+      padding: 22px 24px 32px;
+      visibility: hidden
+    }
+
+    .drawer.open {
+      transform: none;
+      visibility: visible
+    }
+
+    .drawer .top {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 4px
+    }
+
+    .titlerow {
+      display: flex;
+      align-items: center;
+      gap: 4px
+    }
+
+    .titlerow h2 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 650;
+      letter-spacing: -.01em;
+      line-height: 1.25
+    }
+
+    .label {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      margin: 16px 0 2px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--mute)
+    }
+
+    .rules {
+      margin: 0;
+      line-height: 1.6
+    }
+
+    .tags {
+      margin: 8px 0 0;
+      font-size: 13px;
+      color: var(--mute)
+    }
+
+    .img {
+      position: relative;
+      aspect-ratio: 1;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px;
+      margin: 18px 0 10px;
+      background: var(--card)
+    }
+
+    .img img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: var(--img-filter)
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap
+    }
+
+    .btn {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      border: 1px solid var(--line);
+      background: var(--card);
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 13px;
+      text-decoration: none;
+      color: var(--ink)
+    }
+
+    .btn:hover {
+      border-color: var(--ink)
+    }
+
+    .btn.dark {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink)
+    }
+
+    .solve {
+      margin-top: 22px;
+      display: flex;
+      gap: 8px
+    }
+
+    .solve .btn {
+      justify-content: center;
+      padding: 10px 14px
+    }
+
+    .solve .btn.dark {
+      flex: 1
+    }
+
+    .note {
+      margin: 8px 0 0;
+      text-align: center;
+      font-size: 12px;
+      color: var(--mute)
+    }
+
+    .menu {
+      position: relative
+    }
+
+    .pop {
+      display: none;
+      position: absolute;
+      right: 0;
+      bottom: 110%;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: 0 8px 24px var(--shadow);
+      padding: 4px;
+      z-index: 5;
+      min-width: 170px
+    }
+
+    .menu.open .pop {
+      display: block
+    }
+
+    .pop a,
+    .pop button {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 7px 10px;
+      border: 0;
+      background: none;
+      font-size: 13px;
+      color: var(--ink);
+      text-decoration: none;
+      border-radius: 5px
+    }
+
+    .pop a:hover,
+    .pop button:hover {
+      background: var(--soft)
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translate(-50%, 20px);
+      background: var(--ink);
+      color: var(--bg);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      opacity: 0;
+      transition: .2s;
+      pointer-events: none;
+      z-index: 70
+    }
+
+    .toast.on {
+      opacity: 1;
+      transform: translate(-50%, 0)
+    }
+
+    @media (max-width:560px) {
+      body {
+        -webkit-text-size-adjust: 100%
+      }
+
+      .bar {
+        flex-wrap: wrap
+      }
+
+      /* 16px stops iOS zooming in on focus */
+      .search {
+        flex-basis: 100%;
+        font-size: 16px;
+        padding: 10px 12px
+      }
+
+      .seg button {
+        padding: 9px 16px
+      }
+
+      /* tags: one swipeable row instead of four wrapped rows */
+      .chips {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        margin: 0 -16px;
+        padding: 0 16px 2px;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch
+      }
+
+      .chips::-webkit-scrollbar {
+        display: none
+      }
+
+      .chip {
+        flex: none;
+        padding: 5px 13px;
+        font-size: 13px
+      }
+
+      .clear {
+        flex: none
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px 12px;
+        padding: 12px 16px 48px
+      }
+
+      .thumb {
+        padding: 6px
+      }
+
+      header {
+        padding: max(20px, env(safe-area-inset-top)) 16px 4px
+      }
+
+      footer {
+        padding: 16px 16px max(28px, env(safe-area-inset-bottom));
+        flex-direction: column
+      }
+
+      /* drawer becomes a full-screen sheet */
+      .drawer {
+        width: 100%;
+        border-left: 0;
+        box-shadow: none;
+        padding: 12px 16px max(28px, env(safe-area-inset-bottom));
+        overscroll-behavior: contain
+      }
+
+      .drawer .top {
+        position: sticky;
+        top: 0;
+        margin: -12px -16px 4px;
+        padding: 10px 12px;
+        background: var(--bg);
+        z-index: 2
+      }
+
+      .icon-btn {
+        width: 40px;
+        height: 40px
+      }
+
+      .link-btn {
+        height: 40px
+      }
+
+      .icon-btn.sm {
+        width: 34px;
+        height: 34px
+      }
+
+      .img {
+        padding: 8px;
+        margin: 14px 0 10px
+      }
+
+      .row>.seg {
+        flex: 1
+      }
+
+      .row>.seg button {
+        flex: 1
+      }
+
+      .btn {
+        padding: 9px 12px
+      }
+
+      .solve .btn {
+        padding: 12px 14px
+      }
+    }
+
+    /* no sticky hover outlines after a tap on touch screens */
+    @media (hover:none) {
+      .card:hover .thumb {
+        border-color: var(--line)
+      }
+
+      .icon-btn:hover {
+        color: var(--mute);
+        border-color: var(--line)
+      }
+
+      .icon-btn.sm:hover {
+        border-color: transparent
+      }
+
+      .btn:hover {
+        border-color: var(--line)
+      }
+
+      .btn.dark:hover {
+        border-color: var(--ink)
+      }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      * {
+        transition: none !important
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="9" y="9" width="12" height="12" rx="2" />
+      <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M5 12l5 5L20 7" />
+    </symbol>
+    <symbol id="i-x" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18" />
+    </symbol>
+    <symbol id="i-down" viewBox="0 0 24 24">
+      <path d="M12 4v12m-5-5l5 5 5-5M5 20h14" />
+    </symbol>
+    <symbol id="i-img" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <circle cx="9" cy="9" r="2" />
+      <path d="M21 15l-5-5L5 21" />
+    </symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24">
+      <path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z" />
+    </symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+    </symbol>
+  </svg>
+
+  <header>
+    <div class="head">
+      <div>
+        <h1>Puzzle variant examples</h1>
+        <div class="sub">rules, puzzle &amp; solution images</div>
+      </div>
+      <div class="head-actions">
+        <a class="link-btn" href="https://tushhr.github.io/sudoku">Sudoku
+          variants →</a>
+        <button class="icon-btn" id="theme" title="Toggle dark mode" aria-label="Toggle dark mode"><svg class="i">
+            <use href="#i-moon" />
+          </svg></button>
+      </div>
+    </div>
+    <div class="bar">
+      <input class="search" id="q" type="search" placeholder="Search variants or rules…" autocomplete="off">
+      <div class="seg" id="size"><button class="on" data-v="">All</button><button data-v="5x5">5×5</button><button
+          data-v="6x6">6×6</button></div>
+    </div>
+    <div class="chips" id="tags"></div>
+  </header>
+
+  <main class="gallery" id="gallery" aria-live="polite"></main>
+
+  <footer>
+    <span>Free to use with credit. Code under the MIT License.</span>
+    <nav aria-label="Project">
+      <a href="#credits" id="open-about">Credits and license</a>
+      <a href="https://tushhr.github.io/sudoku">Sudoku variants</a>
+      <a href="https://github.com/tushhr/puzzle/blob/main/CONTRIBUTING.md">Add a genre</a>
+      <a href="https://github.com/tushhr/puzzle">GitHub</a>
+    </nav>
+  </footer>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-title">
+    <div class="top"><button class="icon-btn" id="close" aria-label="Close"><svg class="i">
+          <use href="#i-x" />
+        </svg></button></div>
+    <div class="titlerow">
+      <h2 id="d-title"></h2>
+      <button class="icon-btn sm" data-copy="title" title="Copy name" aria-label="Copy name"><svg class="i">
+          <use href="#i-copy" />
+        </svg></button>
+    </div>
+    <div class="label">Rules <button class="icon-btn sm" data-copy="rules" title="Copy rules"
+        aria-label="Copy rules"><svg class="i">
+          <use href="#i-copy" />
+        </svg></button></div>
+    <p class="rules" id="d-rules"></p>
+    <p class="tags" id="d-tags"></p>
+    <div class="img"><img id="d-img" alt=""></div>
+    <div class="row">
+      <div class="seg" id="d-view"><button class="on" data-v="p">Puzzle</button><button data-v="q">Solution</button>
+      </div>
+      <div style="display:flex;gap:6px">
+        <button class="btn" id="d-copyimg" title="Copy the image shown, as PNG"><svg class="i">
+            <use href="#i-img" />
+          </svg>Copy image</button>
+        <div class="menu" id="d-menu">
+          <button class="btn" aria-label="Download" title="Download"><svg class="i">
+              <use href="#i-down" />
+            </svg></button>
+          <div class="pop">
+            <a id="d-svg" download>SVG (vector)</a>
+            <button data-scale="1">PNG</button>
+            <button data-scale="2">PNG 2× (hi-res)</button>
+            <button data-scale="4">PNG 4× (print)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="solve">
+      <a class="btn dark" id="d-link" target="_blank" rel="noopener">Solve in penpa <svg class="i">
+          <use href="#i-ext" />
+        </svg></a>
+      <button class="btn" data-copy="link" title="Copy penpa link"><svg class="i">
+          <use href="#i-copy" />
+        </svg>Copy link</button>
+    </div>
+    <p class="note">(contest mode - answer check is not enabled)</p>
+  </aside>
+  <aside class="drawer about" id="about" role="dialog" aria-modal="true" aria-labelledby="a-title">
+    <div class="top"><button class="icon-btn" id="a-close" aria-label="Close"><svg class="i">
+          <use href="#i-x" />
+        </svg></button></div>
+    <h2 id="a-title">Credits and license</h2>
+
+    <div class="label">Thanks</div>
+    <p>This project began as volunteer work for <a href="https://logicmastersindia.com">Logic Masters India</a>.
+      It grew into this page so the examples are easier to browse and anyone can add to them.</p>
+    <ul>
+      <li><a href="https://logicmastersindia.com">Logic Masters India</a> for the instruction booklets, puzzles and
+        penpa links this collection is built from.</li>
+      <li><a href="https://github.com/swaroopg92/penpa-edit">swaroopg92/penpa-edit</a>, the editor every puzzle and
+        image here is made with.</li>
+      <li>Everyone who has <a href="https://github.com/tushhr/puzzle/graphs/contributors">contributed an example</a>.
+      </li>
+    </ul>
+
+    <div class="label">License</div>
+    <p><strong>Puzzles, rules text and images:</strong> free to use, as long as you credit this repository
+      (<a href="https://github.com/tushhr/puzzle">github.com/tushhr/puzzle</a>).</p>
+    <p><strong>Code</strong> (the page and its build script): <a
+        href="https://github.com/tushhr/puzzle/blob/main/LICENSE">MIT License</a>.</p>
+  </aside>
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (async () => {
+      const $ = id => document.getElementById(id);
+      const { tags: TAGS, items: ALL } = await (await fetch('data/site.json')).json();
+      const S = { q: '', size: '', tags: new Set() };
+      let list = [], cur = null, view = 'p';
+
+      /* ---- theme ---- */
+      const themeBtn = $('theme');
+      const syncTheme = () => themeBtn.querySelector('use').setAttribute('href', document.documentElement.dataset.theme === 'dark' ? '#i-sun' : '#i-moon');
+      themeBtn.onclick = () => {
+        const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = t; localStorage.setItem('theme', t); syncTheme();
+      };
+      syncTheme();
+
+      /* ---- filters ---- */
+      $('tags').innerHTML = Object.keys(TAGS).map(t => `<button class="chip" data-t="${t}" title="${TAGS[t]}">${t}</button>`).join('')
+        + '<button class="clear" id="clear" hidden>clear</button>';
+      $('tags').onclick = e => {
+        const b = e.target.closest('button'); if (!b) return;
+        if (b.id === 'clear') { S.tags.clear(); $('tags').querySelectorAll('.chip').forEach(c => c.classList.remove('on')); }
+        else { const t = b.dataset.t; S.tags.has(t) ? S.tags.delete(t) : S.tags.add(t); b.classList.toggle('on'); }
+        $('clear').hidden = !S.tags.size; draw();
+      };
+      let qTimer; $('q').oninput = e => { clearTimeout(qTimer); qTimer = setTimeout(() => { S.q = e.target.value.trim().toLowerCase(); draw(); }, 80); };
+      $('size').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.size = b.dataset.v; $('size').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); draw(); };
+
+      const hay = new Map(ALL.map(p => [p, (p.v + ' ' + p.r + ' ' + p.t.join(' ')).toLowerCase()]));
+      const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+      function draw() {
+        list = ALL.filter(p => (!S.size || p.s === S.size) && (!S.q || hay.get(p).includes(S.q)) && [...S.tags].every(t => p.t.includes(t)));
+        $('gallery').innerHTML = list.length ? list.map((p, i) =>
+          `<button class="card" data-i="${i}"><div class="thumb"><img src="${p.p}" alt="" width="160" height="160" loading="${i < 12 ? 'eager' : 'lazy'}" decoding="async"></div><div class="n">${esc(p.v)}</div></button>`).join('')
+          : '<div class="empty">No variants match.</div>';
+      }
+      $('gallery').onclick = e => { const c = e.target.closest('.card'); if (c) open(list[c.dataset.i]); };
+
+      /* ---- drawer ---- */
+      const drawer = $('drawer'), scrim = $('scrim');
+      let lastFocus;
+      function open(p, push = true) {
+        cur = p; view = 'p';
+        $('d-title').textContent = p.v;
+        $('d-rules').textContent = p.r;
+        $('d-tags').textContent = p.t.join(', ');
+        $('d-link').href = p.l;
+        $('d-view').querySelector('[data-v=q]').disabled = !p.q;
+        setView('p');
+        if (!drawer.classList.contains('open')) lastFocus = document.activeElement;
+        drawer.classList.add('open'); scrim.classList.add('open'); drawer.scrollTop = 0;
+        $('close').focus({ preventScroll: true });
+        if (push) history.replaceState(null, '', '#' + encodeURIComponent(p.id));
+      }
+      function close() {
+        drawer.classList.remove('open'); about.classList.remove('open'); scrim.classList.remove('open'); $('d-menu').classList.remove('open');
+        history.replaceState(null, '', location.pathname + location.search);
+        lastFocus && lastFocus.focus({ preventScroll: true });
+      }
+      function setView(v) {
+        view = v;
+        const src = cur[v];
+        $('d-img').src = src;
+        $('d-img').alt = cur.v + (v === 'q' ? ' solution' : ' puzzle');
+        $('d-svg').href = src; $('d-svg').download = fileName('svg');
+        $('d-view').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
+      }
+      const fileName = ext => cur.id.replace('@', '_') + '-' + (view === 'q' ? 'solution' : 'puzzle') + '.' + ext;
+      $('d-view').onclick = e => { const b = e.target.closest('button'); if (b && !b.disabled) setView(b.dataset.v); };
+      $('close').onclick = close; scrim.onclick = close;
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && (drawer.classList.contains('open') || about.classList.contains('open'))) close(); });
+
+      /* ---- credits and license ---- */
+      const about = $('about');
+      function openAbout() {
+        lastFocus = document.activeElement;
+        about.classList.add('open'); scrim.classList.add('open'); about.scrollTop = 0;
+        $('a-close').focus({ preventScroll: true });
+        history.replaceState(null, '', '#credits');
+      }
+      $('open-about').onclick = e => { e.preventDefault(); openAbout(); };
+      $('a-close').onclick = close;
+
+      /* ---- copy & download ---- */
+      const toast = msg => { const t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('on'), 1400); };
+      const flash = btn => { const u = btn.querySelector('use'); if (!u) return; const h = u.getAttribute('href'); u.setAttribute('href', '#i-check'); setTimeout(() => u.setAttribute('href', h), 1200); };
+      drawer.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => {
+        const k = b.dataset.copy, text = k === 'title' ? cur.v : k === 'link' ? cur.l : cur.r;
+        try { await navigator.clipboard.writeText(text); flash(b); toast({ title: 'Name copied', link: 'Link copied', rules: 'Rules copied' }[k]); }
+        catch { toast('Copy failed'); }
+      });
+      async function toPng(src, scale) {     // rasterise the SVG on a white background
+        const svg = await (await fetch(src)).text();
+        const url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
+        const img = new Image(); img.src = url; await img.decode();
+        const c = document.createElement('canvas');
+        c.width = Math.round(img.width * scale); c.height = Math.round(img.height * scale);
+        const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        return new Promise(r => c.toBlob(r, 'image/png'));
+      }
+      $('d-copyimg').onclick = async function () {
+        try {
+          // Safari needs the ClipboardItem created right away, with the blob as a promise
+          await navigator.clipboard.write([new ClipboardItem({ 'image/png': toPng(cur[view], 2) })]);
+          flash(this); toast('Image copied');
+        } catch { toast('This browser can’t copy images - use download'); }
+      };
+      $('d-menu').querySelector('.btn').onclick = e => { e.stopPropagation(); $('d-menu').classList.toggle('open'); };
+      $('d-menu').querySelectorAll('[data-scale]').forEach(b => b.onclick = async () => {
+        const blob = await toPng(cur[view], +b.dataset.scale);
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = fileName('png'); a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      });
+      document.addEventListener('click', e => { if (!e.target.closest('#d-menu')) $('d-menu').classList.remove('open'); });
+
+      draw();
+      // deep link: index.html#<id> opens that example
+      const h = decodeURIComponent(location.hash.slice(1));
+      const hit = h && ALL.find(p => p.id === h);
+      if (hit) open(hit, false);
+      else if (h === 'credits') openAbout();
+    })();
+  </script>
+</body>
+
+</html>
