@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Nanro: Place a number into some cells so that all cells with numbers form one orthogonally connected area and no 2x2 region is entirely numbered. Each region must contain at least one numbered cell, and every number in the region must be equal to how many numbered cells the region contains. Two cells containing the same number may not share a region border. Non-Consecutive: Digits in adjacent cells must not be consecutive.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/89t-mtb-vx2",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRbT9tMEH33r6j2eR58v70BH/SF0tJQIWRFkRMMRDgxdZyCHIXfztnZNbZjo6r9VDnZnJw9OzO76zObn9u0zCjA44RkkoXHMV3++qb8NM/Vssqz+BMdbauHogQg+np2RndpvsmMxOK15tRIhC2Iv5aYvtaT10QIsqbGrv4e7+pZnEz3VP9oYdjCSbzDeBHvhO2JOBHHglwSvpiScHxJIKrFcUm4liSclvACSRy1SyJWuK0i4hheQyCVxQlvmoQBibQsi+fZBBusZNU6rDeYwLIzXmzzeIUNUO3w+B+PJo8ej+esOUUay/XJkiFtlOCFwJHGEVm+qTDO3PJRPGPch29rTQAcar6DZRxfx/G7GHECHSfoYsQMdMwA+kDrA9QQ6hqkPuzow0ZvAzsKh9DIQ2YMTaQ1UQeH0EdaH3Vw6AC7jG3TJNtUcfAL3MSxgZUe3DtGDOBmbYsRDxj3yLxHtoX7tnHw13z8Jzy6PPp8LYF86wwjcXAn78//wHj38ZqLTZHPNtvyLl1kImZ3EHPr7WqelT0qL4qnfLnu65b366LMRqckmd3ej+nnRXl7EP05zfMeobzeoxbLcpH3qapc9v7zm99jVmn10CPmaYXesHlYPvUjZeuqX0CV9ktMH9ODbKt2z3tDvAhDLIrVk8AtocFEso1EcX1J9WfVDppGQ/Ul+siXuJ7INqJajjRegkmyAU9beM3zEp0o0jKBLzQGvAFUBzM7V8y3OKmvSMg8x7xaQrEqfqFWXsb/Uekcu0lE5zzUzGZ7WzxutZa7x9HH5TptuRKqciUaKVfu4h+XG0336ibMP+rh3fb6d93yt9Z90W4rylHDgR7xHNhRb2l+YC/wAyPJhEMvgR2xE9hDR4EamgrkwFfgPrCWjHroLlnVocFkqoHHZKquzdC2GL0B",
   "answer_key": {
     "A": {

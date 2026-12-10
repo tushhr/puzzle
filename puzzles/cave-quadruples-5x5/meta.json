@@ -5,7 +5,7 @@
   "size": "5x5",
   "rules": "Cave: Shade some cells so that the shaded cells are all connected orthogonally by other shaded cells to the edge of the grid, and the remaining unshaded cells form one orthogonally connected area. Clues cannot be shaded, and represent the total number of unshaded cells that can be seen in a straight line vertically or horizontally, including itself. Quadruples: The digits at the intersection of four cells must be present in those four cells at least as many times as they appear in the intersections.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/6qw-ea8-jpq",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNb5tAEL3zK6o574Ev45ibk9a9pGlTu4oihKy1TWIU7HUXaCIs57dnZqDGa4jUHqIVo8fbYeftzj7y36XUiQhweBfCFg4ONwj4cXyfH7sZs7TIkvCTGJfFWmkEQnyfTMSDzPLEihz+2o6tCBwQ4OLjQPxaTV8jAOHE1r76Ge6reRjFB1H9auFFC6fhHuNNuAfXgzCCSxC+gABiAUOXiHFLOB6nuAEufqQCojzP95kcMBlwnj88yQs4r8lCCos6XPr+b+mhAKm1ep5PcasF6W8kDHomaim41DLVyyyZX4Nwj3K6NAvqoXuyUdKEhbkcZ3hMovI4fuZocxxwvOacLxzvOF5x9DkGnDOkg7asyPO41TSw0f+CsLHYQ8hVNs9L/SCXCYTcesHcttwsEm1QmVK7LN2aeenjVumkd4rIZPXYl79QenW2+rPMMoOor7JB1UdpUIVOjXdupsFsZLE2iIUs8OLn63RnrpRsC1NAIU2J8kmeVdu0ez5Y8AIWLNVmB9gPdM+IPDIKq1tRfcXreeIiUd2iSb6F1ZQ8UvuJ+s1JeHmw6Ud4x/OErmrSsRHfNBjhPcL2jhHzI4yqmQCqc8lfE4SN+oNaax30jkoXuJsITs6jnsnLlXoqm1yHLu34fbleK5dgLZdQj1zaxQfLHcWHuhP2f/2gTv8YH2TSl8ZtSvcaDukezyHb662G79gL+Y6RqGDXS8j22AnZc0ch1TUVkh1fIfeOtWjVc3eRqnODUamOx6jUqc3wt8XoDQ==",
   "answer_key": {
     "A": {

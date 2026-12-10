@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Maxi Loop: Draw a non-intersecting loop through the centers of all cells. A non-circled number in a region represents the number of cells occupied by the largest continuous loop segment within the region. Extra Regions: Each dotted cage forms a mini-region which has a circled number that represents the number of cells occupied by the largest continuous loop segment within the cage.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/hda-zl5-xtf",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVXLTuNIFN3nK1q1vguXH1Vl74CG3jD00GGEkBVFTjAQ4cS04wzIEfxD/0HPr82XcOrhxE7Coqc1cmKdc+qW69wq3+vl91VW5SRxBYo84rgCLzR/4elfe13N6iJPPtHRqn4oKwCir2dndJcVy3yQcjPXGw1S5jMyf85Gb83wLWWM+Giwbr4l62acpKNXav7aQrWFw2SN+0WyZr5gScqOGYXEBBsRi6QWjloBYRxhwldajvQC0AMzK3AsDDX798c/jiuvx6Vw/GfLzbOEY9I8yzAsdtN6ksSyqiqfx0PsQW1jjbdobwDTzkxCvrlfIUdqAnP/bO6euUfmfm5iTrEMDyXxCF587GAYE9c+NY4UcGwxjoVLbrGELlsd8TpPo3ewQrxq43HEynd6F/vAgcMBMPavnRu7uTomdjExJ99zc+MA2MZDI5/bGGjAETCSuzYpnuhjC/FuhdhO7plzAkGMJREIkrdEkoiQgSWChOqOKORsicKcDYkxB24NifACb4hCWNw+TSFMJ2VIjLANQbpCb8mWbEY4CBKzxCfpI2NLAhCXAlQQlxxUEOda+qiywDlACEbw5liiQFwKAAhziyK+Q3DsUjhvlmxGOIizIwXsiNaBgFHhXCMEpDUq4E20DoQg5bVGhQRxdqCS4s41VBC3KNSW4GBDc7wiSdPQo5BThNJI9WlgCzXEqyl1/Ahvu9T1PhikgTD9xl6/gdF10GDYsizGy1V1l01zlpi+REZbrOaTvOpJRVk+FbNFP252vyir/OCQFvPb+0Pxk7K63Xn6c1YUPcF22Z40nVXToi/V1azHTUPpKfOsfugJk6xGV14+zJ76T8oXdd9AnfUtZo/Zzmrzbc6vA/bCBmxazp8YTgmtPdYNPE6aS2q+oC92Wjw1l+jgfyTNUDdw2+x1P0sxSD7g6RZem3GNTqzIPeALhwFvAO3GjM+t8meSNlfE9DrHZraGbF7+Da9mmuFwOkE2Kevshx1Zrm7Lx5WLNU356GO7wdauhtauRgfs6iz+Z7vx6NWehPdLX0/7cbRfrf/2Eep2625pb0r3xVVbWR0sOMgHag7qwdpy+l55Qd8rJL3gfi1BPVBOUHcrCtJ+UUHcqytoH5SWfupudWlXuwWml9qrMb1Ut8zQtgx6Bw==",
   "answer_key": {
     "A": {

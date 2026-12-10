@@ -5,7 +5,7 @@
   "size": "6x8",
   "rules": "Find eleven (11) snakes in the grid, each of length 11 (three snakes of length 8 in the example). The snakes cannot touch each other or themselves, not even diagonally. Numbers outside the grid indicate the number in the first cell occupied by a snake seen from outside in that row/column. The head of each snake is given and marked with a 1.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/hj7-o7n-vm1",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNT9tMEL77V1Rz3oPXnx+3QOG9UFqaVAhZUeQEAxZOTP3xghzBb2dmnNS7tpF6KHI8GT87s/uMPc9Uv5ukTIWUIhR2IEwh8XJcDx9MEfr0Mw/XIqvzNPoiZk39UJToCPH9/FzcJXmVGrGFeXgvjRgkCLDwlrB8a+dvMQDh+/ZntG9XUbx8Fe2v3g16dx7tITAhsgWEPv9J6eA/Ll3ikiMhiuEEhCPAg6UAF2P5OMmHIcARgQJYBNgKgPvF4CqAN0jx7EGKz3soKX5AAFZ4BIizxoPYa4A0eRMVocoGCGcpJ0uLs2Z9xdJidp4SY3OMoyAO76MQll3VaozrEuKryIizy3Uqr0a64TDL49L/8MEvJaM92pvj9/IFJGVZPK/m2DQ1dcKxLne0gnnnnG2xXWBXiNZm+5WtydZle8ExZ2yv2Z6yddh6HONTXxlG7Dnc1/0V/Ntn7HpscKiKfFU15V2ySSFiXQjGds12nZYalBfFU57t9LjsfleU6eQSgent/VT8uihvB7s/J3muAZ3MNWiTlZtch+oy057582jINqkfNGCd1DgVqofsSd8p3dU6gTrRKSaPyeC0bV/zqwEvYMCm2D6BEds4fEIaIGHUXon2v65NjyNGtFc4Qb5F7ZwGSDdsqDs4yEL3rHeveZ2800Ovm+hfHnx0b9DtXszqokN+RHG7EEDnnHA2ubAt/keuHQ96RqZrrCYG5X10K1VzWzw2R2lRi88+pmv3dMnt6JI3QZeq+GS64fK1+xLmX07vblCrQ+CTJP1yUFtRTgoO4QnNITqprQM+khfiIyHRgWMtITohJ0SHikJoLCoER7pC7ANp0a5DdRGrocDoqJHG6ChVZji22HsH",
   "answer_key": {
     "A": {

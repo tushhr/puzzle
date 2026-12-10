@@ -5,7 +5,7 @@
   "size": "5x5",
   "rules": "Place a number into some cells so that all cells with numbers form one orthogonally connected area. Numbers represent how many numberless cells are connected to them in a straight line horizontally or vertically. No two orthogonally adjacent cells may contain the same number. Note: Example taken from Puzz.link",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/k26-8rl-m09",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTPb5tMEL3zV1Rz3gO/jGNuThp/lzRtPruKIoQsbJMYBXvdBZoIy/nbMzPgwgKR2kO0YvT8dnfm7c4+Z7+KSMXCw+FcCFNYOGzP489yXf7MeiySPI39L2Ja5FupEAjxfTYTj1GaxUZg8W4zNAKwQICNnwXhWzl/CwCEFRrH8n//WC79IDyJ8mcDLxo4948Yb/0j2GPwA7gE4QrwIBTgjohwMRPnRcIjwmwRvAVrn4mRS4TTIngLKjsTnk3EtKniOZ0cHudoVfFYx58VKNdi0Q9n0WMBkVLyZTnHS8rp5HWdUW8Ct814s81xgZcgSofjV44mxxHHG15zzfGe4xVHl6PHa8Z0jYYROA43kga28W8Qtg07BJlMl1mhHqN1DD43VjC3L3arWGlUKuUhTfb6uuRpL1U8OEVkvHkaWr+SatPJ/hKlqUZUD1Wj1olapzqVq0T7zReuMbso32rEKsrxWWfb5KBnive5LiCPdInRc9SptmvOfDLgFQxYy90BsB/ojQk5YOKXd6L8r3pBZ4+I8g4t8M0v5+SAyi3Ub15kI7xu4D3PE7qqn6GJ+LbGCB8QVhezvKmYH35QLgRQnUveTRB28jdqrXTQb1S6wtME0LqPaiYrNvK5OL96erTTj+U6jVyClVxCA3LpFJ8sdxKeqk6Y//T303b1J5n0tXabVIOGQ3rAc8gOeqvme/ZCvmckKtj3ErIDdkK26yik+qZCsucr5D6wFmXtuotUdQ1GpXoeo1Jtm+HfFqN3",
   "answer_key": {
     "A": {

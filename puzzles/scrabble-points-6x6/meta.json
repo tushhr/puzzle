@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Place a letter into some cells of the grid so that all letters form one orthogonally connected area. Every run of two or more letters in consecutive cells in a row or column forms a word read from left to right or from the top down. All words are given outside the grid, and must each appear exactly once. Additionally, the words are assigned a point score. Numbers give the total points of any words present in at least one of the neighbouring cells (up to 8 neighbouring cells).",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/0p8-mov-swu",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRdb5tAEHznV1j3vA+cAcfw5qR2W4nmozi1khOysE1iFGxSPpoIy/nt2Vtw8RkiVZUi5GU8t8vOHTtkv4sgDYHrcAbGEHTgeJl8CIZugoWM/On1NY3yOHR6MCrydZIiALiaTOAhiLNQE5yqDV8TrM+Afpz5b6X3JhgD7mu78qezK+eO8PdQ3jZw2EDP2TFzwBwTmGnTjev9+m7hHVMuMcVATrBzBrgwYD4mYw21lZlEYLXAtb+ERSXelftr3DNRTl04oMLpt+9eD6sP7FCX7PXt/b077vGGt03Jz8aue8ySRKU7iVXac06lo4Nk3Ah3dhjvDts5AxakafIy9/Bsc3lghyqrtYJ1E6ruU5zi4UFpUPxCUadoUXQpZ0xxRvGCoklxQDln8vg1TZgWDUB12f+PcQjwfbMsiedZkT4Ey5A5NCZA3LbYLMJUoeIkeY6jrZoXPW6TNOxckmS4euzKXyTp6uTpL0EcK0Q19wq1jNJlrFJ5Gin/6TUozCbI1wqxCHI0SbaOntUnhdtcFZAHqsTgKTjptmn2vNfYK9PYMtk8M00Y6DRb+sl2yhsov1bDd3AclDdoqB9O6Uk/Vd6TUyBwEfoIxw2c0bpEFxXJdcSXNUZ4h7A6mLlbMdeOKKfAZJ9zqpaQbZI/qJXK6D8qXeBuBDs6j2olK1bJU1Hn0iiPPpZrNHIlrORK1CFX7uKT5dr+vnoT+j9+zKrv1bHZP8m6r7XbkrTTcEh3eA7ZTm/VfMteyLeMJBu2vYRsh52QPXUUUm1TIdnyFXIfWEs+9dRdUtWpwWSrlsdkq2Ob4WeL0Ds=",
   "answer_key": {
     "A": {

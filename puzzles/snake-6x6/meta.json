@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Shade some cells to form a non-intersecting path of 1-cell width which does not touch itself, not even diagonally. A black circle must lie on an end of the path. A white circle must lie somewhere along the path, but not at an end. A number outside the grid represents how many cells in the corresponding row or column are shaded.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/ypf-vw4-mlb",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTva+Q2EP3uv0II+k13sb0/khhK2UuTUkjS6yXlOMwStLZ2LSJbriRncw65v/1m5F2y9roUrhTvDuPnp5lnaZ7t3w03gp3CNTljIYvgmoRT/5+H+Ntf99IpkZC7ij8KcvnMy1oJtmhcoU1Crm9+Z4VzdXJyovRGZiW3Thgrq1zy95kuT5R8Er9kunLCup8/forDOA4jdlfwXBCrS0EyoZQlTpO1NiXhpNLVOwl0Y0XmZLUhNXcF0WsSvUMq2coc7reFzAqSa2FhgYPlDdxKZ4Va/xRfeEw8iYqAjI2uuFJf35MFWSmePZJMmkwJUjbWESUF0RXhFRFVjl1cIXxHpEMTBwIHdFS9LYQRhCsN+vYrsO+qcb43h58viWWqplwJQ3TjrIS3Rv7GyJwYURthReUsKfSWlLz6utsNWXlWpg0Qag2bCX0McLQBUDUlKIb+FncRWrA/rq7YmisrgjTyZxkug5RGlNEY/hFdfqNwFitJv6V0pWoNIF0GL+2n5KV9SNLlK2v/ekvvkheIt8kLjWc0SemUQkWsAuXOEfhA2ZTROQITz5i9MWanCCz2DCgU+XJfsByuPmWUG3iXhzsYIAcLYdE0ggdQodvqh5sdiqXiIeobzEaKzLHIEf0sHCt9jrIHKIi88lJjH+9hM1g78fFXH0MfZz5ee86lj599vPBx6uPcc059PNtv7GsQpJO5N1p3/Yccj/dCl7W2MKF4lNRq9WAbs+aZoImfBeaxbvh6kNK6VrLq8+Sm0kaMPkJQ5Jsx/kqbfFB9C2brAd2Xpgd1296DnJG9e3+8PaQEj/WAFXfwZbKFrPuVwFF9AY73JfJHPuhWvr3za0CfaYB+qWkA8xTDts/QLOdJu2DtbzDdB8Zi7Z9wvjdJe4u+SakfL5gOT4ohvXxLP/vnmF10YBRCfgv5HOwC6RdIe3PafkzS9h7NytoPfjWmtNRPoLbTgfedtwE42JHuiW1y/djsuH7EF17ubsmI5slOM5ge004zZkPNu5c60Hz9Y5r336OB2nN0DB5F+O8fqsOvzP9v4+ed3bQZdRzAI6YDdNRcO/zIX4AfOQkbHpsJ0BE/ATq0FEDHrgLwyFiA/YO3sOrQXqhq6DBsdWQybHXos3QZ+Ow7",
   "answer_key": {
     "A": {

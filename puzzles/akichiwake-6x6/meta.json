@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Shade some cells so that no two shaded cells are orthogonally adjacent and the remaining unshaded cells form one orthogonally connected area. A number indicates the size of the largest group of connected unshaded cells within its region. A line of consecutive unshaded cells may not cross more than one bold border.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/u6j-0q8-5fs",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNT9tAEL37V1R73sP6++MWKPRCaWmoELKiyAkGIpyYOk5BjuC382bWru3YqGqrysnq+e3OzNv1vtn+2CVFKn08diCVNPHYyuG/p+jXPJerMkujD3KyK+/zAkDKL6en8jbJtqkRmxyrZkYsTCGFhb8pZq/V9DUWQpozY199i/bVPIpnL7L63sKghdNoj/E82gvLF1EsjoR0pPDETArbI8JBJs4rhRMS4bWEaxJhd4jgICRwiIC6hggVEZO2Ssg5oF2vgBiTJV03knwpkqLIn+ZTHEFJ+6qzuIMJhJ1ysMXjJbYoK5vHjzwqHl0ez3jNCcqYridNF7UsSHB9YGyDcQCMTTMOpemhLGF8IdODbsb4ep5VY8R6nVivjvW6GLF+E4ucQZ3TR56gzhNgDZ0LYwvY1ji0gXGijB1gl7GllLRUvT40gXUecB1sAbd5LKXzgOtgB7jJ6QLjBlg4pCs+qmMeHR49PkKf7pBhxDbO79fzDxg3GZdWbPNsvt0Vt8kyFRHfdcncZrdepEWPyvL8MVtt+utWd5u8SEeniExv7sbWL/Li5iD7U5JlPUI7t0ctV8Uy61Nlseq98y3tMeukvO8Ri6SE07f3q8d+pnRT9gWUSV9i8pAcVFu3e34xxLMwxDJfPwp8JbSLkJpCGFUXsvqkjdm0DVldoCt8jqopNQXdQMgkvMgCPGnhFc8TOq7drYDPawx4DagPZn6mma9RXF1KQXWOOJqgWOc/oVXroHcoXWA3seich57Z7m7yh13TTMjpk/fl2q1cglouoRG5tIv/LDecvegvof6oI3db4d91tt9a97l2W16MGg70iOfAjnqr5gf2Aj8wEhUcegnsiJ3AHjoK1NBUIAe+AveOtSjrobtI1aHBqNTAY1SqazO0LUZv",
   "answer_key": {
     "A": {

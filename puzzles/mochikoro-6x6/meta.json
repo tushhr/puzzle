@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Shade some cells so that all areas of orthogonally connected unshaded cells are rectangular. The unshaded rectangles must all be connected diagonally. Clues cannot be shaded, and represent the number of cells in the unshaded area they belong to. An unshaded area of cells contains either zero clues or one clue. No 2x2 region may be entirely shaded.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/2yk-r5h-exm",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRda+M4FH33rxCCeRPZfDf1W6bTLgtt9yNdhsGEojhqYmJLWdmeti6d3z7nSk5dO9mHZSlOLtdH9+NIusf5P6W0SpzhGU9EXwzwjKZ99/e/w3OXFKkK2Y2Jt8nOWMMun2S2T5WYl8XW2JBd3/wmxGIr14rlJlMsVmmaw2XFVhZMpilDJ5kz88CMRcrGaIDPLDZaq7hQa1bqnNLXdSrCmcWK1JsylbbH7raqialXUpWzrMx9gxW6vlVbJ7Ju0WMXaYm4WGptCoryNT4NL5jUVGpvVa50AaqK6TJbKUs0PY1EO/itMe2CkGcUSo3esML02Fx3At7SQaiQic6ZSpBkWaVwdrHjY9BFgzJeeuzWsOHTEFw2idEsk1SegVNiFQ7Jl+59Gn7Bb67zR1TaqeeQXaGIkvEWGXZHx2Ief4lNWmaadod8BHZ2ZXSu4rJIvh/OwR1C5/DrXa/RPi6IETIJkBYdeuL3qyvxINNcBdHAjU1/GUR8wAUf4j/gyx/V4kfEuZgtg5fqr/Clug+j5auo/m7cWeMuwhfY2/CFj/o8jPhnLsaCT/lS8NEZAWOOHlRX8ImLGDXAdEbAvEmZDTsp5xMCwM4DaDVwDb8dGp4J7jZ2v8AoF4g7lJ0cLSDtyiUPnb3DBkQ1cvaLs31nJ85eu5hLZ786e+Hs2NmpizmjIwiCaDR16vPP//DpIhalfZCx4jh8npv0Pq/fQ3dnwmF+IlpQasw+TXQ7Ltlogxk8tUSgWm9Oxa+MXXeqP0KLLcB/fFpQnNg4bUOFTVrv7j5aSCaLbQtYyQIfq3yb7NuVIIc2gUK2Kcqd7HTLmj2/BvyJBzw22Z7jujD2Yxru87Cai+pXP2CH8RfVn5jum7C6peEmIWCkMA4uaAj3snG/unXyLuop7cO/hT/FTMP9Brc7ntUfYVTdCU6tPrsC5PLMfAddT4XeQXaFDUX83ZH4lbxcm1150AWN9dwzXhwYzxrGo4YxuZ4xeV3G9ZaIsb/K++sPoHu+fPWX0f9PH5f3uv8gGT/VgjP2pOYAn5Ad0JPyqvEjhQE/0hI1PJYT0BOKAtoVFaBjXQE8khawf1EXVe0KjFh1NUatjmRGrd4rLVoGzvsJ",
   "answer_key": {
     "A": {

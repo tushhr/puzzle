@@ -5,7 +5,7 @@
   "size": "5x5",
   "rules": "Place a number from 1 to N-3 into some cells so that each row and column contains every number from that range with no repeats, where N is the side length of the grid, and shade the remaining three cells of each row and column. Clues outside the grid indicate both the sums of digits appearing between the shaded cells, in order, in the corresponding row or column.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/dyi-mri-qgf",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNb+M2EL3rVxAEemMLf8UfumXdTVFg193WKRYLwQhoeWIToUSXotapguxvz8zIqi3ZBbqHQtZ4+DiceSLnsfir1B7UBJ/hVPVUH59hb8TvuEe/5rk3wUIs7r3ZW1hblz6p2zLsnI/Fh4+/KvXJ6hSEFnmZrcGLR+8y0RfBicWPQ2FydAqXgUjB2gJdEXY6CNDpTnh3EDrfiNTZMsvxLw/a5IWAr+D/buXjNV7nWxAHE3Yid8LDHnQofhjMxWEHHsRCmAIDQRRmA8JCvsVA98jQ1psNRVK1YqdxnlAPGdYz+RZHHhqKuOQKu5/E3JaAs2Xg/E1W/MKNSXUAsXZYj+uXGWfZmK0JhdB7JOqpyhrCASCvg4gFJqeSxMzkwvkN+KNPIanzHoq9wwK4mOg437BRv93dqUdtC4iSAR4SvqsokX2p5ADfvlx9k0W5cU+l/MbwbBW9VH/EL9VDnKxeVfXnyZ2e3GX8gnYRv8jBWMYJ5epzNkw7IaB3Bky7wIyA4QkY9joRQ86BbP4BOMc5wDnOyo66OUb9LsBJb6UaKTkm4KbL9KZbZdKtMu1WmXGVd01S3JQ+b80X3BoueKOk9ngmD0tUQsCFzaLLCVx2x4sHbO9xq1U1ZPsz2x7bG7YfOOY9289s52xHbMccM6HDiqJkNGXZ0jP5bx71yLL0j6hY7JIlN4hYOJ9pexrPnc/Bn40hDx4kNpAsnH0ojutjbj/FWK3VFmSd21uTt+PMNncerk4RCJvttfg1K6M1cdDWtoD6PmtBqfGpbUPBm9aYT6qFZDrsWsBaB7z/ip3ZtzPhprQJBN2mqJ9Q9e3cp29+jeSzjGTqsr2MkiFdviTQWVzdquqXulsbJavqd1Tox7hakEATyc2GjcJBA3Tfn9zPPE/e/NjyPfQX6I+xl9H9gm63catPcVLdK0ml3nECcmXmviLdmgqNkewaPyiRZ1tSzxxvmmNFavhbZtxMNLynJ97DE29ya97kdXkfP4x41wf6sFzW0HeypuZ6duYa5dnqtT6Q3nddkue3wv8k8uej6Jy/qjuEr0gP0asSO+IXKkP8Qk9U8FJSiF5RFaJdYSF0qS0EL+SF2L8ojLJ2RUasujqjUhdSo1LnaktWEXtv",
   "answer_key": {
     "A": {

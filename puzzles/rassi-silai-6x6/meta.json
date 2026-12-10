@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Within each region, draw a non-intersecting path through the centers of all white cells. Paths may not cross over bold borders. No two cells in the grid containing endpoints of paths may be touching one another, not even diagonally.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/p1u-x8n-r7d",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=pVTfb6M4EH7nr7As3ZuvApIQ4K2ba08rdXt7256qFYoqB1ywFnDOmE2XqPu374whSiA53WlPJObjm/HM+Mc3zd8t14It4ZmFzGUePDN3bv+Bi7/D8yhNKWLyiTeNJA+y5JLcvPJqWwp23ZpC6ZjcfXjP2JM0hayJ4GlBtMilqn/xVyTTfEc4qVX9q6yN0I1IjaxzsuWmIKbQqs3xLUgqrJmoF8LLkuwKaZAsy+aKfATnhlT8G8QxJNWqAb+vQpONKjMYdAYzr8i9Iman+kkESsGwuZYZSVVtuKwxr6izrYJKbCIsoo+7EcSoNoUF5ETVgnBIVAiNK8CU4quoSSZ5rmoo7tsV++P2lr3wshFO4tndc9dOQn3K7N+j6+80VdVG0u8J1bhzjSxh58BG186++xTvu+c4Wb+x7q8jDI/wId7ThUfjOaPRon8F8ALLPVh8wAl9RxnwAV1D0giJ1ZFYWuL6QMA8L97D+Pkwe8ko11rtnh/gBA1l3iHKJYONtjgzQLxbG9W34yOUzrqZHX+zo2vHhR3vrM8N5PfmS+YtQhr7sFOLkHkBhEccRMwL3R4vTzH4YAmIQ9jsEDbGYri0oT9gH/BswDPA82HuxD8a/COf+e7gH3mAD7wLePCPIE6EcaDwJ1v+yo5zOwZ2WUs8L8dJZoGVUP/8D4zXaKWqrWrg/uNdoY0qn5tWv/BU0NjeOWa5uq02Qo+oUqltKeuxn8xrpcVFE5Iiyy/596IaGXZw9UdE30NGVCp1Wo4po+Xo216iEVOBDEfEhhvoOU0ht+NI0CLGBRg+LpF/4ZNs1XHNbw59pQ7qckvhwLDhoRajuLtm3e8glxP5su5PEOOHuLtHLSYUhGTvcAJG5gO8OcIna0e06knPBXwPOOinfQY41VT3MU66R2wHrHtnAyCkFbQ1VC5Esd99EwHiZEt6S9Nm6ks7+FotXtuKhymHsjHVUPbsWDbCvmxE07KHdWHZ/Xk+3/1UzdPGNyk6Wr/1R+L+x47Yd7/TXvZzHehf5fw6yE7pi8oD+oL4gL0osoE/0xnwZ4rChOeiAvaCroCdSguoc3UBeSYw4P5BYxh1KjOsaqo0THUmNkx1qrdk7Vj0Aw==",
   "answer_key": {
     "A": {

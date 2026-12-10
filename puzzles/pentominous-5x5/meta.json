@@ -5,7 +5,7 @@
   "size": "5x5",
   "rules": "Divide the grid into regions of five orthogonally connected cells so that no two regions of the same shape share an edge, counting rotations and reflections as the same. Clued cells must belong to a region with the pentomino shape associated with that letter. Given black cells are not part of any region.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/z5c-a1h-t2q",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVXfb9o8FH3nr7AsfW9WRYBCmzdK22lS269bu1VVhJAJBqw6MbOd0gW1f3uvb0IhIZPWhynK5eb4/jix7wn2V8aNYH24uieszQK4Ov0+3kGvh3e7vO6lUyIktyJ1OpGpziy5eOHJSgk2zNxSm5BcXX9l7Fw+y5kgbinIwsgZkRBPjFhInVqi52QunwXRBjIWOuVK/SaxTlMROzEjsVDKEqshmzuSwu+6kuuLWp6AWfIVWiMIT4mYLcR/nRFUylIn0wUx2nGHWTydQYW5ggbFs/2ockRGKvvommTWkalQGtKBMS/7krV0S0xZbd+87M6t1bHknncZA5yVcE6YI/b/5SWbc2VFKwpwY9vjVkQ7lOEd0PEbjXUylfQtop69zaaA03Frk38PN/kkjMavLP+xc0927l24AXsTbminS8OInlHWY7RPx1C854HRDuhixAMFBr4rAAMP/NwBveNaRL/jgeGuxgBTrrYR0DtABo9bBgNGuTF6PbmDMXAQt2XStIDljw8WoN4lVu2gvYdXZXkX7TnaNtpjtFcYc4H2Ae0IbQ9tH2MGfrNarajbxbH2Fwz133j+pEY6WWkrnfBHQq1WE5uZOY8FDfFYGWJplkyFqUBK65WSaTVOLlJtYLQaljzoB6AhfqrNrFZ9DYKpAIWCK1AsTayqkDOy8ox7X0ES7pYVYMod6N0u5apaCURQJeB4lSJ/4rVuoJktndcWfaEtP/orCkcDu93zI38a5kOWf4Ep21MIy7/BzF+H+Y0f+Yji+MDRR7DIOuBeFO5JG/wHDPDoqEADj96A34dBBvcR3Pos5rdhlN972bH8DAt4lyb6GfhiFXwuhArA3p4UKzab6aesjMUZHiLlMqWBd3fH27sFbe/VaZfv6GkXBzrxAvw85/2PS43w6fi1OI/gU1+dff3/I9W+lJrTplF2ADcoD9BGhZX4gcgAP5CTb3ioKEAbRAVoXVcAHUoLwAN1AfYHgfmqdY15VnWZ+VYHSvOt9sUW0Y8/rczClwzhdw==",
   "answer_key": {
     "A": {

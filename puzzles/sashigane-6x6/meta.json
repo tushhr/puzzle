@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Divide the grid into regions of orthogonally connected cells. Each region must be an L shape with a width of one cell. Arrows must lie at one end of an L and point toward the bend. Circles must lie at the bend of an L, and if one contains a number, the L it’s inside must contain the indicated number of cells.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/tu3-edm-c1a",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTvbuI4EP+ep7As7TeLA1oozTdK29NJbO9Pu6pWEUImccFqYnO2U7qpurrXuNe7J9mZSVgIcB/uTqeQYfLzeP55fva/l9IpcQHP+UB0RQ+es2GX3vq3fR50yFXM7qVf6aU0it28ymKdKzEuw8q6mE0//iTEtX7RmWJhpdjS6YxpEyxzaqmt8cw+MevAeGmNzPMvLLXGqDSojKUqz32H3ch01VizovSBLRSThk2ZX8m1YhsdVkzCXwb/6AyywJ0dNnbObny9J9ewKdCiMhnakQsJ+tpCPizYjXQZ5bgAiw6baJfmqr19u7rd/6E/IRe6CWtNkBpqksyUxUI5XMc9U6bDX3/86aFyj50gn401GWiT6VRi0bKwJaQDAeryP/Sv4Tc2fqMce1ZfYnZrHVPYk0K6Z9gBRf6Q2rwsDIZTJoAh+qxTIE/QZ5WWQb/UrfFQRG7NUpsl1M28WksHwb8fSZNUph0cBLYdfCAgsaEd9skrVpqmokwvdWBPkFNmy0WOuxB4kXmpfEf8fHsrnmTuVZT0aJK6syjhfS7o7fHZV57aYqH514SrbKl8uQCcz6K36rf4rZrHyexdVJ926min3sdvIO/iN94f8DjhV1ycCz7kM8HPhwiM94BLBLgYUlDBByP8HuyAUe8AuCQXoy0AkXoU7/M23oXg1JD5PUx64KK3jTs4sTBA973twtX8sYaHCH931MAQ5JZC9Uk+QLWiOiN5TbJLckBySjY3JB9JTkiekxySzQX2K4qSsyFRuX7+g45HOLHF2nodFJ4V9zaf+9I9yVTxmM5bEFbPYAvKrV3n2rTt9NJYBzN5YglBnIwT9gvrsgPvG7hDWkB9l7WglJjdgoLTrW86jxZSyLBqAQsZ4O6De2/d9gQEbCcQZDtF+SwPohW7mt8j/soj5MSaR0lf9KHtI2TDZVyNRfUjjOQeeUT1K9DhY1zdIRtwvmGoYCQSWBR9UG926iOtozapwV4X9DvQh0ATUD+Deji31S9xUj0gIUV1RQ5Q5YV9gYTJC33XFAZgryn1ii8z+1w2tjTaY8q42XIi7bNd2qjWaaN2mHZTF6Zdn+h8+q9y3r92DhK+nL3XB9L9R/fR/l3xP5H5tSGddSd5B/AJ6gF6kmINfsQywI/4hAGPKQXoCVYBekgsgI65BeARvQD7G4ah10OSYVaHPMNQR1TDUPtsS2YRad8A",
   "answer_key": {
     "A": {

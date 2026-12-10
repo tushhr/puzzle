@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "This is a variation of Shikaku. Divide the grid into regions of orthogonally connected cells. Each rectangular region must contain exactly one black circle. Each non-rectangular region must contain exactly one white circle. A number in a circle represents how many cells are in the region the circle belongs to.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/m2z-zjc-scr",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTvb9s2EP2uv4IgsG9sIim2kwgYBjc/hgFp1jUZikIwAlpmLMIU6ZFUkilI//YeT/Is2S6GbRgkH85Px7tH3j26P2puBTuFZzxmMUvgGY1i/E3w3Tz30iuRkbvavbsr5YqvanL1wqu1Emxa+9LYjNx8+IWV3q+z42NllrKouPPCOqkXkh8VpjpW8kn8VBjthfM/fvyUxmkaJ+y+lI7Ay8kTt5J7aTQxj6SrckR+SC/hvZRPciGILwVZWrkgUntDrFhCtAvhxgKJpdFcqT8J1NCi8GJBCqGUOyJXvCghuvBcL2vFbbeSVLXzIdpzqYl44YWH1UYLMle8WJFC2kKJbrk2+t0/SfFcSi/+SjEluq7mwgJx2GmLQoq1FU5o70hpnknFNXAPjAl0JUSG7XZ1gtstmwtl9NIRb47gZNiv19fskSsnorzr1izKaUoZ/hI6+0rh9OeSfs2pWCyFq+eA01n02nzKXpuHLJ+9seb3rXuXvYK9zV5pekqznL6nbMTohM4YHSUBOKcwMDSJETkLyISyyQaZxAE56SMYM92mOcU0vSxnCCQ95HzSVeqyAKMEeX3Z8IJQbq15friD8fOUJZtK470PsOwaF6do72GfrDlBe4k2RjtGe4MxV2g/o71AO0I7wZhTtGebM3uLovxkgvJpn//gh+ZdmGptHMxP6BJ1Rj242j7yQtAMO80QaydqAClj1krqYZxcamNhZg58CmCYCZp5Ww/C58YudpI/g7gGQHt9DKB2RAeQt3LwH3szQCruywEw5x6uG1fK9TATSGVIwPMhRb6CO2SYe7vlt4i+0CiIYU2jPGUpnPo4yOA8a6as+Rnmraca1vwG7f2QNbdBEWFaYcBgOHBMU3Cvtu5n/B68ixZMYvBvW2GMwP0C7u6wNh+zvLkPSmTNe0wQXFqZJyCMWfB/q10AeofSfnH1wqzqLhaHfIqMuyUHaJ9saQe3pR28XdrdvgLttqMPN/+Kc/++2SF8HmQTGhL//UXUF///r+WXTnPGHpQdwAeUB+hBhXV4K7IhvqenUHBfUoAeUBWgu8ICaF9bAO7JC7DvKCxk3RVZYLWrs1BqT2qhVF9t+SxC7xs=",
   "answer_key": {
     "A": {

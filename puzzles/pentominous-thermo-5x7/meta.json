@@ -5,7 +5,7 @@
   "size": "5x7",
   "rules": "Pentominous: Divide the grid into regions of five orthogonally connected cells so that no two regions of the same shape share an edge, counting rotations and reflections as the same. Clued cells must belong to a region with the pentomino shape associated with that letter. Thermo: Letters along a thermometer are in alphabetical order, strictly increasing in each cell from its bulb to its end. The order is given above the grid, and the pentomino bank is given below the grid, for convenience.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/928-d5k-ahh",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNb9pAEL37V1RznoO/MLA3kpZe0jQpVGm0spABJ1gxLPVHExmR357ZsSksdg6tWlkePb/d2Z2dfc/5zzLKYhxggN4AbXTo8XwX3SBAp+/xazfPNCnSWHzAUVmsVEYA8et4jA9RmseWdDjbDi0JLiC/DoSv1eRVAqATWrvqm9hVMyHDPVbfj3BwhBOxo3gtduD2QUi4APQRAggRfEcTP2glXpdYVxOjwwzKczj7/pDdR4iyTD3PJlRtoUtoknqtAUobc7LLcSqk9G30HfTdEGUvwGCAAzsMsfKoUKw+crQ59jheceInjnccLzn6HAOe09eHtCzpDbnNh4ca/Tdf1GjqKeQqneVl9hAtYhB8FcjcplzP48ygUqW2abIx5yWPG5XFnUOajJePXfPnKluerf4cpalB1NIyqEWSLVKTKrLE+OabMZh1VKwMYh4VJMR8lWzNleJNYRZQRGaJ0VN0ttv6eOa9BS9gwUKtt0B3RGoeas0ORXWL1WeS2omqsbol0X4R1URrtta31oCkQSTJkBB+wzse1+iyJh2b8HWDCd4TrBszu6qZGyGrKYLe54KzNYS1+kW1chp/U6VzOo2Ek37UI3m5VE9lM5fVPXq/XO9YroZ1uRp1lKtP8Z/LHYb7+ibsP/phnNq/7eZ/YtyXxm0q6zQc0R2eI7bTWw3fshfxLSPpDdteIrbDTsSeO4qotqmIbPmKuHespVc9d5eu6txgequWx/RWpzaj3xajNw==",
   "answer_key": {
     "A": {

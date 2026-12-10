@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Write each word from the list into a different snail, entering letters in order starting from the outside of the snail going spirally inward. Some cells remain unused. A “-“ in a cell means that it must remain unused. A letter cannot appear more than once in any row or column of the full grid. Optimization: Maximize the largest orthogonally connected area of unused cells.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/obb-41y-eck",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRdT+JAFH3vr9jM8zzMTFugfUMX10RW14WNMQ0hBasSC3VLWU2J/nbPvR0sBcxmTTbAcDhzv+m5y9+rOE+kVrIt3Y5UUuPl6Y50lSd9MPRR9jWcFWkSfpHdVXGf5QBSXpycyNs4XSZOpNnbHTmRMELyR4vRazl4jYSQeuSsy5/huhyH0ehFlr9q2KnhIFzjPA/XwtUijMSRkJ4ULTGSwjdEnPb6/QtEs2TLI3LABJKBaBExPO2en1Usm3UU+3bPzro1GbDv0XUP7y1brTjzaR1Ta7aEa1ULKtRc5/WmzrYUcZ5nT+MB5lJQsxsvf+8GfifsbfgconFZunx+5VPx6fPZZ5se8uggkEa7IjQYrXalMW3GzCv0R7xSsEFaxgYY02D7ljTuxga8snEU4ugqjvG0NB5mzBg2nrUh3vcr7PvANqaLXJ7N5XngOxaTTWDtO+9Yd9rIi2FxXsTUNqZBbbYXfAPbOBpxjI1jEOcdo99NL1QD/QGMEdO19ZPNe/3o0bfxfcRvkz2GesWjPebT47PFI2/Tk+g4EfogLVSv4PMYesCjL5ZZOl6u8tt4moiQFSOZW6zmkyRvUGmWPaazRdNudrfI8uTgFZHJzd0h+0mW3+xEf4rTtEFUK6BBTWf5NG1SRT5r/OanusHM4+K+QUziAvtieT97bEZKFkWzgCJulhg/xDvZ5nXPL454Fo6YZvNH4UQulk5AqyUIy0tZfoNOt5aPLC+xW76H5YBWS7WGSFQRLqUB7NXwiu8JHVekVsDnFgNeA1aDGfcr5kcYlUMpKM8RexMU8+wPamU3/o1KJ+gmElvzqG6Wq5vsYWVteTN0Py7XrcslWJVL6EC51MV/LjcYvVT/hPqnvb69Oz+3Cf8q3Wertiw/KDjQBzQH9qC2LL8nL/B7QqKE+1oCe0BOYHcVBWpfVCD3dAXuA2lR1F11UVW7AqNUexqjVNsyw9pi9AY=",
   "answer_key": {
     "A": {

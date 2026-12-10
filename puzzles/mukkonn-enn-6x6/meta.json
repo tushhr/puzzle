@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Draw a non-intersecting loop through the centers of all cells. When the loop exits a clued cell from a side with a number, it must travel in a straight line for exactly the indicated number of cells (turning on the Nth cell, where N is the value of the clue). A number does not necessarily mean that the clue must be exited from its side.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/ohy-ll8-td9",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRdb+s2DH33rxAEDNgArbCTNG39lpvbDgPa7qMdigsjKBRHiYU6VifJTeai97dfkkrqOvEetmFwrJBHEnlk8dD9WUurxBk8w3MRiwSeYTyidxzjb//ca1+qlN3UT0+mqtglvlu5fi6VmNS+MDZl1zc/C/HZyg2TrDLVj7ryyjqVe12tWGnMM/OFNfWqgH/FckXTzCyZLEtwy9KdsIdCVTRN69VWewfR8rJWC1rCltasAXF6odhG+wJz1eu5st8Npkx7tq6dZ97KF1UyXeFKcPSq8KzUlWJLYyGqzH35F6XR1ULn0kP0EAXpEBX2va9thcxNIHQLuXAG82wKZQFh2tHUiwR+uJPOBfYPJ2yyD7gwysHn8KxSuXJOWg2p10piVAlUd1sC8bmiMwMdOieeHk96In65uhJLWToVZQndUzyLMj7ggt6Ez77y3Kznmn/NOB50CyifRa/N7+lr85hmszfR/NGa5615l77CeJu+8sGYpxn/xMVI8DGfCT6MEZi2wIhWTPYA7EtgXzKIR4gPuUhgEbhn6Cbv7jm6wHPnXnTcJOm6lOJ9b0Kh2lnau08EVYru6N09/bh3GFOodnEbCoh/2R/4THBprdk83kER+7CYDt43QR/gtGfiFIklAi/hWToXwDGGOQIHPeA5HqQLAscrupoBjfdwW6IZ0viZxpjGUxqvac0ljQ80Tmkc0TimNWd431GUDcck8/D8BxsLcAp8jYOCxVrjzpSPrrZLmSueUrUKwoISOhDKG+u0A+pVZazqnUJQLVZ96+fGLg6ib6CjdIDQ5zpQrm1ediFvdcenW+4ga+mLDjCXHvqiK/RzNxI0ty4BL7sU5RN0gm7s9sxvEd/yiKqBw4XB1x6hli/SZiKan0IV74Uvmt9AzDcpX5sXxVHPGaeigqIgMQzAvGzNB5pHa7oTSwz2LdgXYdsXMA/ru/k1zZp7bCmi+UQB0AwpQxTyQwsC4MNnCTOuXpin+l2eUJSTwDps6aE9bGmjGWijdUh7dy6kHe708fpfcW7b5gHdi9lbuJDkH/XT0B1Dq/mfxLzdic7YXt0B3CM9QHsltsOPVAb4kZ4w4bGkAO1RFaCHwgLoWFsAHskLsL9RGEY9FBmyOtQZpjqSGqb6qLZsFpH1DQ==",
   "answer_key": {
     "A": {

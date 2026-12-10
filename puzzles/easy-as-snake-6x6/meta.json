@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Locate a word snake (a 1 cell-wide single continuous path) in the grid whose head and tail are unknown. The snake does not touch itself, even diagonally. The snake should contain the letter string given below the grid in the same sequence of letters. Clues outside the grid indicate the first seen letter in that row or column when looking from that direction.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/kca-b7t-z0d",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVVtb9s2EP7uX0EQGLABbKAXxy/6lqXONsB1utpdkApGQEu0TZgiXZGqUwXpb++R0iDL0oBuwCDoeHp8x3sk3nPWnwuaMzKBK5wQj/hwhcPA3YE3dbdXXytuBIvQjOqv6EajpaQHhmbPNDsKRm4Ks1d5hObv/iBkrhJqGKLopPIUaRf4M0U+SpgQb048ZUhzuRMMJUoaLgtVaHSkZv8L4hKZPUO7nKfotFeaoT2jKaIyRYZygYAtKuRBqpO8QiuIrHZPFdNIKoOMKpI94kYzsf0puEXsC5Mo5XSnJBXi63mO3qtCpI4CrcsKZgzLkTY50EM7bpM3TKhTQ6qO1DQDwz4XTCYMqW2dqq/QrSiAiyqMtu95lpdy91UssuW5NpAO29cl3bbUoBxqqRxIiSKT8AVshFIHS2ebq6wKSnnOEsOVvCL3d3dkS4Vmg9gnAZyetx7E2McEB3D7eP2tXHxzwHQ9eCk/RC/lUxSvX0n5sXEnjbuMXrDv+zgKIdsP6jWs12G9XtfrqF7HsELyApJDiI3xEgMVW57g0dQCswaYOmDVAL7nWeT+DLEMYJf7+V+z1e+zh/sPb99//PRpXu0ywZapH72AfYSSAdCIhwQnPE8Ee5pDEOwRTvrQa1uqg47gRbvoGF63i056qgGRO0cncHYF35KUobNvnfWcvXZ27mJmzj44e+vs0NmRixnb0xgM4nDqJFld43/pvxldN0+2LZZFvqUJg8ZYFNkGum6h8oyK5nmJoUmwVuJJ16GRay7iMOmCWhD05lFw2Y7jO6lyUE3PTxZk6a4vfgOz4mL3E0i2BVTjqgVVx9CCQL2tZ5qDqlpIBrOmBWyogeGm9/zY3olJ0yZgaJsiPdCLalnzzq8D/IwHOFHZEcNZwgwdWRFOo/KGlL9Bg5/plJR/ggrfReWjFWGMMQldr7igANxZ4z643613W4G+B/4C/BEmQ3AfwW11bfk+issVwbbOry7bujhTX4BrxcM+A9MNvE2Mz75H9YsuUnUo6ljX8DcV3cXfdCcNXcu8pmvdiq71Lum6sVTRdYf0tIQ/EfOfGNtWe+4jO12/Vufg/eD8qwbZ+YT5n+T9XGtN5b1yA7hHcYD2KqvGO+ICvCMjW7CrJEB7xATopZ4A6koKwI6qAPsHYdldL7VlWV3Ky5bqKMyWOhdZvB447zs=",
   "answer_key": {
     "A": {

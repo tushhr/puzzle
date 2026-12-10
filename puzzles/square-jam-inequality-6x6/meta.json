@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Square Jam: Divide the grid into square regions of orthogonally connected cells. A number indicates the side length of the square it’s in. Region borders may not form any four-way intersections. Inequality: Each inequality sign (‘<’ or ‘>’) between adjacent cells indicates the larger of the two digits is on the open side of the sign.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/712-9nb-vpe",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNb9pAEL37V1RznoM/+Ai+kTT0kqZNoIoiy0IGnGDFsHRtN6kR+e2ZGRvBYnOoqmjx6PFm1vt2d56z30WkY+zT8C7QRoeGZ3fk6dn8249Jkqex/wWHRb5UmgDij9EIn6I0i63Akbl2aAXgAsrjQPhejt8DAHRCa1ve+9ty6gfhDstfB3hxgGN/S/HW34I7AD+AS8AOQg9ChIHNxHBPUJkjxY/74j5CpLV6nY5JXM4r1pO6LQm3z1NchGQd0/7TJP9bJTzbPZNwu5Sgxc0EKRiJDlfihPaBpSfxq0RbYlfijdRcS3yQeCWxI7EnNX0+CcsKvJ7cRDX+A9N90NFDptJpVuinaB6DLzeGwq2L1SzWBpUqtUlplwaZPK+VjltTTMaL57b6mdKLk7e/RmlqEFX/GdQ80fPUpHKdGP/lRg1mFeVLg5hFOfVrtkw25pvidW4KyCNTYvQSnay2Oux5Z8EbWDBXqw3QLVHTD7i1B355h+U3atGj5sfyjnr7u1+OubUrG3AXBJREl+D1AT5IntFVRTo24dsaE3wkWB3M9KZifvpBOUHgdS5lNkNYqT+kVabJf1I6o90EcHQeVSYrFuqlqGullYfn5XoHuQwruYxa5PIuPlnuINxVN2H/03fl+LPxSdZ9q92mdKvhiG7xHLGt3qr5hr2IbxiJF2x6idgWOxF76iiimqYisuEr4s5Yi9966i5WdWowXqrhMV7q2Gb02RL0AQ==",
   "answer_key": {
     "A": {

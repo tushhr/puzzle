@@ -5,7 +5,7 @@
   "size": "6x6",
   "rules": "Shade one tetromino of cells in each region so that all shaded cells form one orthogonally connected area. Two tetrominoes of the same shape may not touch orthogonally, counting rotations and reflections as the same. No 2x2 region may be entirely shaded.",
   "tags": [],
-  "short_link": null,
+  "short_link": "https://logicmastersindia.com/s/vl6-hz7-few",
   "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRrj+I2FP3Or7As9Zs1IgHy+jY7nalWmp0+oFqtIjQyYCDaJKaO6cwGzf72PX6kEGBVtVUVcE5Oru89dnxu88eeK8FiXKOEDVmAazQc2380NL/umhW6FBl5fD+bkvtXXu1KwW73eisVyA/vGZtu+UoQWQuihVayKmpJ5JosRVk2pKiJ4MstUWJTyJo0kugt14SXJWnMvJWPW0tV2RxSIfVG1oj4QpayrsVSIwpi+Q2ZvWB+V0Q0pozeCtLwCsOW7wSp+BdSS0203KPqabIfwjvk29e6qDdESc01BDWE1yuIW5co456bv1LekCdJwtewE29yLwQRSKEE1LkF3LCfHx7YmpeNGOR+0+aDnIaU2X9A51/b6decUpbMB4f2t+zQPmf5/I21vx9hcoTT7IDxKTvQMKFZTt9RNmY0onMMlrjtCIQFNvhTFxwzypWSL89TfB9NWdBNmly8wLQHOzm04wzFWTuy4492HNpxYsdHG3OPMkGcsCBOaRZiadEJnsQMz0c86TBioi4+ZUEydDjBoUsCj3H80tDh9BQjJu1iMDf1c8GHQ8fjDuzicQceeTwCHns8ZmEwOdZKfP4kRE4Xjzuwiw+SM5x4HCM+8fER8sQ+D+yCZ79e6Iy8ToNjj+OT9Y6xJxOzJ9jUj3Zr7+w4tmNktzw2p2EwyEeRNae7/gM2Z3K6V2u+FBTnkDayfG78c2aPL7Ncva8WQvWoUspdWdT9uGJTS9jg2itDitXmWvxCqtVZ9he4s0e43tSjloValn1Kq6L3bI93j6m43vaIBdfoZc222PUzwdF9AZr3JfLP/KwaGlAn521AX+mALmW1o/hcppEan6dZe8van+DXk07A2l9h9A9Z+2R8bnoCHAp35XjJQsD7I/xo3xt058hgCPwEHKEBAH4CPHd7+0uWtzNGTal3NoGBtJJ/Qq7NYp8hdoEF5fRkS9ybZr+Sn/c+1naJW6d42ilOjopHR8UGOsUGnSv2SzKK3ad8fvwf5KbzN/cxhv+oz5620X/XFf/Wxq/ecFJd9RzoK7YDe9Venr9wGPgLL5mCl3YCe8VRYM9NBerSVyAvrAXuO+4yWc8NZlSde8yUurCZKXXqtHw+sOgb",
   "answer_key": {
     "A": {
