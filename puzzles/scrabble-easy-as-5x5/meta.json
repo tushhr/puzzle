@@ -1,0 +1,27 @@
+{
+  "slug": "scrabble-easy-as-5x5",
+  "name": "Scrabble [Easy As] 5x5",
+  "variant": "Scrabble [Easy As]",
+  "size": "5x5",
+  "rules": "Apply Scrabble rules. Additionally, a letter is given outside some rows/columns of the grid indicating the first seen letter in that direction.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tZRRb6M4EMff+RSWpb759oCQNOGNTdPT6brZXtOqqlBUOeCm1gLO2Wa3Jep+9h0PjQhJ+nAPK5LR8PPY/sP4j/mv5lqwwGdDNhgznwVwRcGYheGYRZGP/911K20hYrLINF+tCkHSGTevJDFLMnvh5aYQLKnts9IxufryN2PJZlO8dtW6LoT5dBZewC/Jc2mlqnhRvJ6FU8JJIawVmkhD1vK7qIiqrZG5IEaVMFX9MH9mqqjLyhD1ROyzIGstcyKrXGbcymqN7ElqY4kRMH+3XgUD3JJcapG5HT+xr5eX7IkXRnhpgA8cLb2UBpTREP4BXf5s5j8RTJbetrmJt81jnC7fWHPXpeMuXcRbiPN4Swc+jVN6T2FNtw6jw7EDCWURoyMHRpED067iPHTgogPjkQOfuylRMMRVk+k/D1g2RhpOkH69uVjs0Wjg6OLuenazR4fnuOvd9Y6B3gBVP4BqFDlklGt4zY8L6J+Fup2U4wGYdomTQ4y38BZYM8B4gdHHOMR4hTUzjPcYpxgjjCOsOXfv0fPSaIinD6/2IH6c/jHyWdhmA9e+Ra2feCaggfO6XEHj50qXvOjuFxSaSY0qHs17aYyHgCGrsKiHCqU2haz6dXJdKS1ODjko8vWp+pXS+cHqP+Dk90BrxB7KpM6KPrJa9u6xNT1ScvvcAytuwbXmWW76K4nK9gVY3pfIv/GD3crumd88+kI9mqlyQ710AH2ANmybSdwkrPkLTtuen1jzL7jlS9zMnVlSiqcLTgYWhZDOuvQex102bWHgQz6HfASWgPQB0sOT2lzHaXPLqNvqMy7gUlqq7yC3leLuQewKHiile6+kHTF1rr7V77V4wpOPFQ86xS5tFbvsUDF+QVrFbSsfr36D3MnyrW2G/78+VvufgN/k6Jd3wyl90nOAT9gO6El7vfMjhwE/8pLb8NhOQE84CuihqQAd+wrgkbWAfeAut+qhwZyqQ4+5rY5s5rbad1q69DD7BQ==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "RC"
+    },
+    "B": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "SUPER"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the letters in order, ignoring empty/black cells.",
+  "source": {
+    "booklet": "PR_202404_IB",
+    "date": "2024-04-26"
+  }
+}

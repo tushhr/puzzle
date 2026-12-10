@@ -1,0 +1,27 @@
+{
+  "slug": "canal-view-6x6",
+  "name": "Canal View 6x6",
+  "variant": "Canal View",
+  "size": "6x6",
+  "rules": "Shade some cells so that all shaded cells form one orthogonally connected area and no 2x2 region is entirely shaded. Numbers cannot be shaded, and represent the number of shaded cells connected in a straight line horizontally or vertically to the clue.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRdb+I6EH3Pr7As7ZtVhfCdN8q2q5Va9oPuVt0IIRMMRHViruO03KD2t3c8CRsSuNJe7a4Co8nxeGaOPSfpPxnXgvXh6brMZS14Oq6L/x7+Ds9dZKTwyZgnXJLvkXgmVzseb6Vgo8xslPbJze1HxqYbvhQkVbEgoZAyBZeYDTeES0lSu7gsF1ZKx0QlgigN+9cK8sp/SaiSRIQGoqAvTniyJIki3s4jWqwjlZAoJSIxkRYQXOS7IJMsXgidkpAniTJkAQ3gyjtvjBm02GqRwjZoRZAEo4la1fupKkcJ4SQ1mkfrjSEygh6BYJT/UInBJpUmT0KbKMQ3YxkCXZmJC/bp+pqtuEyFE7TwPN2ZE9AWZdSDf4vOXvPpa0Apa82cff7V3+dzP5i9sPxb5Q4qd+rvwU78PfX61A/oJWUdRnt0xmgbAcjcwryMdlwLdI4AjHAroOtZoF0BveaW3sACo6rKACOg90PEoNsoO2wmHWLEz6TQfwtZPBxY9BnlWqvn+RSO1dijKAt3TxZg2zVu9tDewamwvI32PVoXbRftDcZcob1HO0bbQdvDmL49V8cJ2j2c9eL5Dd/e7jTTKx4KuN9iEMkERpvL6n1K4bJpquQ8LUN9nBGGWDGPNUgqtbVzVwOjdaJg7M8tWVAs1+fiF0ovG9mfYWxrQPEVqEFhpENZh4yOau94VTUk5mZTAxbcwFcj3UTbeiaQYr0Bw+st8kfeqBZXnF8cuqMODVW8pXCTzCvENPTzEcs/FNN5kBvLv4Cabv18YsVUCI/ROJOgXiUVVC0xmB7c6IF7Vbn3uG69cTn2LvgT8HsgEnAfwG1Oc/7ZD/I7Rm35S0xgXRqrJ6BQtGffgcACSAb06JhYGxbSbKkes4POrAhGBYnpL5KAJAcS1i1IWK9JomRpSRQ3Pr/58wyGs5fiytz/9ck7/nD8pe/ArpSl0meVCfAZcQJ6VoQlfqJDwE8UZwueig7QM7oDtCk9gE7VB+CJAAH7Dw3arE0Z2q6aSrSlTsRoSx3rMZg56L0B",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "51"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "2112"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202602_IB",
+    "date": "2026-02-14"
+  }
+}

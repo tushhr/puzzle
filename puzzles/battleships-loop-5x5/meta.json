@@ -1,0 +1,32 @@
+{
+  "slug": "battleships-loop-5x5",
+  "name": "Battleships [Loop] 5x5",
+  "variant": "Battleships [Loop]",
+  "size": "5x5",
+  "rules": "Apply regular Battleships rules. Draw a non-intersecting loop through the centers of all cells that do not contain ship segments, including given water cells.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRdb+I4FH3Pr7AszZunmwCFNm+UtquVmO5HO1qNIoRMcINVx2Ydp3RSdbR/Y//e/pK514aBQEbafRgB5uZc+9zj+B5Xf9XcCjZil6x/wWKWwKcfD+AhZqMEv/H28yCdEim54g7+q5VcVySbGrOekZsXXq6VYOParYxNyfTDL4yN12v1mVhR1Irb1ipbQ3RG3vWu4Xtt+YZwoo1+L7UTthK5k7ogCpiJW1lTFyv4FyQXPk3MI+FKwaNSFSS4I0sDyx3JjXZcaoJFSCWKEhZU73oTInWu6iWSFvJZaLLhQBQIzgjZ6hjragPok/hM3pNbY4ng+YqU3D6JJbFm81NuVF1q5PNCvCYldOFWXlMl1twCcRC+Kw+1/cSltLgvo3EqAtwC5xn5WAlSa+n+/fufCiYV0pFHqL009ULhKgSeuarxfd34sjGRnsEih4CNf6t1xn69vWWPXFUiyuAQ4SDjWZTRhDLag19CZ19obsqFpF8yuvh2IJCis+i1+SN9beZpNntjzcd9eLEP79NXGO/SV9o7p2lGrygbMDqkM+AfIjA5AC4RgLKJL8zoeQ+B/h4Y+Rnj3RJgTjz/px3/iFH/lub30FQOFu7qdCUGyAZM+23NQV4P6yRhSUcG15x3kCUxrulkS+L+91Oout+dQt297tQoqOhIJfjOht2pQXcKXuCtf409Pz7AybGm78drP8Z+PPfj1M+58eOffpz4ceDHoZ8zwrOPoqw/9FcDfkb/LcLeu6/tI88FtNhUakHujC25gqeJKdemkk5g59HKqHm1nZn6BmYe03W5ELYFobsUULVAWWhjRWcKQbEsuuYvjF0esW/gZmkB4XZsQbm0uWpDzsrWs2+oFlJyt2oBB/ZrMYGR2wIcb0vkT/yoWrnf81tEX2iEJl9TODI4hQE6+zJtxqz5Gex2cBew5new9oeUVvXSPNUU/Z1RsKNvDD8VOg26I4TgC+gRnIDoJKBJDPEdxMOw7hOEx25qfkuz5gHvGNZceQIMaWmeQXVQhM/hYgLg6GKCPQZ924rY4eMgPCzZ6b7Y6+7vdWMYZGN0LHu7R5QdjnU+/QGaL2dv4WCS/3XLHt6IP8jWL1vzGdvpP4A7LAhop9W2+InbAD/xFRY8tRagHe4C9NhgAJ16DMATmwH2Hach67HZUNWx37DUieWw1KHrslnko68=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "21"
+    },
+    "B": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "1"
+    },
+    "C": {
+      "column": 2,
+      "direction": "top-to-bottom",
+      "answer": "3"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit’s digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "PR_202502_IB",
+    "date": "2025-02-21"
+  }
+}

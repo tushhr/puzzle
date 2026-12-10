@@ -1,0 +1,32 @@
+{
+  "slug": "round-trip-5x5",
+  "name": "Round Trip 5x5",
+  "variant": "Round Trip",
+  "size": "5x5",
+  "rules": "Draw a loop through the centers of some cells so that each number outside the grid represents the number of cells used by the first line segment traveling within the corresponding row or column from the direction of the clue. Two perpendicular line segments may intersect each other, but not turn at their intersection or otherwise overlap.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRhb9s2EP2uX0EQ2DeisC1HTvQtdZNhQJptrYeiEIyAlmibqCRqJFWnCtLf3ruTDVmyBqwDBlrn0+Px+Ki7R/d3La0SCxjhtZiIKYxwMqcnmuDvNFba5ypmH0xdZmxldcXunmVR5Urc1n5vbMwe3v8mxDsrD0yy3JiK+b019W4P/4qlqvTKOma2zJkC3/PcgQuT0jMl0z0r62KjLDO1dzpTtGpndcasqqxysN4RdgrbHnPUTmVs843mtto6z3JdKubUroA1zFv5VQGyYwft97ps2RgLKStTZjhhzYEZC2BeFyXbWlNQUKatSr02Je5Fq/JavWGrg2GVspWCxWmdS9vbz7FCfmOaDgur25MZWG1/mS3ZpvasNECqtiWDcwOubRdNe8HRMPygnWLmq7K5rN6I3+/vxVbmTgUJlgjGOkj4lAs+g2fK1995aoqN5t8TjnSeAeXr4KX5EL80T3GyfhXNX5173bkf4xewj/ELn0U8TvhbLuaCR3wNqRcILM+AGwRgxyntKXh4NQDm0yFASW+7HFGIwFUXEV0PllxT0nkH3BAQngCgOyXSn0+kF4JLC1V8+giN6CHuRH5sghhdXUxAvnvKOiO7gq8jmpDsO7ITsldkHyjmjuwnskuyc7IRxSzw+wZBEkZtwWAs/p2HpV2aojJOe4VV5M7kT662W5kqHlMfCMJaLfQgVB52QA/Uu9JYNTqFoMp2Y/EbY7NB9oPM8x7QXiA9KNU2zfuQt7r3Tt++hxTS73vARnq4cNxeV/1MoLE+AS/7FOUXOdit6M78GvBnHqBWKg6lwdsOVXITN7ei+RW67ExSovkTZPI+bh5RJQmn9oHSU9AM3LvO/UTz6C1bcDoB/xH8CFof3M/gDlux+SNOmhUKVTRvKQG6vADVY8MjFXxvhQ3A2SdpZ1ydmS/1MZZa+JYYH5eM0A472ui2tNEb0j6eC2m39Xx6+E+cu8toQPdm/doWY/JTt9S5+P8nyT4fBWfsqOYAHpEdoKPyOuIXCgP8Qku44aWcAB1RFKBDUQF0qSsAL6QF2D+oC7MOBYashhrDrS5khludKy1ZB+T9AA==",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "direction": "left-to-right",
+      "answer": "4"
+    },
+    "B": {
+      "column": 2,
+      "direction": "top-to-bottom",
+      "answer": "4"
+    },
+    "C": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "3"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit’s digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "PR_202502_IB",
+    "date": "2025-02-21"
+  }
+}

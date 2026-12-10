@@ -1,0 +1,32 @@
+{
+  "slug": "battleships-yajilin-6x6",
+  "name": "Battleships [Yajilin] 6x6",
+  "variant": "Battleships [Yajilin]",
+  "size": "6x6",
+  "rules": "Place the given fleet of ships into some empty cells of the grid so that no two ships are touching, not even diagonally. Rotating ships is permitted. Additionally, draw a non-intersecting loop through the centers of all the remaining empty cells. Clues represent the number of cells occupied by ships in a straight line in the indicated direction.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=nVbvb9s2EP3uv4IgsG9sIlGybAsYhsRrhwFtliUdikIwDEZmbK2S6El0kyhI//a+o+T4l/phhW3y9O7Ie0fpnVz/t1GVFr4UIxGMhSd8fMJJKAIvFJE/dD+v+3zMbK5jdqks5nqVrWuWfFb/ZnlWztjbR1Wscy0uNnZlqpi9//CnWFm7ruPz89wss7RQtdVVnZWLTJ2lpjjPs6/6/LfUlFbX9tfrG+nJwJPiOlepZnal2RIBJbvPtbbM3LM2Y1Zaw2pTaKaLtX1iqc7zmtxuRZUt4IStLCsxPyDWLUOVzJpNusrK5S9yCqdlmrYHm6UpVZ4/nbEbY5VFwDZVzda6KjJr9eKMXSwWmc3aUNphUakHprBR+QacUJlO3drcmDUIVGazXDlSqXZu4oi1Dqp0obKSoveKOGPTfKNrONeVrrHIhZab4k5XtLirNE0360wv2N3T64mARm0rlS1XluFmaIJoLZ11qsAeVVZEz5Rn4q9378S9yms9SHx3w6PZIOE+F1zi5/PZt+b2W8K58GeD5+Ymfm7mcTJ7Ec0/O/M2fuZDn8eB4NHETSPppvHITb4/bOcgwIwFV1gQAEv4JRchVvGZ4MGYgOkOoC0THs4DJCc6gKKIIHcNam2ChMs5+G5DXDJUMAf/VyzwCLvY7e2o0EpvGwVafvyM8fOW3EhwVVXmYX6LR9jSCXQk+xwTVJygxrtXOcxRmyQPZRr2eXxJLqTvcTnGWHWSaDgmbr2ZhmM6HtnvopPqZRH55OrdMPKp3P5VIe50P/doSGfR48LhvnNHLN34EU+PaAI3/u5Gz41DN753MW9xM6SMhJQgicqk7+/sUSjkCKfh7KGQEzwwsAMvQsPqYiYebBxLZ29j5EQCR3WdLekuOTsAjtLIDpE37PYJR0JGXUyE+K0dgM9+TNjtSXiAc9juE3W2HIN/t7+cIL7jH6KWrU0xYQgbB/DJHcPUjaEbx1vhvQwGyZA6dPeRP2W+GU2EH+1/qQHcbqp7NF60gPfUQa5MVagcV1NTrE2dWc3RDnht8nndRcauiwiHtV3qAKI+SM3oAMyWpal0r4tAvVj2xd+ZanG0+wNa6QHQvskOoDSr0vwQslV2cO3EdoAUyq4OgN0zfbgTGvQhAasOKaov6ihbsav5ZcAf+YDjPbjmg8S9X6ndTuLmQjR/UDvbNWTR/I0n4EPcXFHnpW4YOLm4IOgPmnk1Pzk/WdMW9D3YV9T5XDdBs0tOWkxzHSfNR8Ep1aXbgExemK+g21Kha5C9Q0HJnsw7T71ZmC+bLtYn2V+0jG+3jClLx5jId4zJbBmTdcy4K4kYn/Sc/0v5qf2f0sd3QsKiu+H98H33qkD36mvfZ/uvj5/rc71ij1zMiJINHjvFmapXdIB7dAe0V18dfiIx4CdiooSnegLaIymgx6oCdCosgCfaAvYDedGuxwojVscio1QnOqNU+1JLZgNnfQc=",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "direction": "left-to-right",
+      "answer": "2"
+    },
+    "B": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "0"
+    },
+    "C": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "21"
+    }
+  },
+  "answer_key_format": null,
+  "source": {
+    "booklet": "PR_202302_IB",
+    "date": "2023-02-03"
+  }
+}

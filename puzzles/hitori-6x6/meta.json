@@ -1,0 +1,27 @@
+{
+  "slug": "hitori-6x6",
+  "name": "Hitori 6x6",
+  "variant": "Hitori",
+  "size": "6x6",
+  "rules": "Shade some cells so that no two shaded cells are orthogonally adjacent and the remaining unshaded cells form one orthogonally connected area. No two cells in the same row or column containing the same number may both be unshaded.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTfb+M2DH73XyEI6JvQxU7ixH7L9dptQK/7kQ6HgxEUiqM2Xmypk+1r66L3tx9JO42tZA/bMDhhmE/kR8rSx/KvWlolZvBMpmIkfHjG4Yi+7Wf/3GZVrmL2U1YZm7HLZ1k85kos6mprbMyuP/0sxHIrN4qVplAsVXlegsuqrayYht8nw0pc33RrUJYZC9kPRss8f2Fy86dMla6Y1BtIU8yqQmY60w+s1oPUe2MLZrSTnxqtVVpBFFDLc3bTFm1TMk2UpYTerHmCTIjP60JjWtWVeY/QdbFWlhXyha1NtWVr9d7C+VnwET4LXT5BxE69xOwKyJRMtxBvd1Ae+H9oyc+CCwY7gkCk7ljNPdYsVVpX2Vco2O4MN+1ss+t5k1nYVmY0ZiIgLVQ4F79cXYl7mZfKS3w6udHKS7jPBQ/g6/PVt2b5LeFc+Cvvtfk9fm3u4mT1Jpo/Du784C7jV7A38SsP5jxO+AcuJoKHfCX4OEQAmH3iBWDmAJMRApMe4LsRxLE4kE6IY9yLoLLTHhA5wJRIeynTAAHY7h4I3T5Cigh7wNghDalKdABmxDHvAcTRi5i7VebUWC9lTlVmPWDiAlMnJSKOHmlEZXudRpTS235E7/QdgOPz6RC/7A9xJjhdlrsliLTCm9AdxPRoAdKuKDkgewuXQjRjsh/JjshOyV5TzCXZz2QvyE7IhhQzw2vleck4pKHSPv/Bx8u9rO09zAgOF5qXJr8ru/8x6UAQ1qpsAOXGPOaZHsZlD9pYdXIJQbV5OBW/NnbjsD/B9BkA7UwdQGlm03wIVTYb/KfzGCCFrLYDYC0rmMHlNnscMsGIGTZQyWGLciedasVhz28ef+YeT03xyL0kEAG89DmOjChuFqL5sdXxfqiI5jeYGZ9iXtYbs6s5Dg4cMhO6FhQagHt5cD/TOnoX3UgYgX/T+pj2BVz3mja/xklzKzgW/EAE6PLCfIW224bwPzS9ho0lvPdq2pWuva4iXu8F9d0s9x1jla7j8aFjdNuO0TvRMW4EO26P9O76X7ULc34nT3Uard7a8xj9o5ndl/7/pOTnTnPGnpQdwCeUB+hJhXX4kcgAP5ITFjxWFKAnRAWoqyuAjqUF4JG6APsbgSGrqzHsypUZljpSGpbqiy1ZeeR9Bw==",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "direction": "left-to-right",
+      "answer": "11211"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "312"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow.",
+  "source": {
+    "booklet": "PR_202401_IB",
+    "date": "2024-01-19"
+  }
+}

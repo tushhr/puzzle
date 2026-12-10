@@ -1,0 +1,27 @@
+{
+  "slug": "tapa-6x6",
+  "name": "Tapa 6x6",
+  "variant": "Tapa",
+  "size": "6x6",
+  "rules": "Shade some cells so that all shaded cells form one orthogonally connected area and no 2x2 region is entirely shaded. Clues cannot be shaded, and represent the lengths of the blocks of consecutive shaded cells in the (up to) eight cells surrounding the clue.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNb5tAEL3zK6o5zwEM/uLmpHEvadrUrqIIIQvbJEbBXneBJsJKfntmBiy8hhyqKlp79Hg7u/uWmUf2p4h0jEMa7ghtdGi4tif/gc2/45gneRr7X3BS5BulCSD+mE7xIUqz2AocWWuHVgAOIPTo70D4Vs7eAgB0QutQ/vIP5cIPwlcsfzdw1MCZf6B44x/AtcEP4ALQQxhAiOCOmXBoawfBY8YbMdPzGqY/ZGbSLBq4soi0HFNGwngn24wd2UYIEkznO6Li/qhiiBBprZ4XM7p1zlepT+q3JmjZVBb3JM7pVli6Er9KtCX2JV5LzpXEO4mXEj2JA8kZ8nuxrMAdSF2q8R+YqkOFgEyli6zQD9EqBl/qh8Ltiu0y1gaVKrVPk52ZlzzulI47p5iM149d+Uul12e7P0dpahBVNxrUKtGr1KRynRjPUgaD2Ub5xiCWUU7dm22SvblTvMtNAXlkSoyeorPTts2dXy14AQtWarsHqhJZYMyNPvbLWyy/ce81VsDyljr9u1/OuNErU3AXSFKP4FUD72Se0WVFOjbhmxoTvCdYvZjFdcX89INyjsDnXMhqhrBVf0lrpYOfSemSbhPAyfuoZrJirZ6KOldaefKxXLeRy7CSy6hDLt/ik+WOw9eqEvY/fWVOvf5J1n2p3aZ0p+GI7vAcsZ3eqvmWvYhvGYkPbHuJ2A47EXvuKKLapiKy5SviPrAW73ruLlZ1bjA+quUxPurUZvTZEvQO",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "1131"
+    },
+    "B": {
+      "column": 6,
+      "direction": "top-to-bottom",
+      "answer": "321"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit's digit for double digit values.",
+  "source": {
+    "booklet": "IPC2026IB",
+    "date": "2026-08-16"
+  }
+}

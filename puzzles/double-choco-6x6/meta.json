@@ -1,0 +1,27 @@
+{
+  "slug": "double-choco-6x6",
+  "name": "Double Choco 6x6",
+  "variant": "Double Choco",
+  "size": "6x6",
+  "rules": "Divide the grid into regions of orthogonally connected cells, each containing a connected group of white cells and a connected group of grey cells, with the property that the shape of the white cells is identical to the shape of the grey cells, allowing rotations and reflections. Clued cells must belong to a region containing the indicated number of white cells and the indicated number of grey cells.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/kpv-iyf-rt8",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRtb9s2EP7uX0EQ2DeisC2/xPqWOskwIM1ekqEoBCOgJcYiSokeRdWtjPS39+5o1ZLtDsOGQfbd8dHxXsR7WP1VS6fEHJ7JVAzFCJ5oNqR/+LXPk/ZGxezG1muj2DK3qWW3n2WxNUpc1z63Lmb3734R4kZ/0pliPlds43TGdOktc2qjbVkx+8KsA+eNLaUxX1hqy1KlXmUsVcZUP42XTMk0R9xLXepyw2THaeNsvcUgu1x7FfYwWWaXnTZOQYY27k77nKraOrtVzn+BhfSEVLncKtyBi25oDb9MlV6n0jBo48y5nwJasjus2VkvPTWMxTn1YqA0XL9hS1O33bKirjxbK2NhC0SXh8/U7R6T6DKDArC1si7Wyl36AD/yOxb4Rvx6dydepKnUIBnRWQ9Xg4SPuaD/iK++8tQWa82/JlxlG1XVay6i1WDf/BHvm+c4Wb2K5s+jeXU0H+M9j+Y8jgSProJakJoEcBLAaVCzYVCjoMak5gGcB/DqoKKgJkFNSS3CanFYzUBBCQ9QwhighL/lYgJh+QrywsuEX3cAKCvhEw7dY8ehpATM7wBWlfDoCGBF9Jm+A5C/twWr7HhAMaN4D/JDW9JccOmc3T0/Ak88+LWlTc9ewLY72jwm+QTfVzQRyRuSQ5JTkvfkc0vyPcklyQnJGfnM8YQGgySaEbvD8x9snJmHMF8P1hXSwOwsbbG1FUwkh2nhlTXPVe1eZKp4TAMnCAtT2YOMtVujy76f3pTWASsuvEIQR/OC/9q67CT6DgjZA8J114NS7VLTh7zTvTWdUA8ppM97wFp6uB6rXG/7keDu6BfgZb9E+VGeZCuOPb8O+Gc+QFJuORygGOPX3zeLuLkWzc9h5FruiuZ3oOO7uHlENiYcmSt4URu4vKyxkBUxGDwYGhreMZi3R/M9vUdreRjuIdgPYM+APWB+APN0iJvf4qR5EhzTv6UAaPLCfoIWKAqtw60CQOczUXlVndmPdcsmnP1rauKwo+0E6fI3nUCkthM0QydonXZyaBU7Ccf+fP+v2uhcjic9LFav4dCG//DWDBdX98b4ny6AzwdiWneRmwBfoCegF2l4wM+YCPgZ5zDhOe0AvcA8QE/JB9A5/wA8oyBgP2AhRj0lIlZ1ykVMdUZHTNVlZLIakPUN",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "direction": "left-to-right",
+      "answer": "141"
+    },
+    "B": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "2121"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202603_IB",
+    "date": "2026-03-13"
+  }
+}

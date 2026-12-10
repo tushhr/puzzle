@@ -1,0 +1,27 @@
+{
+  "slug": "patchwork-6x6",
+  "name": "Patchwork 6x6",
+  "variant": "Patchwork",
+  "size": "6x6",
+  "rules": "Place a number into each cell so that each region contains the numbers from 1 to N with no repeats, where N is the number of cells in all regions. Numbers of the same value may not touch one another orthogonally. Each row and column contains each number from 1 to N the same number of times.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=nVVdb9s2FH33ryAI7I0rLOvr4y3JkqFAm2VLhqIwjIBxmFiIJHqU3KQO0t/ecylRsmwPQwbbBM8hde65ou9l/c9GGiUiEQs/EVPh4TOLIuFPAxDtb9p9bvKmUBm7ks1y9azNEzt/keW6UOJk06y0ydinzx+FuCrkUjHJqk15pwzLq0YzJZcrtlRFwWrNmpVsWsaox1xXbKmrRuZVjRXVPVazB6NL5jE8fMme82bFKo39ayWb+pfZGXteKaOwlO8+xfSDjVIjqqXbAB/YZSeKdaJrWSr2TRYbxUr5HcoN4mxgSFdwDghxpg2SetSVLIrvgwKEJTP6GcvwXWzKipWbustHruHPDCEGV01eqvqD+OPiQjzIolaTuWdf9nQxmXOPCz7Dz+OLH7ze3OunDf9h6XQxed3+lb1ub7P54k1s/x6myTC9zl4xXmavfBbybM5PuAgEj/gCshERpwPhB0RA2rPxQMREILwjQrtjh4jHjyCUZwN+dQFjwaXBO7m9xr+gwT4X+HABj13Yh2d2vEECYuvb8Tc7Tu0Y2vGT3XOOMJ4/E57v82xGHnwfAKZaEADARQtCAERuQQSA7FoQCy9wIAAIHQgBIgcigNiBGCBxIAFIezWUiT/bAYHnpAFCB0KAyIEIIHYgBkgcSABSB1ICTjpF2qlLO0XaqUs7RdqpSztF2qlLO0Xag1EIBE6N7IQ9wEropAPa1gPE6Vfo9QYuaABAf49WgLb1gFacnQB2RiDYPZIehLStB1jpj4ReVeSMRvAWOTsRgka7QXsQEXBBI0hHThrdbDhgevGxk44hHTvpGNL0V+/VehATcNIxpGMnHUN6+LtAIHFqCaRHoD9TUkucNLrrcKYJpBMnndAx9nFoxTpAQXyxZXFmx8COkS2XmLrBZDKn8ug+0Hjn7Fc6FXSm4Usd6to2JXapTSkLdKoOn2lTKbODVdUYxdG0eK2L23pjHnAX8My2PGG5tiWOqELrdZFX4335Y6WNOrpEpLp/PLb/Tpv7PfVn9O8R0d54I2qZm2UxphqTj7DtYyOmlM1qRNzJBvdjvcrXYyW8lLGBRo4tyie5F60ccn6b8Bc+4UtdrjnOFkfk06WQZtsTsf29bczu9hDbP3ErfM62p3QpzLltxWijdtMM0/NuSvQXu4HYs669TzG/xDzCdYHpV0z3+/r2KptvbwSnWKdWgKa81N/gt/VCGG7vkNGc77yTdqW73rqIdB+cWMtuwRlPBuP+YJymrW+a7fvukiTf7YneXl+31Dtd07/rRefHLKeLt/ZEpu+6mXcvzf93B/5n4b90VafN0cIDfaT2wB6tsY4/KDPwBwVFAQ9rCuyRsgK7X1mgDosL5EF9gfuXEiPV/SojV/uFRqEOao1C7ZbbfDGxs58=",
+  "answer_key": {
+    "A": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "321231"
+    },
+    "B": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "132312"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow, including given digits.",
+  "source": {
+    "booklet": "PR_202402_IB",
+    "date": "2024-02-23"
+  }
+}

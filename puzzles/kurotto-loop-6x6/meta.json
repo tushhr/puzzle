@@ -1,0 +1,32 @@
+{
+  "slug": "kurotto-loop-6x6",
+  "name": "Kurotto [Loop] 6x6",
+  "variant": "Kurotto [Loop]",
+  "size": "6x6",
+  "rules": "Apply regular ‘Kurotto’ rules. Additionally, draw a non-intersecting loop through the centers of all unshaded cells, except circled cells.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTLbts6EN3rKwgC2bGFZDt+aOc4SVHUSR/JRRAIgkFbjK1GFn0pqklkJMhntL+XL8lwJFfWo4u2KGSPjw7HnENyDpP/U64EG8DTHTKbOfB07R5++7b57J7LUEfCJR9SJbWWxJtKufHZONUrqVwyPXvP2HiziR6IEss04oq8PH8vkl+efxCVRiJ5e9A5hs84CEIdyphH0cNBZ0ICxe8IJ7GM34SxFioRCx3GSxJBCaJXSqbLFfwKshA4TOQNgf+SNE5WPBAB8FGUmJnE/UJsNFmEahHteFOUfTw9ZTc8SoTlObhM27c86lBGO/B1qP9EF3I9D+mTRx/41zAKY+Cpb22zL+42m7me/8iy/0o4LOGFu4V47m5pp09djx5R1mO0T32YfGSISUn0kLApKKCObZjDgWHGZcrQMQTI+pky7FYZqOZgzetdzQGjXCl5N7uA09CQuKvdNoAahozmuzQ7y1nUcdiSPjDVG+mossm25o5ac0dGeI2FNZ3iyjoYL2GDWdbFeIzRxniIcYo5JxivME4w9jD2MWdgjsiyvG4fWzt//gKbrrlI1Q1fCOiPiVxvZBJqYRqFJjKaJcWYi83GkIvT9VyoCmU6G1qsmhcuY6lE65AhRbBsy59LFdRmvwNzVIjc5RUq3/UKpVVYecdOqDBrrlcVYs413ArJKtxUZwKfVgVoXpXIb3mt2rpc86NF76llDLmhcHSw7z1jxJGbjVn2Dqyw51uWfQYnnrnZuTGiR7G3oDUwqQPwpIRXOG7QJCcdG/A54D7YD+A1wHr/Z59cL7s0dwHLjnACA+lafgO5uRTznt8eQOxtST6SpIG8TYtcbPExKi7+0iK7W8o2MJdtUF12sS4ju3DR9I807994NcEj/zE/Due3rsL9K+ofmfq+sJxUra4DusV4wLYarOAbHgO+4SZTsGkoYFs8BWzdVkA1nQVkw1zA/cJfZta6xYyqustMqYbRTKl9r3m+hegV",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "11"
+    },
+    "B": {
+      "column": 2,
+      "direction": "top-to-bottom",
+      "answer": "11"
+    },
+    "C": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "11"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit’s digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "PR_202504_IB",
+    "date": "2025-03-28"
+  }
+}

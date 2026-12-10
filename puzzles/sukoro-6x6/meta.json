@@ -1,0 +1,27 @@
+{
+  "slug": "sukoro-6x6",
+  "name": "Sukoro 6x6",
+  "variant": "Sukoro",
+  "size": "6x6",
+  "rules": "Place a number into some cells so that all cells with numbers form one orthogonally connected area. Numbers represent how many of the (up to) four orthogonally adjacent cells contain numbers. No two orthogonally adjacent cells may contain the same number.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRti+M2EP7uXyEEBy2InPOyefG33F5SCnvba7PlepgQFFuJ3dhSTpYvG4e9336jsY3XTloo5XAixo/m5ZFmHmdfcq4Fm8AznDKX9eEZuiP8j137q5+n2CTCI6v8oLQii2eeHhPB5rmJlPbIw4dfGfuY8EAQTmSeboUmsTSKZCoVJBBJkoFJTMQN4UlSIafYRJV3RnZKp0RJQZSGnHslwe9MAiWlCIwICfDkPfJYeWtx1CIT0pBInUjK5ZmoHeQX5Kf8SIz6GfLlup2Lh38DQQgpq0Nqw2NZE4DcQPCk/jUm5UgJ42yxjMPxygS9N4P38JvL7ASHP4izR5ZKE8GDCML0AY6g1eltoJI8lW8G9wSygqPNEsb72GRwYdWbhhPHStYn4hoCbUQsgyQPY7kn+/irkFVcjyww01/2ColIj+b8Not4CAWRdI/9tlyyHU8y4fh9bLK7dnzap4wO4N+n6280y0N1yOk3hGdr51L84V2KjeevX1jxZ2NOG3PlXWB99C50cEc9n76jbMTomK4ZHU4sMKRQyqZndDS1AKSugbu+BUYNMEHgVchk1AmZDjohM9cC87oskOkjpc81pQmjeHebFQypgcA66O5qA8KWGDzA9QmOyIohru9xdXG9w/UBfRa4fsL1HtcRrmP0mdhLchx/OEZRlc//sG3HVrnewTRCz1bYLphYnfKkeb+HmdKCQvtoppJNVvl72HyGWDmsLShR6pjEsu0X76XS4uaWBUW4v+W/VTrsZD+BjlpA+c1pQUGsg6QNGR233rFfLSTlJmoBW27gG5VF8bGdCS6lTcDwNkV+4J1qaXPmF4c+U4cGKj1SaCfoZ2zlMfOKOSt+KUe01hErfgd9fPCKRysPn+LIwbig0wDMRWN+wn1r3Vdz7oL9CPYYJhrMz2B2x7f46PnFE6O21DtMYE2aqq9At6Ri34HsFg7k01dXUu5UOq8q2rGfI+N6o+Y9bXgPG97WLHlbq8u7OpjlXTZ08/ADSM/WL2VL3P/0kXr9dfhBYn+uZKf0TeUBfEN8gN4UWYVf6QzwK0XZgteiAvSGrgDtSguga3UBeCUwwP5BYzZrV2aWVVdpttSV2Gyp13rz1w5a3wE=",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "direction": "left-to-right",
+      "answer": "X232XX"
+    },
+    "B": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "1XXXXX"
+    }
+  },
+  "answer_key_format": null,
+  "source": {
+    "booklet": "PR_202304_IB",
+    "date": "2023-03-17"
+  }
+}

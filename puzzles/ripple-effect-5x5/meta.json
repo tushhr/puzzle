@@ -1,0 +1,27 @@
+{
+  "slug": "ripple-effect-5x5",
+  "name": "Ripple Effect 5x5",
+  "variant": "Ripple Effect",
+  "size": "5x5",
+  "rules": "Place a number into each cell so that each region contains the numbers from 1 to N with no repeats, where N is the number of cells in the region. Two instances of the same number in the same row or column must have at least as many cells between them as the value of the number.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRbb9s2GH3XryAI9I3IrIvVRG9umgwDUrdrMhSFYAS0TNtCJNGjqDhVkPz2HlJ0LNkedgEG2cTh4Xfj5Xz1nw1XgsVszMJzNmI+viCOWRCcs9CP7H/kvrtcFyIhX/PNphDkarkUmSZXT7zElE0avZYqITeffmPsS8EzQTipmnIuFMkrLYng2ZpkoihILYlec90xSqxyWZFMVprnVY0V4dxqslSyJD6B85Rsc70mlYT9RnBdvwsuyXYtlMBS3vcicmmz1Mhq6S7BGbnbSlC15lUmamNlFmtevjk6e0spuSVSoaqiKStSNrUma/6ILWlSCI4Zr0nJqx8u1VzorRDWvzRLJs4jLxqxy9OlOHsXfMRvUtVb5HsQPxJyjSz2HEquHsTCJP6ly2p2KCoNQxNgka9y/banRa5w9ubcXHyu4Gg88iormkVercgqf0RFnd8Z+3x9zZa8qIWXmqv02WjmpTSgzP59OnuldbOQDw19TTFlFzPvuf2aPLf3STp7Ye0fe3i+h7fJM8Zp8kzDgCYpnVAWMRrTGaNjS3zYE/HYECFFbpMPfr71/r7zHjNqt3F/i4ekYbeLcrwAt2vrHNjxDtWwNrTjRzuO7Di24421uUIa3w+Y74c0CVCCHwJHHR5Fe4wH7wcOB7B5w/ANnG8Am9DxIWz6OHI2Eex3OIR95Gwi4PHO3sTBuVg8Bo4djmHvcAS+j8fOPjI27109wDtfHzjoYd/ZjAze8YjTx4GLafZlMQ7smz22SztGdoztcb43V+95qTkb9yHyP0Hmxd3aR0amUpW8wMtz80upKqF6c7x8JSgeIa1lcV83aomOQhP7hJnlOkkNqELKTZFXQ7t8VUklTi4ZUixWp+znUi0Oom95UQyIrncOqCxXWTGktMoHc/uUB0zJ9XpAzLlGp63X+WYYCYcyLEDzYYn8gR9kK/d7fvHoE/VoJssN9dIQXSA2Ir9I2glrf4U2e92Atb9D5Z+SdmpEnlKrRijJ9oYA8GoPv9l1gy470h8BT4FjqB/wO+ChstsvSdreMWpSfbABDKSlfES5Noqdo9g5NpTS3pF0K65buYymI0xsxbuFE3WH+7oN7Oo26LButzFTd3eh9zf/Q9EXs5fuSkb/qtX2G+d/64N/K+4nJzupTioP9AnxgT0pMscf6Qz8kaJMwmNRgT2hK7CH0gJ1rC6QRwID9xcaM1EPZWaqOlSaSXUkNpOqr7d05ln0Ew==",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "direction": "left-to-right",
+      "answer": "12132"
+    },
+    "B": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "23121"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow, ignoring outside clues but including given digits inside the grid. Enter X for empty/shaded cells.",
+  "source": {
+    "booklet": "PR_202503_IB",
+    "date": "2025-03-14"
+  }
+}

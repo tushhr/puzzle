@@ -1,0 +1,27 @@
+{
+  "slug": "fillomino-x-sums-6x6",
+  "name": "Fillomino [X-Sums] 6x6",
+  "variant": "Fillomino [X-Sums]",
+  "size": "6x6",
+  "rules": "Fillomino: Divide the grid into regions of orthogonally connected cells. Two regions of the same size may not share an edge. Clued cells must belong to a region containing the indicated number of cells. X-Sums: Each number outside the grid is the sum of the first X numbers placed in the corresponding direction, where X is the first digit placed in that direction.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tZRLb5tAEMfvfIpqznvgYZ43J417SdOmdhVFyLKwTWIU7HV5NBFW8tkzM2DBAjm0UrRm9PdvX7PL/Mn/lFEWCx+b5QldGNgsT+fHm9BPb9oiKdI4+CKmZbGTGQohfsxm4iFK81gLTZyHz1ILwQTBjwHLt2r+FgIQP1W/glO1CsLlq6h+t9Jr5Tw4YbwJTmBZEIRwAWIiwIGlgAkDB1fidRHYBAyjJbZDBDc+A8cgYLXAZdAZ4ZoE7BZ4OoFpu6/nEfDbEf6kBwyD53QWMTAryq1DzCHhbDvJGZbbX9nyibhngndj8A3dn2/IFRBlmXxezfGNFHTNzRHsQQdOm/Fkk+MCb1xUFsevHHWONsdrHnPF8Y7jJccJR4fHuPTONC20Ha6Zunn/r7FysEggl+kqL7OHaBNDwLUlmB3K/TrOFJRKeUyTgzoueTzILB7tIhhvH8fGr2W27a3+HKWpAmqnKGiTZJtURUWWKP/5NShkHxU7BayjAp2V75KjulJ8KNQEikhNMXqKervt2zO/avACGmzk/ghaaKGBfTKhH1S3ovpW++BsU1Hdogu/B9WcTFgblqqAS9ZEedXKO+4nddmUtI76ptEo71HWF7O6rsnPIKwWAmifC55NEvbyL+bK0/g/ZrrG04TQuY+6Jy+38qk8O4hKefpxulabLsk6XVIj6dIpPjldf/lavwn9n76AXa9/knVfGrfJbNRwiEc8h3TUWw0f2Av5wEi04dBLSEfshLTvKERDUyEc+ArZB9aiVfvuoqz6BqOtBh6jrbo2w88Wq3c=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "442513"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "455513"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow, including given digits. Enter X for empty/shaded cells.",
+  "source": {
+    "booklet": "IPC2024IB",
+    "date": "2024-08-10"
+  }
+}

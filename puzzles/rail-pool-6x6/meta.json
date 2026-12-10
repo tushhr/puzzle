@@ -1,0 +1,27 @@
+{
+  "slug": "rail-pool-6x6",
+  "name": "Rail Pool 6x6",
+  "variant": "Rail Pool",
+  "size": "6x6",
+  "rules": "Draw a non-intersecting loop through the centers of all cells. Clues represent all the different lengths of the straight line segments that are at least partially contained within the region. Each number within a region must be represented by at least one line segment.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRfT9s+FH3Pp6j87Ic4SfPv5SdgsBfGxq9MCEVVlZYAFWnD0nSgVPDZOffaVZImaNqmNa177vGxfe343M2PbVpmMsDjhtKWCo9re/zzbfrun6tllWfxSB5tq4eiBJDy69mZvEvzTWYlisfaUysRjpD8U2L6Vk/eEiGkmlq7+v94V8/iZPoq6+8NDBs4iXdoL+KdcMYiTsSxkJ4UvphK4TJxtCcgU5D5Tkj0f/jQGuhyfSLGOgocjyI1QjYcuw7Fro5CxZEacYwZb/YLB1KkZVk8zybYaKXVnMC414FhZ5y1w+0VNiJrl9tP3Nrcjrk9Z80pllFeINUYyTs4pnEIHBkcSeXbGuPsla8ajW80PjTBXoP3FWAfhIM2doDdRh8afYA5QzNn2MI0NmyNDc3YsI2hj4w+gj4y+giayGgiFxinbjSOrTX4B9Ya/APvNR4wjpb5NoZekR4Hds3HdsKtx63PxxnQrbGsxPX51urnLzDuLq6p2BT5bLMt79JFJmK+3ZK59XY1z8oOlRfFU75cd3XL+3VRZoNdRGa390P6eVHeHsz+nOZ5h9Be7VCLZbnIu1RVLjsx39gOs0qrhw4xTyt4e/OwfOrOlK2rbgJV2k0xfUwPVls1e361xIuwxKJYPQm8JRSIiMpAFNeXsv4M67UKhawvUQe+xPWEyoAuGWQY+FNIB/C0gdfcT+hEk8oGvjAY8AZQH8zsXDPf4qS+koLWOebRBMWq+IlceRjHyHSO3SSidR66Z7O9LR63RsuuP/o4XbdJl6BOl9BAurSLf5xuNH3Vb8L+rRqsS6wui39W5X5p3RfjtqIcNBzoAc+BHfSW4Xv2At8zEi3Y9xLYATuBPXQUqL6pQPZ8Be4Da9Gsh+6irA4NRkv1PEZLtW2GssXoHQ==",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "direction": "left-to-right",
+      "answer": "5"
+    },
+    "B": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "13"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit's digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "IPC2023IB_round123_v2",
+    "date": "2023-05-27"
+  }
+}

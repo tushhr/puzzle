@@ -1,0 +1,27 @@
+{
+  "slug": "arithmetic-square-3x3",
+  "name": "Arithmetic Square 3x3",
+  "variant": "Arithmetic Square",
+  "size": "3x3",
+  "rules": "Place each digit from 1 to 9 (1 to 16 in Puzzle 3) into the cells (a different single digit in each cell) so that the indicated equations/relations are correct. Evaluate from left-to-right and top-to-bottom (ignore the usual precedence of the operators). It is possible for expressions and partial expressions to be negative, but not non-integral.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRdb9s2FH3XryAIDEgwJtWHPwXsIc2SoUCaZUuGohCMgJZpWygtehSVBgrS3957r5yZkt2HPRSG6MvD+3FI3sPq31paJSZiLJKJCEUEv2QQiyQciMEooi/c/R4Kp1XKLmzh1hvlipzdUzS7epabrVbionZrY1N28/GDEHda5oopma/ZolgVji2t2bCIOcOm7IT+oxErSnZXN41WLDmFCYBurViutK7YiYTI5VJZVTpWFeUKvNpUEEWJ0e+UVRgkHUUW5aLIpVMLpoCbK0xZvbNKtxZDsrmxVuXunF09SQ0uqiWm1dKdOXNmi9XaMVkugOAWgblxDtZPilVpIByL1FUtNdtCGrVQJezSLAk3W2WlM7Y6PWcfgGXFtqaqijnwXhrL1DOEwJyYQIGttK6ARD4OBzBXrFQrYPykfokv2bx2rDT4lWdwQGplpT5n4s/ra7GUulJBhncDtzQLMh5xwWP4Ij77xqt6Yb7U/BvB01nw0vydvjSPaTZ7Fc0/e3OyN+/TFxhv0xcej3ia8QsuBoKP+AzSThB45lAK0wuehH0gRuA3D0gQGIYDgihLMu0FDSIEfvUACvKAIaV95wGDXo4hcfUKD8cIRHASiIQIjSjt2d5nNOylHVGQV3hMdd7vj2BMdXwPOhMv6YTOxGMyoe3tiBBAVXwPOhEPmFKID5BHlHi7icJ+3iikDcbhf15wkRFd5+e36xwKLq01Xx/vQaYOHN82ebgAYdcUHNP4AO0hmoTG32kMaRzSeEM+VzR+ovGSxgGNI/IZY4MFQRaPRYy/0PvDzr2nZmW3xm6khg7ezS+NLZX15vAWWMWhmXll9GNV2yU8MzwlKQjCynozhxAf0sZsdVF2/VpBH11CUC1Wx/znxi562b9KrTtA+6h2oLywue5CzhadOd1AB9lIt+4Ac+ngCa7WxbabCQ6lS8DJLkX5RfaqbfZ7fg1ATAHPzWbLgyyB12SEj8U0bS5E8we23v5VEc1f8Fp8TJtbfCwyTk0EDUBOMZhXe/MTraN12YJRCPYt2tilYH8Gu9+RzV2aNQ+CY633lAFNvjFPwLflgnNgO4cdZdw7k3Zl9+ztSmInXxDlt4UjxJM9cTRb4mgdEG/3g7zbG328+Qmkp7PX9k7C//Vm+4L/Sfp93unO2KPSA/iI+gA9qrIdfiA0wA8khQUPVQXoEWEB2tcWQIfyAvBAYYD9QGSYta8zZNWXGpY6UBuW8gWXzQKyvgM=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "direction": "left-to-right",
+      "answer": "879"
+    },
+    "B": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "345"
+    }
+  },
+  "answer_key_format": null,
+  "source": {
+    "booklet": "PR_202305_IB",
+    "date": "2023-04-07"
+  }
+}

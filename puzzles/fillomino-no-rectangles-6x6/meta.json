@@ -1,0 +1,27 @@
+{
+  "slug": "fillomino-no-rectangles-6x6",
+  "name": "Fillomino [No Rectangles] 6x6",
+  "variant": "Fillomino [No Rectangles]",
+  "size": "6x6",
+  "rules": "Apply regular Fillomino rules. Additionally, regions may not be rectangular in shape.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVXbbtswDH33VxgE9iYUTpyr39JLhgFttrUdisIwAiVVE6Oy5cn22jpov70UnSC+7WEbBsUEc0SRJyaPkv7MuRZsjMudMIf1cLnOgJ6RYz6HdRtmUnj2PJRSRWGsbH+h7Guxzni8kSIN7IsXHiVSsFmebZX27MurL4zNkkS+Vg7pHGNPPvXP8XMtNqGKUzvir3asMnslbF3myyXXdhjb6ZYn4oR9nc/ZI5epsPwecXQCy4c+MHp6ELzDWkWrEN59EA8bkeYrxCGwdsW1tyuWnh+8seLH0Z0c3Rtvh3bh7aA/Ac+HU2ADBiMIGAwcAwwAC5oiCPSawNgAbgWYNoAhRcyOSceUtBIxcQ0wrADDRpUpla1ETOsRyL9Hv+L+8CvGDLjW6nl5g53IMO7AZNjawGNzOtwne4tvhRUu2XOyDtkh2UuKuSB7R/aM7IDsiGLG5r1alu+OaJjK9Q++afUij1ZC2wulIy6xtWcqSlQaZsL0GFIll2muH/lagEdzwgiL6VQNkkolMozrceEmVlp0bhnQTFRH/Erph0b2Zy5lDSjVVYPWoV7LOpTpsPadOlRDIp5ta8CKZ6jGdBsm9UwizuoEMl6nyJ94oxrK8kDnzYIXsIyWEsAGotRGRkNTr5ix4jOOXEVyrPiOIrryioXRkA80ZDggPm6yProXR/eO9o13VoI9B/0F+iMUBrr36DYHtvjm+cWtkTErTimBcSFSv5AuZaHvpfARqLyScifNH9RTvo+lQZ8R4/2RDtrukbZxS9rGa9JGf7qnXfZzeflXnKuXVYPwNHgr2+H80S1WvQv+k7Rf9pJTulN1CHcID9FOge3xlsYQb6nJFGwLCtEOTSHalBVCbWUh2BIXYr/Rl8nalJhh1VSZKdUSmilV1ZoPj4e/RbzGCPwA",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "2211"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "21111"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202306_IB",
+    "date": "2023-04-21"
+  }
+}

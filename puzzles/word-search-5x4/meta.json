@@ -1,0 +1,26 @@
+{
+  "slug": "word-search-5x4",
+  "name": "Word Search 5x4",
+  "variant": "Word Search",
+  "size": "5x4",
+  "rules": "Find the listed words in the grid. Words can be found in any one of eight straight directions. Three words will not be found in the grid.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVVtb+JGEP7uX2GtVKknrU6sDcb4G72kLyoHbaCJThaKFtiAdcab2qZJHeV++83MLsnakFY9qTKsZp+d9/U8rv48yFLxIR/wMOY9LuAJe30eBDHvj/DXs88iq3OV+De63PhzJcv1zr98lPv7XPHxod7pMvEnH3/h/Mes2Pj1Tvl5VtVq4z+AQeVnBWHbMtu8Jx+Vv5aFv1L+nT6AAZzL4m9fF8rXd77Ktrvar+pSkrDJSrWuM11U778LLha7Uinr9iHLc7/QdcvRSyBQ5rMpv5N5pbzUFrL0UhYyzgL6L780ky8pbsKl99RcJU/NbZIun3nzx6sYv4rz5AnWafLEgj5LUnbNoGFMsCU4GyAwdoAIgbkDDBH4+RUIuyYhmVw5AJk4UcIYgcUr0CeTmQOQya8OQCauxqgDDMhk6gBdkwGZOLVEvU7qEZk4qUfdKEMycVIfik7Y0PbwymQfE2Z6Mp1dm2AGNEXOxgvTTQOarK9mMxPDgCaN6/H8BYQLFHSNn2hdwM3yJqT1gtYerQNaJ6RzCRcuxIALvNMAsg0iLvBuUA6HXGCPUe7HXGCvUB6MuMCaUY5cGXQwK5LBFjtHMviMrM8BxIpsrH4ffEJjKFYIseDNoxwCyCE0soDBDQIrg76w+gL0hdUXoC8cfWH1I8CHgMc92AzdjYDsBGRnNpB2AGnHPWjIDbXlA619WiNq1xDHxPPSAHJwHqjmW3Y4q/NDeSfXCqZ1kgE7XGRyqwuZMxhXVun8trLnCY05J6w47FeqbEG51vc5OGiB2bbQpTp7hKDabM/pr4B6Ot4fZJ63AMOrLWidleu8DdVl1trLstQPLWQv610LWMkaeLjaZfdtT6qo2wnUsp2i/Cw70favNT977JF5bK3398xLQx4YOhwlzZg3P8H8OIzJm9+BDz8mbK//gmsBSkwZjBbM2v6Q19la5xoiWwzmJ4XZ5gGIl0bEl6ncrr4P4DPjH5d36PeGrFD1g1EVPZCnVuZALrD9BFvTytuJCfFbkjYLzvDwB/KAosnOmNIealtB/SlzOghVQisOG/35YFUFssOY6msmx9rif6iNvhwvtaFoqkDpTBVY3P9bwWj5bG5T/Kfv2beS4pE88Eol3enxL95B3i988tb5kWLePLesc/b8X4no0ZKELs/yBMBnqALQs5Rg8RNWAPxk/jHgKQUAeoYFAO0SAUCnXADgCR0A9gYjoNcuKWBWXV7AUCfUgKFcdkiXHklfAQ==",
+  "answer_key": {
+    "A": {
+      "answer": "NOVA"
+    },
+    "B": {
+      "answer": "OATH"
+    },
+    "C": {
+      "answer": "VAST"
+    }
+  },
+  "answer_key_format": "Enter the three missing words, in alphabetical order",
+  "source": {
+    "booklet": "PR_202605_IB",
+    "date": "2026-05-16"
+  }
+}

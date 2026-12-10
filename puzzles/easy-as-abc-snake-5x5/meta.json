@@ -1,0 +1,27 @@
+{
+  "slug": "easy-as-abc-snake-5x5",
+  "name": "Easy As ABC [Snake] 5x5",
+  "variant": "Easy As ABC [Snake]",
+  "size": "5x5",
+  "rules": "Follow Easy As ABC rules. Additionally, shade some cells to form a non-intersecting path of 1-cell width which does not touch itself, not even diagonally. A circle must lie on an end of the path. The path cannot pass through cells with letters. A ‘-‘ outside the grid means that the snake is seen before any letters.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=nVTbbuM2EH3XVwwI7BsTSLZ805uTTYoCiXtJisVCMALaom0ilOiK1DpRkKCf0e/rl+wM5W0sW0UXC1n08PBw5ojkof2zEqXkIz7m/TEPeYRPP4x5P+7xfg//8Q33z71yWiZwJewzTC1MLy4hvSvEo5zD1ZPIt1ryaeU2pkzg5vZnzq+N1mbX4peVlvYcPvQ+4m+aZcopUwitnz/0LsFuRCbBmlzCUmptwRlYmTIHAYUpzlThZGnl0qliDVvhNmBWEJ0RFXYqw/5uo5YbyIy0OMHh9Aq7ylmpV5SfMPlFFpApsW7KnsMUlqpcagl5ZR1oJcEUIAqQRUb53Ub6Wudwv49gKQrKtBUWFW5KU60R83p3Coe1dKSTMv/z199n+IKpnFX4aZRsXaoMcikKmixQJGKWFhGUBStR3ULiR0vU8Pyei/9yfc1XQlsZpLRF+MyDlEWMsx6+EZu/1bM3D0zmwUv9e/JSPyTp/JXXf7yH4/fwLnlh/QFL+hjPMO4NWZKyKcPMlI37QQTeLjw09NCIoLMDzpgAZMTfGJMjRuzTNjk8MPRTsM63KVHoC/1LQT1R8oLtZ1JI7BFnoizN7uEOj5ZDHs4aRDgw5qzZu4fbBvXJBx30SQcdS1z7Qj3f3uO68Lrv24++DX078O2N51yhpCiOeRSj5nGIeqkz8B0c/uRJl76NfTv0k0e05EGQxqNm5/D5zoj2+K4qV2IpcZdnVb6QJczQEkIz3GZmjX6w+/HEHw/uscIzW5A2ZqtV0eapdYFHrXOIQJmtu/gLU2ZH2XdophbQ3CstqFn8FuRK1er7jWshOTquBSyEw1vIbtS2nUkWri3AibZE8SiOquXv3/wasCcWsKXJtyxI+3QJko0mST3l9U94Pg+cxuvf0Ee3ST0jG6WMIZdOiCf1MLxqwnGI8SdPIPSyQSNCZxgP0QMYfsawdYrrX5O0vueMCl342RSy3HxBsY0Q6qPUBX5Oyg4WpBmxVWYeqz3Xn/PpkV6qstdL0vd6KWzkUnQs198sLbk3PyS3xGtTWaW1UF16J/PXZi/C77zFmvvr8Nb4MWP/r3+f9n4zZaflEO5wHaKd7trjJwZD/MRKVPDUTYh2GArRY08hdGorBE+chdh/mIuyHvuLVB1bjEqduIxKHRotnQc++go=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "SSBAX"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "ASBXX"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the alphabets in the direction of the arrow. Enter X for empty cells. Only enter the alphabets within the grid, not outside clues. Enter S for cells containing the snake.",
+  "source": {
+    "booklet": "PR_202403_IB",
+    "date": "2024-03-29"
+  }
+}

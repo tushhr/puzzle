@@ -1,0 +1,27 @@
+{
+  "slug": "masyu-deformable-6x6",
+  "name": "Masyu [Deformable] 6x6",
+  "variant": "Masyu [Deformable]",
+  "size": "6x6",
+  "rules": "Draw a non-intersecting loop through the centers of some cells that passes through every circle. The loop must turn on black circles and travel straight through the cells on either side. The loop must go straight through white circles, and turn in at least one of the cells on either side. White circles may be shaded to change them into black circles.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNb5tAEL3zK6o5zwGMP7k5adxLkjaxqyhCyMI2iVGw112gibCc356ZActeIIeqitYePd4OO2939pH+yUMd4YCGO0QbHRqu3ZV/3+bfccziLIm8bzjOs7XSBBB/Tib4FCZpZPmOvGsHlg8dQPk7ELwX03cfAJ3A2hf33r6Ye35wwOL3CQ5PcOrtKd56e+iMwPPhArCL0IcAYWQzMT4SlOZI8uMxeYAQaq1e51MSl3FFhO6AJhyEZayXSTS/KdnesI3tO8R26uyAyzZZt22FYbeNFeG9hjiSPpENdCTO6ACwcCV+l2hL7Em8lpwriQ8SLyV2JfYlZ8BHaFm+25cWluM/MDWSegapSuZprp/CZQSetBqF2+abRaQNKlFql8RbMy9+3iodtU4xGa2e2/IXSq9qq7+GSWIQ5cU1qPLkDSrTsfEsbTCYTZitDWIRZnTR03W8M1eKtpkpIAtNieFLWKu2Oe35YMEbWLBUmx1Ql8gtI/bEyCvusPhBd/vMNVjckSluvGLKnij9w7fAp0nsELw6wQeZZ3RZko5N+LbCBB8JVlfyumR+eX4xQ+A6F/I2Q9iov6RVXpNnUrqg3fhwdh7lTJqv1Ete5cpVHn8u1z3JZVjKZdQil3fxxXJHwaHshP1PH6Tz780XWfetcpvSrYYjusVzxLZ6q+Ib9iK+YSQu2PQSsS12IrbuKKKapiKy4SviPrEWr1p3F6uqG4xLNTzGpc5tRp8tQR8=",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "direction": "left-to-right",
+      "answer": "11"
+    },
+    "B": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "2"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit's digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "IPC2023IB_round123_v2",
+    "date": "2023-05-27"
+  }
+}

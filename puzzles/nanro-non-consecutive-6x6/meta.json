@@ -1,0 +1,27 @@
+{
+  "slug": "nanro-non-consecutive-6x6",
+  "name": "Nanro [Non-Consecutive] 6x6",
+  "variant": "Nanro [Non-Consecutive]",
+  "size": "6x6",
+  "rules": "Nanro: Place a number into some cells so that all cells with numbers form one orthogonally connected area and no 2x2 region is entirely numbered. Each region must contain at least one numbered cell, and every number in the region must be equal to how many numbered cells the region contains. Two cells containing the same number may not share a region border. Non-Consecutive: Digits in adjacent cells must not be consecutive.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRbT9tMEH33r6j2eR58v70BH/SF0tJQIWRFkRMMRDgxdZyCHIXfztnZNbZjo6r9VDnZnJw9OzO76zObn9u0zCjA44RkkoXHMV3++qb8NM/Vssqz+BMdbauHogQg+np2RndpvsmMxOK15tRIhC2Iv5aYvtaT10QIsqbGrv4e7+pZnEz3VP9oYdjCSbzDeBHvhO2JOBHHglwSvpiScHxJIKrFcUm4liSclvACSRy1SyJWuK0i4hheQyCVxQlvmoQBibQsi+fZBBusZNU6rDeYwLIzXmzzeIUNUO3w+B+PJo8ej+esOUUay/XJkiFtlOCFwJHGEVm+qTDO3PJRPGPch29rTQAcar6DZRxfx/G7GHECHSfoYsQMdMwA+kDrA9QQ6hqkPuzow0ZvAzsKh9DIQ2YMTaQ1UQeH0EdaH3Vw6AC7jG3TJNtUcfAL3MSxgZUe3DtGDOBmbYsRDxj3yLxHtoX7tnHw13z8Jzy6PPp8LYF86wwjcXAn78//wHj38ZqLTZHPNtvyLl1kImZ3EHPr7WqelT0qL4qnfLnu65b366LMRqckmd3ej+nnRXl7EP05zfMeobzeoxbLcpH3qapc9v7zm99jVmn10CPmaYXesHlYPvUjZeuqX0CV9ktMH9ODbKt2z3tDvAhDLIrVk8AtocFEso1EcX1J9WfVDppGQ/Ul+siXuJ7INqJajjRegkmyAU9beM3zEp0o0jKBLzQGvAFUBzM7V8y3OKmvSMg8x7xaQrEqfqFWXsb/Uekcu0lE5zzUzGZ7WzxutZa7x9HH5TptuRKqciUaKVfu4h+XG0336ibMP+rh3fb6d93yt9Z90W4rylHDgR7xHNhRb2l+YC/wAyPJhEMvgR2xE9hDR4EamgrkwFfgPrCWjHroLlnVocFkqoHHZKquzdC2GL0B",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "5551X5"
+    },
+    "B": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "225224"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow, including given digits. Enter X for empty/shaded cells.",
+  "source": {
+    "booklet": "IPC2024IB",
+    "date": "2024-08-10"
+  }
+}

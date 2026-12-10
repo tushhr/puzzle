@@ -1,0 +1,32 @@
+{
+  "slug": "water-walk-6x6",
+  "name": "Water Walk 6x6",
+  "variant": "Water Walk",
+  "size": "6x6",
+  "rules": "Draw a non-intersecting loop through the centers of some cells. The loop may not travel through more than two water cells consecutively. A number indicates how many cells make up the continuous non-water section of the loop that the number is on.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/eli-4kp-wen",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTvb+I4EP3OX2FZ2m9ejl8NNN9Y2p5W6vZ+bE/VKkKVCS5EJDbnJIUGdf/2fR6H0gB3Ot3pFLDHz5M3M/E853+W0ioxxNMfiY7o4ul3BvQPOu63f+6TIlUhe5CFshjTFbveymydKjEui6WxIbv98lmIKys3TDJt9MdEwzVXcZHoBUuNWbNiaU25WGJWLFa0zcwTy03m1mmat9k9tsg3ky9gKVhh5bNK317NjFVYSM2KjWEbyoZeZbHRCFYWCdxf2mzMdJnNsJvoeRLDL2dLswGtfqlfyORKsdJlhehGI83SlDml7nkpd6Ndis6nLkEiJ6z27KhAtz/0rvAb63wDaKVe2Ed2YyxTMkbG0q7UnFmz+Sk2aZnpD70Jo+I9q9KLYum/g1pLi8g+Uq4WGdxyFECO88Q285EWnG12TVQdlhCKr4MDRRFv77fFLzc34kmmuWpFXTrjzrQV8R4X9O/y6Xcem2yW8O8RTxOttlz0p61d9Xu4qx7DaPoqqj8O5uhgfg13fDDiYV/wwSVNFx0/df3kwcCDgQeDHk1DDw7rVZ+mkXcZeXBUgwNMiHaHaL2AhxH/xMUARHyKChA+4pMDMAAvFdel0gAMHdA/AAFoGx4BcYwPHEOkEWHvzWN04YDgAFwiw3cAsuuGO4zf9jkOBafzefwKbRTw2+d6boMSuDjZAN8NsfZovMdHF1WfxisaOzRe0HhLPtc0PtA4oXFAY0A+Q3dsrVbUD0jo/vkPtmujicnWJk8KxdEyPDfpY17aJxkrHlLPCcK8WhqQa3LXbQ0wWWgI/OyWA9V8cc5/Zuz8iH0j07QB+JuuAcWJjdMmVNiksaYTaSCZLJYNYCYL3Iz5Mlk3maC9ZgKFbKYoV/IoWnao+bXFt7zldLnmODDRc197V12G1VhUP/v+3ctXVL9Bk1/C6s5JMuJOvoJnZVokuHEMojoMjYYmobbuwbw+mA+076xJ3fYd2He+wQcwv8E8btrq1zCq7gV34T8RgTN5Zp5RArHQ2l8sAGbpZukTy8u5WZV7hbkuH1P6te++htHf1wCmfQ3O9DU467iGukhXgz/wx9t/VcDbzXhUweX01R9W9x9emf4qe39l/E9C39aCNPasJgGfkSXQs/Kr8RMFAj/Rmgt4KjegZxQH9Fh0gE51B/BEesD+Qn2O9ViALqtjDbpQJzJ0od4rMZq2yPoB",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "21"
+    },
+    "B": {
+      "column": 2,
+      "direction": "top-to-bottom",
+      "answer": "11"
+    },
+    "C": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "1"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "PR_202604_IB",
+    "date": "2026-04-10"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "five-cells-symmetry-5x6",
+  "name": "Five Cells [Symmetry] 5x6",
+  "variant": "Five Cells [Symmetry]",
+  "size": "5x6",
+  "rules": "Apply Five Cells rules. Each region that is rotationally symmetric must have one circle at its center. Other regions cannot contain circles.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNT+MwEL3nV1iW9mahtClpm1sp7WolYD/KCqEoqtxgaERSZx0HSir47YwnQc3XHlhplWY0fR7PjD3vJfuTcyXYmLnMmTCbDeBx7BEbui68U3zt6rmOdCw8soyeBJmLOM6Iv3pJEqHVS0AWe56ksWCzXG+l8sjF5TfGZmkav9Q3qDwW2Qn5MjyH34KHW6LEQyR3RG+5JhEESM01ADyGjVmZPQpJkmeabDnkEXsealiTO0HCSIWxIGanzkgodlqoE/Z9uWT3PM6E5Q/wRHZg+XRIGb4DGrzRUCabiL75VNw9iCzfAE4D61D88g7F2vODV1b8PrqTo7vyDmCvvAN1bOr59IyyEaMuDRh1xgZwKBQ0RRgdYUQNOO0AuGX2kQMyDzD/7Uf+MaNcKfm8XsGdatho0k5gYcpoefj1qkQx1WlP+GTYDYcSSyw0RHsNZ2OFg/YcrY32FO0FxizQ3qCdox2hdTFmbG7HsnzHRQKVzyd9M6RVru55KGAcc5mkMou0MHOhmYzXWbXm4WwZYrs82QjVgGIp0zjaNeOih51UonfJgIYFPfEbqe5a2Z+Blw2g1E8DKm+6AQGHG/9xSg0k4XrbADZcg9qybZQ2MwHJmw1o3myRP/JWteR45leL7qll+J9SGJcRu+H91CtmrPgKZKzJhBU/gfiXXnFleO9T5BPQwYdFNgR3cXRvcN148xIc2OBfge8Cu8G9BbfNzeKH5xfXRnqsOMMExqWJfIJ2MQv+L8UKQO1KypUsv5OPeRWLtJ5hx9WWj7Ynx7adY9vGLds2Xrvt6lym7Uo5F//Uc/0D02p4GryW47A/9eWpfyX+k5D3leSk6lUdwD3CA7RXYBXe0RjgHTWZgl1BAdqjKUDbsgKoqywAO+IC7C/6MlnbEjNdtVVmSnWEZkrVteYHFnrv",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "2121"
+    },
+    "B": {
+      "column": 6,
+      "direction": "top-to-bottom",
+      "answer": "23"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202405_IB",
+    "date": "2024-05-03"
+  }
+}

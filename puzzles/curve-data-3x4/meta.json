@@ -1,0 +1,20 @@
+{
+  "slug": "curve-data-3x4",
+  "name": "Curve Data 3x4",
+  "variant": "Curve Data",
+  "size": "3x4",
+  "rules": "Draw lines between the centers of cells so that each connected figure goes through exactly one clue, and all cells are used by a figure. Clues show how their figures turn and connect with themselves, not allowing rotation or reflection, but do not indicate the lengths of the line segments. NOTE: The online solving will only contain placeholder clues that depict the location of the clue cells. For the exact clue, please have a copy of the Puzzle Booklet downloaded and handy. The puzzle booklet is password protected and can be downloaded from the top left area. When starting the contest, the password is displayed near the timer. You may refer to the example link provided below to see an example of the difference in presentation.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVTPb+pGEL77r1it1NsqAhNS8I1CqCrlpWmTKnqyEFrMYFtZe+nuOhCj5G/P7NgVMdBDe3iyPIy/mZ1fOx/270oaENdiKAYj0RN9/4x7IgxHIhz26e21z1PuFERsWplXYDPpJLvdy2KrQEwql2kTsbtvvwkxM3LHVF6CZStwO4CSuQxYAqUDY5neoKqUZVYjLh0DmWQs0WUJiYM12+RpZYClGs+7zOgqzRjsZeLUG9MlxlEV/BROmSzXTCrVBsMmWGXx+OqNyTbGFZuiLybK9I75F8vITWvE4JUpKUqbm+1yl3mfwoJ6BeuTlNr5JHqXlykz2kmX65JpwwxsFJ7BL++2qhxba/LOy3WeSAfUs4IydRn1TJ84FGYhLXAU9kr8Pp+LjVQWgrgd8SKIecgFvX2++OCJLlY5/4i5P7pHlC+CQ/1ndKiXUbx4F/VfR3V0VB+jA8r76MDDGx7F/IHjtfqIGHrsgccjcB16YI49TRJXSdUMjewjbx/26AAAe5jN/4Exep9yfCc5JxmSfMISRD0gOSPZIzkkeUc+tySfSU5JXpO8IZ+ffRNBEPdHzTribnZ+/ZSmuthqmzvwA+FWq6WtzEYmwCMaqSCsrIoVmA6ktN76YXbAPC21gYsmD8I6veS/0mZ9En2Hy9IBGn51oCQ3iepCzuSdb2mM3nWQQrqsA6ykQzbaLN92I+FqdQtwsluifJEn2Ypjz+8B3/PAr92WB/EAd/LGL9w4qiei/hX34Mt2ivoP3LhvUX3vFy7muBt0wTEaRYjq7VF9JrvXpg3Y76F+j/qoOfYdVep6+Yj/JK4BH6K4fvI7L+pfKIBXeaFfsVyKQt8NRxD4MpLGYqu1fqla375f2glV3B65UPbgWLZXm7K9dlp225cvu7nP5d3/qvnI65Nyx4v35jJ6/4nwP4CY+5Zw2lzkHMIXaIfoRXq1+BnDED/jkk94TidELzAK0VNSIXTOKwTPqIXYv7DLRz0lmK/qlGM+1RnNfKqvTIsXAWmf",
+  "answer_key": {
+    "A": {
+      "answer": "1211"
+    }
+  },
+  "answer_key_format": "For each column from left to right, enter the number of different figures Curve Data Curve Data Curve Data visiting at least one cell.",
+  "source": {
+    "booklet": "PR_202305_IB",
+    "date": "2023-04-07"
+  }
+}

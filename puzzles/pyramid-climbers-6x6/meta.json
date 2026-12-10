@@ -1,0 +1,20 @@
+{
+  "slug": "pyramid-climbers-6x6",
+  "name": "Pyramid Climbers 6x6",
+  "variant": "Pyramid Climbers",
+  "size": "6x6",
+  "rules": "Each cell at the bottom of the pyramid has a \"climber\" associated with it. Each climber may climb up a path of adjacent cells, upwards only, never sideways. For each path, all the letters in that path's cells are distinct. Each cell is reached by exactly one climber. Determine the paths of all climbers.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTfj+I2EH7nr7AsnfriUsKv3OaNY6FXidte261OqwitTDCLuwFT2yyQ1e7ffjMTfuQHfejDKWSYfBl/89mZmc3BypWeiz5cnY+iJQK42v0+3UGvS3freN1rn6qIfc3XsGGqVzNlHRvt5WqTKjHY+qWxEZt8+U2IkUyWLFFpyqRnfqnYzHhvVsws6OmYmC2lY5LxJOfiTDpnEi29mrOd9kumfZPlVHlE/u/YdgPLNhIigFDO/5GJWnvK5z60h/B6J+3cMbNOD/i8Vi+w1um52smDa7KxsUwhLVJggAShqCtV3uOe9BoeQTm+/8nlxExaxebaeb1OzrJwh9oxi2wgenZgai8Tnx4gtzqpbrJbBbQrDRDtHlhBHCiH1ccY1/zQvoXfYO12oPVZHdjPbLSGZbTE6UydDu90FigSWIlpvSUIvFzri3YaThH3tjhtNheLOzt/Dmt2FGLBT9UCPpVhVj8tfVP8Ph6LhUydasStaSPmARe8DXfAp+/Z5D3mHS4608Zr9mf0mj1G8fRNZH9f3I8X96/oFexd9MrbPR7FfMihypBH8E4XgU8FgCLGF6BLEYMCQBGjAtCvRPQ6FdIecRTS9ojjcwEgjgJpnzgKS/rEcVsAiKMIEEeBtB9WSMN2RWlYVRpWlYbVLGFVaUhZzicGJx3QeT/AeVPCruCJtkmqHicQdMpaRzF1HcX8dRRF1FFUUkFByJjktMneQ0WIrEP2lmyLbI/shGJGZL+RHZLtku1TTIg11WjE7Z64gS3jHYiQ7OU/EL2zF2DxTrD1xlYpKOC7vFWCX7ocypc7kz66rV3ACOERFbwgLO+oEpQas0mBqQTqp7Wx6uorBNX86Vr8zNh5hX0H06AEuH+3MHJKUH60JchbXXqWFpq6hKxg3JSAmfQwyt1Sb8pMMEPLArwsS5TPspINZ9oReGvwPW/wxKw2vBF34Oi7OB5uomwgsl+hRgsTRGR/wHz4EmUPOB5iTgUE35+C2uCOLu43eo/eEDwgCFrg3+UBuOwB3FIlZl+jOLsXHPN8otXo8pV5Aa25DnwGpTPYTczxw+2PoNvOzfP2GEb1O8iVTqpKaf6dlaKbK0WvqhRib36o0pvpW37+wf+ayMVp8YNadX/sMWOvthnAVzoN0KsddcRrTQV4rX0wYb2DAL3SRIBW+wigeisBWOsmwP6joZC12lOoqtpWmKrWWZiq2FzxtEHedw==",
+  "answer_key": {
+    "A": {
+      "answer": "345612"
+    }
+  },
+  "answer_key_format": "Enter the size of the climber’s path in terms of number of cells visited, for each cell in the bottom row, from left to right.",
+  "source": {
+    "booklet": "PR_202505_IB",
+    "date": "2025-04-18"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "pentominous-radar-6x7",
+  "name": "Pentominous [Radar] 6x7",
+  "variant": "Pentominous [Radar]",
+  "size": "6x7",
+  "rules": "Apply regular ‘Pentominous’ rules. Additionally, shaded clued cells must not belong to any region and contain a number indicating how many regions are at least partially in the (up to) eight cells surrounding the clue.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/dto-8dq-zmg",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVftbtvGEv2vp1gsEKAFFoVILkmRfwrFiYsAjuwbO3VdwjAoibGIUFqVH3VCI0Eeo329PElmhpRJinOLoggkrYZHw9mZ2eXZo+KPKs4TZU2VpZV2FXzDSweOcu1AWW7gKcefAty8rtIyS0JxkexKs013pipE9CZex/mtmlflxuShOHv9Sqn5fp99FHlyX2VxLr5++at3x9cvf4u8ypLip2f2C3jP1+u0TM0uzrKPz+wTUWzidbIWq6zCMcmyQmyrohQ7U4plkpndvSiNiHcUH+4DE/zMroxTsMWu2i6TXKS7dbqKyxS8N+ZBbDv/QkDFIi5FlsQQdh/nZYpzwy2i3CTih2oPE/wokvR+U7YJFFWemwpC4uTgg8lh+ur89FS9i7MimURtj24nkbSloo8lbz/LldkuU/k5ksn6PimqJeDydvJYvwkf67swuv2k6redOevMy/BR+jMZOhBoquEbsEWLRdKVsFA4g5IzH4G5VFpJD4HARkB0HnQ/5dUh3rGPbSFy00cCRJ53gS3fQWTRR8jn9w6xLYp80SHaonze9hB3ishph3i+i8irHhLQXFcd4jdVnPUQi+L81ivdobmue4im9kBdT4hPcX49INBXK3yE8Qa6S810lYxhxR/uLmFPl9CRp26wv/jYOVvJ5mm6uzzAWAAD4+wMjA1gYOwmA2MyY3jGB6GiGJgPEvDl0K5iYNyOI9ie4sowMNsTm3bjGLbYVjU7jIH5TGw2E01bh4HZKjWfieYz0bRVxrDDNlZrPhN6RhiY7aB2+UxcduW1y7bK89gEPY8t3vPYzeZ57JTNA87AvPeMLd7jd6wX8N78jm2IZQT7U9bb53dsw0UMzC5Dw1MjOLDZZWg4jIHZKQOHbWxDewzMT+nxCXq8t8978zwY+Hw5PD025HwEAzefEkPbNF7BAalqh8YXNE5pdGk8I5+XwOWOtpTjQnsgHHyDDauDtrZ7NvhoyBBtC3zw2UUb9I/jQJ2EgwwiGwJfU/gTGjWNHk3r46k9mUS+Jg11eM2+xxWKikUjbBYm38YZiIgTs92bIi0TVBOyMNkdqJR38SqRISkS6CBgjRwaQJkx+yzdDf3S+53JQV0xPyGI2kWGZV4N3JcmXx8FfwApNQCaZRxAqzRfZUOozNPBNZ2xA2Qbl5sBsIxLEKPFJt0PI4HSHCZQxsMU4/fx0WwgTA/pfJrID3KCom0vJ5EDzXdQrAVhPVf1L42GOmg7Vf8P1NrrsF6gWIukBF/cfhH8qGwwX3bmNf2O1kkDWlOwF2B7IEPAvAHzWFnUF2FUX6FeVPVzCoCm3Jo/IV2KQteNwgSgrzChsmpt3letIz5a2yor05XJDPQDg9FzNacS2hiHOnDutg4sqa0DzaYOtI7rADto62gW+A6E2ncswqH4XBHNmk3/raZG+q/PWzGtSb6CyDyIXpf0488dQKdcHyA662tpOn2k7gF0Sw+w6GzpB7Gs47AWklDTUkIGqtQKIM/6vD2OKPv/RIjOFIgMWBpDgQHMB2nQhda9C3TTwMN0gcTptdM73qx34cI9eEI8XSDXUnL/TJIfWsIyOctZADO0BShLTy3eMNQQH5ERTjjmI0AZSgL0mJUAGhMTgCNuAuz/0BNGPWYozOqYpHCqEU/hVH2qiuS++18NxwDB3wA=",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "direction": "left-to-right",
+      "answer": "13111"
+    },
+    "B": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "22111"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202603_IB",
+    "date": "2026-03-13"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "choco-banana-6x6",
+  "name": "Choco Banana 6x6",
+  "variant": "Choco Banana",
+  "size": "6x6",
+  "rules": "Shade some cells so that all areas of orthogonally connected shaded cells are rectangular and all areas of orthogonally connected unshaded cells are not rectangular. A clue represents the size of its group of shaded/unshaded cells. Groups may contain any number of clues, including none.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/za2-fdi-f1r",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTbbuM2EH3XVxAE9o3r9S12rDfHmywKZNOLUyxSwQhoibGJUKRLUptERhb9jf5ev2RnKKu2ZHfRoi1oD0aHw5kzJA/drwW3go1hDM5Zl/VgDLrD8B918VePW+mViMlsbVJDLriGQS6feb5Rgk0LvzY2Jtcfv2P4n695JogzuSCpUMqBS/yae8KVIlCPO2IeiLGwamU0gC8kNVqL1IuMOFyc7RZCMLGAc70qFLeE6+xvJSn0URpt/GGqDpmSVBWYfmOFE9o74AisZfmLwMwSgJU1xQY/qmzvmmk75APOO5LzUNtzqYHhC9FFvhQW12EF96Y/I1KDm0m9Ah5adN7038Nvqt0TxD2KF/KWXBlLBE/XkM0+Qglrnt6lRhW5xvXADyKR4EFyo51ICy8/A+2KF+5Pq3fghMsyic1Lo3ElAtxChQ65DImNhu1DtNDS//Hb7w7iV9KTByCVmWKpxNsKqKq7Dvv+6oo9cOVElPTCxekuooT2KKN9+Pfo4ks5/5JQys4X0bb8Kd6W93GyeGXlz3v3fO/O4y3Ym3hL+2c0TugFZUNGR3TB6KCLwOwAmCAwoFAUCzE6DBFQ+0+gh8BwD4zDkuk+xyREjPYRk34bGCAwrgFg1wsc72qOY0bDHt7P4fJ7iKu5npoIBM6OJiDfVcjaD/YWNoOVg2DfB9sN9izY6xBzGeynYGfBDoMdhZgxbmcUJYNR0HI1/oWPhzov7ANPBYWDpM6oe7f7jsP5s4BV96IBKWM2SupmnFxpY8XJKQRFtjoVvzQ2a2V/AsU3gOopa0CptKlqQt7Kxnc4jwaSc79uAEvu4elza7lpZgJJNgl43qTIH3mrWr7v+TWizzSiqck3FI6L9XGvt+UkLqes/FBd51pKrPwRlPIxLm9QKCgqvFJ5obyEF8JA1R0GVyQs7IN7uXc/hXn0ZjuddMG/2fng3oHbvrLlD3FS3jKK5S9CAnRpbj5DCxU9/IYGltBkQg+2iQ1gwhWZeSxqYeJNn1ZNzOsmzr/dBCSpm0C3agK9E01gb9hEdeL31/99B5PFa3VkvX/0nB0+G/+T2J93sjT2pDIBPiFOQE+KcIcf6RDwI8VhwWPRAXpCd4C2pQfQsfoAPBIgYH+hQczaliGyaisRSx2JEUsd6jFZRMH7Cg==",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "2211"
+    },
+    "B": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "33"
+    },
+    "C": {
+      "column": 6,
+      "direction": "top-to-bottom",
+      "answer": "312"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Enter only the unit’s digit for double-digit numbers.",
+  "source": {
+    "booklet": "PR_202604_IB",
+    "date": "2026-04-10"
+  }
+}

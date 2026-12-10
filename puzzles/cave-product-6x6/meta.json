@@ -1,0 +1,27 @@
+{
+  "slug": "cave-product-6x6",
+  "name": "Cave [Product] 6x6",
+  "variant": "Cave [Product]",
+  "size": "6x6",
+  "rules": "This is a variation of Cave. Apply Cave rules, except for the behaviour of the clues. Clues now represent the product of the number of unshaded cells that can be seen in a straight line vertically, including itself, and the number of unshaded cells that can be seen in a straight line horizontally, including itself.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTfb5w4EH7nr7As5c2K2J9JeNtuk9NJaa93m1NVIRR5wRusspizzSYlSv/2zgxEhF36cFedgNHweTzz2ePP7p9aWiUu4FmEIhQTeOZhSN+S3tfnTvtCRWwtD4rFn6zJ6tQn7PpJ7qtCiVXtc2MjdvvhdyHucu0YvJIdpNXSa1Mys6Op52xVVcW3No2tC+XOpmumnlJVebYzlvlcsa3K5UGb2uIsBNKiVu6cnU3fw7vGH1aaR2ZVZZVTpaegquX0Oqes91tFGerS5TJTGUtVUTgYlJ6lsoQyzClVMl0CU+et1A+5Z4UuFTso63Uqi+Ib0tMlEMh0+cC0d6rYISbL7NfLwJbpxpT+Z4XOxR83N2InC6eCeELtCZMg5hMu+JS+5Huz+R5zLiZJ8Nz8FT0391GcvIjm79697N1N9Az2Y/TMp1c8ivk7LuaCL3ki+GyJwCVkEpAfAYpY9MD8EoFlDywmCMx7YEkRqz7p5QKBWR9xNRvkADITovTlldKF4NJa83i/gc3xuK4u7eJkAKbd0OQp2TtYomhmZN+TDckuyN5SzDXZz2TXZOdklxRzgZsUBPFsSTpon1/wsVWb2u5kqqBZa7OvjNNecWgVd6a4d91YRB0WhLXnaQAVxlR4XAagfiiNVaNDCKrsYSx+a2x2lP0RDt8AaK+EAZRqmxZDyFs9+KfeDJC99PkA2EoPV4jLdTXMBAIeEvBySFF+hWtkmLtf80vAn3jAU9hdDq0DkcxRCldRsxLNb3DY3ohFNH+CFj5EfG8O0BKQA0pnRseDAqfgXvfuZxpHb92CkxD8j50P7hdwj49r8ymKmzvBsdw7SoBuW7Kjg/9AeAuLivmbbWlHXJ2Zr3UXS8d8RaybzStjrNIxRvLIGFSIbssYvRHGuBBk3Lbz/vY/0cWT5ertGNer5KXtRviv7qK3l8D/pOmnTnHGjooO4BHdATqqrw4/kRjgJ2LCgqd6AnREUoAeqwqgU2EBeKItwH4iL8x6rDBkdSwyLHWiMyz1VmpxEpD3Aw==",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "12111"
+    },
+    "B": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "123"
+    }
+  },
+  "answer_key_format": null,
+  "source": {
+    "booklet": "PR_202301_IB",
+    "date": "2023-01-13"
+  }
+}

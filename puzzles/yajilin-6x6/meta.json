@@ -1,0 +1,37 @@
+{
+  "slug": "yajilin-6x6",
+  "name": "Yajilin 6x6",
+  "variant": "Yajilin",
+  "size": "6x6",
+  "rules": "Shade some cells so that no two shaded cells are orthogonally adjacent and draw a non-intersecting loop through the centers of all the remaining empty cells. Clues cannot be shaded, and represent the number of shaded cells in a straight line in the indicated direction.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=pVT9btu2F/3fT0EQGPAbQBSSP2P9l6bJMCDNPpKhKATDoCUm0iqLHknNqYIUfYzt9fokPZdUYMv28Bs6yKauDi/vOfw4tH800igxwzOJRCRiPOMo8v+p/708d6WrVMLey9/LqqzZ5aNcbyolzhtXaJOw67c/CnFbyFwxq9eKZaqqLJN1zlyhapYbuWWS2bJ+qNBZaatyVmm9Yf/blqjQOFbWThmrMlfq2jJtWGa0pQH2e9QwunkomKwqZtRaljVwti1K1zG9Yp4773gzWdfaMVtgchDBVP6gGBExJbOCaWgyGLInFHkQgZmhBqnGFB+M/OjjrtpKsY00jul7mpNX/93wgq2gHcPrL5//dizTDaaBEpZ9+fwX+KEJHUyBmyhvmvVKGUowRm8t0dgGioKKss7LTGJOVN9pJytW+wHEGYp1ma6QjqnH0tK6ha+8NGHxAqKgv8xfiZ+ursS9rKwapLHf4GgxSHnMBR/iH/PFJ57p9arkn1L+MWwucL4YPLW/Jk/tMkkXz6L9bRee7cLb5ImPzngyEnwW+dd8ihd6btAznPEk5RdcjAWf8gUIkZryNzuAxqZ8tBxx6IIeQFMPne9yZnMCXu8AosAElphCGAS6OHlC+/6FdCa4X9/lLc6mQ94L+akOzzg50eGZjztAdOXphr69w1KIduTbN76NfDvx7bXPuYSweDwT8QRcQ6z65AwxylM83otncxGfYSUpPsNmzeMQz/diypmHnGE0EcMY6/ESRxSD8J2nvfDt2LdTL2dG+zYYpKOpd3p4/kNMR+lCrzfawol0ZrjV1dI25l5miif+3AmPhXPcg8hAZLgeWD7U2qiTXQSSkU/kr7TJD6pvcVf0gHDV9aCsNFnVh5wpe99+83vIWrqiB6ykw9Voi3LTr6Rq1xfgZF+i/CAP2Na7OT8P+CMfkDc3HBsG647Jk/OkPRftD+SAnYVF+wtM+TZpb8iTKedi5M+eTxoivNyF73w/RRcBjCPEN4hRDMceLkqPvND+nKTtHV0Lon3tC1DI1/pPyA1S6DtcJAD2liT02CbXH5ou13vo3CvuhrzIJqpONs2gk01hkE3RoexuXiQ77Ofy+ps0719+B4Lni+ewHdG/vBXDDbh/MX3brfF/rfzYWU6bk64DfMJ4QE8arMOPPAb8yE1EeGwooCc8BfTQVoCOnQXwyFzA/sFfVPXQYqTq0GVEdWQ0otr3WroY+Ogr",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "1"
+    },
+    "B": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "21"
+    },
+    "C": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "0"
+    },
+    "D": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "111"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit’s digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "PR_202601_IB",
+    "date": "2026-01-16"
+  }
+}

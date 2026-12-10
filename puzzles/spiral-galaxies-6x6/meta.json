@@ -1,0 +1,27 @@
+{
+  "slug": "spiral-galaxies-6x6",
+  "name": "Spiral Galaxies 6x6",
+  "variant": "Spiral Galaxies",
+  "size": "6x6",
+  "rules": "Divide the grid along the indicated lines into connected regions – “galaxies” – with rotational symmetry. Each cell must belong to one galaxy, and each galaxy must have exactly one circle at its center of rotational symmetry.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVXdbuI6EL7nKSxLe2cdEaD85I7SbnWktufs0lVVRQiZxAWrScxxnBaCWvUdzu3uy/VJOh7DQkL2olqtTEaTzxPPZ898Jvsv51qwHox2nzWZB6Pd7ODTbdrfbtxIEwufjJdS85hc8JivpMjI+Yony1iwYW4WSvvk8upvxs7ko4wEMQtB5lpGhMcqneOrTCMZciMiEssUPpepUSRUaSpCC2oxlyrNyNvr//B8n2+zvL3+QOhJmgXRynADUcAiWyeJMHr9Fznn4YKEIo5JkmeGzITLqIhKgYNdZv2pNSI8jYiwoQ5ywQv+KIhY8dDEa4wPpQ5jQbgh0mSwamqEJuq+NjP755rd8zgTjWB7UpNGQFuU4ePRyQsNVTKT9CWgIpqLLJ8BTieNTfHV3xRTP5g8s+Lb3u3v3bG/AXvtb2irR/2AnlLWYbRLJ4z2BhYY7gAI8zD4bhfcY5RrrZ6mYyiLocyDj9p2YsCo29907NBOvw7FBCc1i3h9rxrfsmtj1iO40+nWwic10UD/M26ihfYGDoEVbbRnaJtoT9BeYsw52lu0I7QdtF2M6dljbDSCdhf72o3f8G1lx7m+56GAGo5UslSZNMIWk2YqnmbbOR8bgiGW5slM6BIUK7W03V8C5TxVGrq2ZsqCtnVq4mdKR5XVn3gclwAn8RLkTr0EGS1L71j3EpJwsygBM27gSsgWclleCfRSJmB4mSJ/4JVsyX7Pzw26og0rmiWF0tn7yIpl4BdDVlxA0x9oixVfQC1XPk3UI5QEBBNQ7FJojwACbK9Bj/x0b3HeeiMHek3wr8HvgpLAvQO31KnFv35Q3FjBsuIUv7auy+eWwHcncQAOzsTNZHmkHvJtrGd7fOgou092nPt7zu09Z+s6ztarct5u6oDzpdv8BzkfXksVwoPJs6tH80P31eF19IdUvdpqTula2QFcozxAaxW2xY9EBviRnGzCY0UBWiMqQKu6AuhYWgAeqQuwXwjMrlrVmGVVlZlNdaQ0m+pQbAHN8B9991cLlxnOvAM=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "321"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "114"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202504_IB",
+    "date": "2025-03-28"
+  }
+}

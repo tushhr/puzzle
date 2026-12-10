@@ -1,0 +1,26 @@
+{
+  "slug": "puzzle-robots-4x4",
+  "name": "Puzzle Robots 4x4",
+  "variant": "Puzzle Robots",
+  "size": "4x4",
+  "rules": "Puzzle Robots travel step by step, one cell at a time, in one of three directions (straight, left and right). Using the given paths of the robots, determine the starting points of each robot so that they all end at their own flags. At the start, the Robots could be faced at any of the four cardinal directions. Robots cannot go through or start on cells with holes or flags and they may not leave the grid. Robots will start at the same time and may not crash into each other.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVVdb9u4En33ryAILHAX4AaSLH/pLU3TfUm93TRF0QpGQMu0LVQSvRQVJwrS396ZoRxblnq3DwvD1PhweOZDPOPyn0oaJXxPjMRwKjzhwyf0pyIIpiIMPfoePnepzVTEPlT11/prptitXmpbsutHme8yJS4ru9UmYndyLwshzt2skQ8qY6VVO7Z8oudvwRXThWKJyjImLZPMprlCNC1oQ6+Z3Rql2Co1KrGpLkr2vxKY0s3Wol+m1nCsWDGDyO8X7FOZFhs4pNgmfVAF20m7LR2PYoYywXMrZZXJUwiBeGmlsXhup9MCUgV3JZOt82elBifIDjyfmIRMFcRzv1PD9L5g60xuygt2SZhjwyD4oyk+0VW2YkvF1jJRdFoWT4e01royLJFmlRYyOyn14vW0LApIZIOJGF1ttkwbFwa6RN0r2T61W7bVmYL0jcuIGkNZ5/KJIUOm4B247ph09cq/T6Eqx+fqYqXMwQ9eBnEcjidGllt4N1a7/mhwNRfir3fvxFpmpRrEPl0hbzGIuc8FD+Dr88X3ev4dAI+LQPBbvhg817fRc30fxYsXUX86mtOj+TF65sMxj4aCj0N6zAJ4wM4cd3weUQifAgg+hM0Y470CQwSGJwCwxDw8AYA95reXDvEQCsmnQQgYIbA+AqMpAm+OACYHLA1CLBPK5eroM6FcTlgmFPoEmBLw9ghgsUDbkAAtFO5Hz7B+wfInsAstkcbo/f1HkJ0FR6wJ0xv1bcx+ciLEyDPBk9Qkmbp/79Ax1t3nPkb3vgBjTKlvY4bF91HNsHNQXXcDg3epoPY7uBuiHtL6llaP1hGtN9Sfa+iPH06FP4YWwn3zJ2PhzzyyAy8UgQ89CsDxM7lf0RrSOiaaCV7AwSAORzQN4dM8eow/RmFjBQfvg4EauMEJM9cmlxkoYV7lS2XYDQqAlzq7LyuD84BHpB5BWEFOLSjTepcBUwtMN4U2qncLQbXa9PkvtVmdse9hpLUA95/QgtzlaEHWpK3f9LJaSA6jtwUspYU/kHKb7tpMqrDtBGAStbm/ybNoOLob4GXAH/mAJzrf8QFctEAMccDMovpS1H+6KXEYRKL+GybM+6j+ggMm5hx8Bc+rzKaJzjRERQzuINwlOhiAeX00P9M+WlfN+PHAnr+OIphtKNC4c6frD1Fc3wmO+2+IBE2e6wcow6WIv6GIJRQa85NWUYpltdLfqsPMQylcukLmh0JQOP+nECA5FIKmKwStTiGvU9pV0syFm/++jNnixb077xf/D9zsPx2Evz4S/lXvj40mtemVJcA9ygS0V4EN3hEh4B25YcCu4gDtER2g57oDqCs9ADvqA+wnAkTWcw1iVucyxFAdJWKoUzHGiwFZPwA=",
+  "answer_key": {
+    "A": {
+      "answer": "B3"
+    },
+    "B": {
+      "answer": "D4"
+    },
+    "C": {
+      "answer": "C2"
+    }
+  },
+  "answer_key_format": "Enter the coordinates of the starting point for each robot as labeled (Robots A, B, C in the example).",
+  "source": {
+    "booklet": "PR_202605_IB",
+    "date": "2026-05-16"
+  }
+}

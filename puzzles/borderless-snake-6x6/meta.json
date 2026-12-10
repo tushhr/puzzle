@@ -1,0 +1,27 @@
+{
+  "slug": "borderless-snake-6x6",
+  "name": "Borderless Snake 6x6",
+  "variant": "Borderless Snake",
+  "size": "6x6",
+  "rules": "Find a rectangular Snake puzzle in the grid. In the puzzle area, draw a continuous line (the snake) of unknown length, travelling horizontally and vertically, never crossing or touching itself, not even diagonally. The start and end of the snake are given as circles, these must be used. Numbers outside the grid in rows/columns covered by the puzzle indicate the number of cells in that row/column occupied by the snake. Numbers outside the grid that do not belong to the puzzle’s rows or columns have no meaning.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tZRNb6NMDMfvfIqVz3PgNQnc0j7NXtrudtNVVSEUkYQ2qCST5eVpRdR+9toeUjJAD7tShbDMD4/tGfyn+FPFeSImeDkTYQoLL8e1+bZNn2+zuW7TMkuCb2JalRuZoyPEj9lMPMRZkRihjRF4R0YIFgiw8bYgeqvnbyGAsCLjUP8KDvUiCKNXUf9u3UnrzoMD2uvgAI4NQQhnIFwBI4gEuCYBzGpxXgQWASz1AXiJewKcboTbzeF1IjxO6rVgxDlOloy7SybjToQ/ITBtW/d9Ak4bYVlc5oPgni3e+f1x52MBcZ7L58UcT7qk48NcVBkXrNJ8lSWLK0V9Cu9T6sHrJcESMy5ks73FUxe1w/Y/tiZbj+0lx1ywvWN7ztZlO+KYMX03wwg9mydHXeN/93F6cFCgkNmiqPKHeJVAwPMlmO2q7TLJNZRJuc/SnR6XPu5kngy+IpisH4filzJfd7I/x1mmAaUXDamT11CZp9ozfwaNbONyo4FlXKK6ik261zMlu1JvoIz1FuOnuFNt2+751YAXMGAlt3swQgcl6pMQ/aC+EfV3NchHqYr6BpV4FdRzEqISLU0BB9noXrTuHb8n77xRg4n+deOje49uM5KXivwMwvpWANU549Xkwlb+j72qPugZO13ibkI4OQ/1pqjW8qk6io9Gefp5u07bLrmqXfIG2qVdfHG7fvSqvoT5V3/B0//CF0n3pVGbzAcFh3hAc0gHtdXwnryQ94REBftaQjogJ6RdRSHqiwphT1fIPpEWZe2qi7rqCoxK9TRGpU5lhr8t9t4B",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "231"
+    },
+    "B": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "321"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit's digit for double digit values.",
+  "source": {
+    "booklet": "IPC2025IBR1R2R3v2",
+    "date": "2025-05-31"
+  }
+}

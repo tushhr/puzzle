@@ -1,0 +1,27 @@
+{
+  "slug": "choco-banana-even-odd-5x5",
+  "name": "Choco Banana [Even/Odd] 5x5",
+  "variant": "Choco Banana [Even/Odd]",
+  "size": "5x5",
+  "rules": "Choco Banana: Shade some cells so that all areas of orthogonally connected shaded cells are rectangular and all areas of orthogonally connected unshaded cells are not rectangular. A clue represents the size of its group of shaded/unshaded cells. Even/Odd: Cells with shaded squares contain even digits. Cells with shaded circles contain odd digits.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNb5tAEL3zK6o574Ev45ibk8a9pGlTO4oihCxskxgFe90FmgjL+e2ZmSXFa4jUHqLVjh6PYfbtzj6K31WiUhHg8M6ELRwcbhDwdHyfp92MWVbmafhFjKtyLRUCIX5MJuIhyYvUihz+2o6tCBwQ4OJ0IH6tp68RgHBia1//Cvf1PIzig6hvW3jWwmm4x3gd7sENIIzgHIQvIIBYgO8TgVUdritgMCDCb4mAP/FaYugSMX6vgZUdrn//Xn8oIFFKPs+nuJ+SRArwqKwnYJmpZZ7OrzTrU3qHHXia1Yf4lx325Qakv5PLEgc9MoaNjON0lD7hDbgcZ3hmovY4fuVocxxwvOKcS453HC84+hwDzhnSqVtW5HncdxrY9X9B2GVsKBQynxeVekiWKYR8D1Axcttqs0iVQeVS7vJsa+Zlj1up0t5XRKarx778hVSrk+rPSZ4bhD43g9L9MKhSZcYzt8FgNkm5NohFUqILinW2Myul29IUUCamxOQpOVlt0+75YMELWLCUmx1gP9BKIzLMKKxvRP0Nb/GRpUR9g475HtZTMow2F/Wbk1yEly284/eELjTp2IivG4zwHqFxUeufYVTPBNA65/w1QdjIP6hV66BnVLrA3URwdB76TVGt5FPV5PKlHX8s12vlEtRyCfXIpV18stxRfNCdsP/rb3X8Z/kkk740bpOq13BI93gO2V5vNXzHXsh3jEQLdr2EbI+dkD11FFJdUyHZ8RVyH1iLqp66i1SdGoyW6niMljq2Gf62GL0B",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "32"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "212"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit's digit for double digit values.",
+  "source": {
+    "booklet": "IPC2024IB",
+    "date": "2024-08-10"
+  }
+}

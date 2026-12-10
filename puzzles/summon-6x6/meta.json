@@ -1,0 +1,27 @@
+{
+  "slug": "summon-6x6",
+  "name": "Summon 6x6",
+  "variant": "Summon",
+  "size": "6x6",
+  "rules": "Place numbers into some cells such that cells with the same digit don’t touch, not even diagonally, and each region contains exactly the set of digits outside the grid. Groups of consecutive cells containing digits in a row or column form numbers by reading the digits left to right or top to bottom, respectively. Clues outside the grid indicate the sum of such numbers in the corresponding row or column.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTtbts2FP3vpyAI7B8R6MuOrX9plhQD0qybMxSFYAS0TNtCJdGjqHw4SLHX2OvtSXp4JceS7WFYgUIwfXh4eT9Inlv9WUujxBhfOBae8PGFUUC/wJvQz2u/u8zmKmbTuih0ya6eZLHJlbio7VqbmN18+EWIj7lMFSvrYq5MxbLSalbpQrFU5XnFqjpdM7uWtp0/ZtbNFaskbBbZKrNsoct//vrbMqth/FNwyUptmXpQJdblSpcyz58dLcsFUxL+jFplSCfVpZVZWTH1JFObPzd+lWV62XiumK5tlS0UraxMtjhj742uN1hYuu2VSmubPeySbR1m5Wq3PyuZZEY/Mm2wmtdFyZbaFG/lzp+RjFy4HS5EuytXS1cNM9lqjWwM8MbN59paXbhSjKo2KnWh8+czdpnX6jhXBF9kqbQNU9WFS5rOc3/YtJRq4/xpmCOPXrZn4tfra7GUeaUGSUBX7c8GCQ+4oJ/PZ195VS/0l5p/TTAVk9ngZft7/LK9j5PZq9j+sYfjPZzGLxhv4xceTHic8Bdf4AG9cvjnYz4TPCQ69EOiRo6KPEdFHcJ3hD/qMIFj3nER7YiITKKOzZDcXOxthueO6FiMyW8YdkL53pC4DuPTtuBtH+rxqarPqIoSORdcGhzn/RSv3cJuF314tIBt17Q5oPEOpyS2IY0/0+jROKTxhmyu3OF555DbmMcBrsMbO+m1GDL0EQrYn4Df4fFIYN7ic+DGHv+wQdlur4+7CMIGByEwzpB4Dxh1EQ+p43wIh5EIcMCEo5EIhm0+Ifa+2Tj71mcI/2HrJ4TPsI3rYa+HQw1Q3Ccq8ZLGiMYRlX7uns9gkAzpJbYf6vhe7N7ytDZLtCC85ik9ZHYLhcp8P7/UplSmM1elNYrjofNK5/dVuz8mmQjiGoX1qFzrTZ6VfbtsVWqjTi45Ui1Wp+zn2iwOvD+iyfWIpkv3qDQzad6nrMl6c3qWPaaQdt0j5tKip1frbNP3hEPpJ2BlP0X5RR5EK/Y1vw74Ex/wVBcbPkhC3E3kGskk3l6I7XsntH3HEdvf0Ek+xNtb10gSTsqCKqj/BIBXe/iJ1h26bEjfA75tBB8BfgY8VOn2Y5xs7wR3od6RAwd5oR+QLnmhOZKdo6CEd46kWWk7YhvRqfuCMt4t7PIe7/MO93k72OTt0GHebWEu7+ZC729+QNKT2WtzJf7/a+dDNII237ZRjtAO6PremDF1YNdLd8yE+vZZh/E9MupT1My7nnw0/56rbhP+vp76n83nqZW9NieVD/qE+MGeFHnLH+kc/JGiXcBjUYM9oWuwh9IGdaxukEcCB/cvGndeD2XusjpUugt1JHYXqqv3ZDYg9A0=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "direction": "left-to-right",
+      "answer": "3X2XX1"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "XXXXXX"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow, ignoring outside clues but including given digits inside the grid. Enter X for empty/shaded cells.",
+  "source": {
+    "booklet": "PR_202503_IB",
+    "date": "2025-03-14"
+  }
+}

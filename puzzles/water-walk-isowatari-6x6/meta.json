@@ -1,0 +1,32 @@
+{
+  "slug": "water-walk-isowatari-6x6",
+  "name": "Water Walk [Isowatari] 6x6",
+  "variant": "Water Walk [Isowatari]",
+  "size": "6x6",
+  "rules": "Apply regular ‘Water Walk’ rules, but the water cells are not given. Solve an ‘Isowatari’ puzzle where all unshaded cells become the water cells. All number clues belong to the ground cell groups.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/7ia-whi-hns",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVVtbuM2EP3vUxAE9h+byvK3gKLwepOiwCb9SIpgVzAC2WZswZSoUmKSlZHFHqO9Xk6yMyM5tkS3QFsUsgejx+GQ88g3yn+3kZFiBM/AE57owtP3PPoP6bd/buJCyYDdRoU0YNWWhT/m+jEqIhPP2flTlGRKiqktNtoE7FKmK2kWdi3ENMvUJ2bk2qrIsJcvfxxSvHz5kxmrZP7Gn7GFLVixkQxSwvBSKpUz2BtLdcHW8YNMz9747+B3rdWDZFGKqV53gJkyW34sPyrIsJEwL1KK2TTfRCu5qtMt5FInsr3KGZtCaGqTBSLKSgxUOl2zQlPs2mibVjnIz/J6K9M0f4Q5W/mJfcMutGEyWm5YEpktLGn047dLrWySYnUyxfUwm5LputjkTN+zXGaRgY0wpXUGb+sEwnIWpxS4io1cFrFOMRSByEDOM3ZOqTwWE4qVEkuv88/ETxcX4j5SueyE9fHNOyH3uaB/l88/cyBiEfPPIVdxKp+46M07u/LXYFfeBeH8WZS/Hdzxwb0OdmCvgh33BzwI+dV3fQ43ho/5HHKPEHrLRV/wIQETBGYHoOchMD0Chgj0COh6hNAc2OYr0u8iwmidGhkj0j2KGVDM8awhLXUcM3IRv515THmOY8b99g4n7SImzgYnNAmQehJw1iXmPiBzSNNIcDrNu2uQSwFT93SdGiCWfMGXsVkqeXdZoxjuoMTW2EGRMSeWWHNQYs5BiT0XRQad1YhFJ5aYdFBic3CiaGLVSU3MtpIArxfErk/2Bq6qKHtk35H1yA7IvqeYc7K3ZGdk+2SHFDPCy97phL0h9cPq+Q8+iu/amvtoKUF+M51kOo8LyUFyPNfqLq/HAtKsIKxqRw0ImwSqtQHG61Qb6Fb7ocLYo3C5Wp8KX2gD3bkx8AjtsgFUX4YGVJHegAoTN97pGBtIEhWbBrCICviS5Js4a2aC1tXcAPT1Zu4tNPpm7gMbzx3+xDvY1jIOJyd8pH1XToJyKsofquaw736i/AVa2mVQXmFHC3l1tRKrihgatoZVawxuC3UDH9zzg3tL4+jNKrDrgX8F/hAkD+4HcNsXuvw5CMsbwXH5t5QAXZ7oByiBstB71ZcBOKIJmjPUa1d6a+tQuvRTKqKesa8EQ/+mEhjeV4JuVQl67UrqUrGSWmvv/1UZr5+XVgWT+XN1ZN1/9t2p+vr3VbNtdtb/qQ881SrV5qRQAT6hVUBPyrXGHV0C7igQF3RFCOgJHQLaliJArhoBdAQJ2F9oErO2ZYm7aisTl3LEiUsd6zOcd8j7Cg==",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "direction": "left-to-right",
+      "answer": "3"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "11"
+    },
+    "C": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "4"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "PR_202604_IB",
+    "date": "2026-04-10"
+  }
+}

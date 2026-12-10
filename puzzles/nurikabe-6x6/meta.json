@@ -1,0 +1,27 @@
+{
+  "slug": "nurikabe-6x6",
+  "name": "Nurikabe 6x6",
+  "variant": "Nurikabe",
+  "size": "6x6",
+  "rules": "Shade some cells so that all shaded cells form one orthogonally connected area. Clues cannot be shaded, and every orthogonally connected area of unshaded cells contains exactly one clue, the value of which represents the size of the area. No 2x2 region may be entirely shaded. A ‘?’ can mean any non-zero number.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTfb+I4EH7PX2FZ2jerFwIFmjeWbU8ndbkf9LRaRQiZYJqIxOZsp0BQ92/fGYc0TeBWOp1WhtHkm/HM53i+mH8KrgUbweqPmc96sPr+wP2HPv7q9ZTaTIRkVuh0y1eC3B94vssEmxQ2UTokj59/Y2ye8LUgRuWCxCLLDLjEJtwSnmXEYHB9DmyUzomSgigN+5+VhIwjiZWUIraQBaz4DZlmhTAk5lIqS6BpVeJDMCVcrol4Efr4owJEbUghW30hwfJUGiIOPLawAznE0AaL2kSQFw4PuHGfpHFCtNhpYYS0xkVNWrog+hXFmSLBIYC851RJkvMj8oT8VAuoXvW++RB8gt9Emr3QZCuOIXlQmggODXKut8BOq/0vscqKXCIR2A+J2EQW+QpcaAnMjYgLm77U78G9hM75Uum2raF9bJHRG1nocMN+f3hgG54Z4UU9d93+wotojzIawL9HF9/K+beIUjZeeKfyr/BULsNo8crKvxt33Ljz8AR2Fp5oMKRhRD9SNmB0SBeM9scI9Cn0wLqM3voIQJs3wGUMGmDogElTYzRAANjVGXcOeNsCvXuOwdeawYhRd9LlHIbSQl5d9vYiANse3ObA2Sc4ESv7zn5y1nf21tlHl3Pv7Bdnp84OnB26nBG+E8+L+kMno2r9Dx9vZl7oDY8FhdugRmVLc34O3SUyh1Uj0oIypXZZKtt56bNUMJTXQgiK9fO1/JXS6071PUitBVRfkRYUpzrO2pDVaevZ3UcLyblNWsCKW/jqmCTdtSuBPtoELG9T5Fve6ZY3Z3716IF6NFb5jsJ1gQ4GOO13YTlh5a/VxNV6YOWfMO6fw3KG047KgJGCcXBJAbj3jfvFxdGbnsfWB38G/hBmGtyv4HbHs/wjjMonRrHVR1cAXZqrF6BbUcFnILuCA0X03SupIqZYq21RCwXHelIxnteMxw3jfsMY3Yoxel3G5yMh4+oql48/ge7d4rW6DP8/fW3e6/4nyfhwFpzSVzUH8BXZAXpVXmf8QmGAX2gJG17KCdArigK0KyqALnUF4IW0APsXdWHVrsCQVVdj2OpCZtjqvdKihee87w==",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "111111"
+    },
+    "B": {
+      "column": 2,
+      "direction": "top-to-bottom",
+      "answer": "1131"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202504_IB",
+    "date": "2025-03-28"
+  }
+}

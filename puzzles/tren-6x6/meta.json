@@ -1,0 +1,20 @@
+{
+  "slug": "tren-6x6",
+  "name": "Tren 6x6",
+  "variant": "Tren",
+  "size": "6x6",
+  "rules": "Locate some blocks in the grid having size 1×2 or 1×3. Each number in the grid should be part of a block, indicating the number of unoccupied cells the block can move to by traveling along its longest axis, stopped only by an edge of the grid or another block. Each block contains exactly one number.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/nrw-57z-t8x",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTbbuM2EH3XVxAE+kYsdLGdRG9pmhQFvNm2SbFIBSOgZSYmQokqSWW9MrK/0Q/qj+0MJdfWpUAvKASPh0dzFeeM/a3mRrAztmCzOQtZBE+yCFkSzVm8uPC/sHvupVMiJfdGlOR6x4tKCXZZu602KVm+/4Gxpc65E8TqQpC10vmLJbIkbivIs5EbsuWvsnwmVja/ChL98XtMtMH/5B255vmWlHWxFqbnYre6VhuyFqTixhH9RHgb+Zv4Cgw3EhJiTHTo3MGmLnWe15UUG5ILpax/7d1IzktS6FdBnCbrz8QZ/ioURuBKg5TOElSEdYTvpMU01umqglC6VJ/RByKIzbPARH/WCY3wUsPRtHm6jrqcunRclpaIHc8dBNHlodp37MPNDXviyoogw28csXAVZDSmzP8iuvpCc12sJf2SUUy705KyZBXsm5/TffOYZqs31vxyVM+P6l26B3mb7ml8RtOMJhTCY0hGkxCB2RGYXSAAKQ/A/ByB6Aice5fwBIgGLuezngXkjnwFD1gBvpsxmkuTK/G4BCMsYz6FzhZT6Bx7GKELLHOEnmE3AxQKufHlxF7ewzdiTeLld16GXs69XHqbay8/ennl5czLhbc5w68cBFk896xpn8W/1/HelxJG41abgiu4/bt6o1/q4/lKF5W20gkK90+tVo+2Nk88FzT1I8Q81k5WD1JaVzDlfTv5XGojJl8hiMM2Yb/WZjOI/okr1QPapdKD2pvoQc7I3pkboz/1kIK7bQ9YcwcryG5l1Y8kStcvwPF+ifyFD7IVx57fArqjAdKsokGWsBjvYt9cpM0la75vZ/zARtb8BAR7nzYPyK+MtvNW1MrJXCsNWTsMRsjTJwb1+qh+9O9Ru+roFYJ+2+mgPoDaG+bmxzRr7hnF3N96b1QpLrGOof7cLgkATr4R7Alo1g/RgcxIg0vfQefxN9uASIc2UG3bQG2iDezuP7dxsusGPVys3tobC//REjxdR//TLth1rNRmkpgAT3AT0EkOdviIhoCPCIcJx5wDdIJ2gA6ZB9CYfACO+AfYX1AQow5ZiFUNiYipRlzEVKd0zFaB174C",
+  "answer_key": {
+    "A": {
+      "answer": "222333"
+    }
+  },
+  "answer_key_format": "For each row from top to bottom, enter the number of blocks occupying at least one cell in that row.",
+  "source": {
+    "booklet": "PR_202603_IB",
+    "date": "2026-03-13"
+  }
+}

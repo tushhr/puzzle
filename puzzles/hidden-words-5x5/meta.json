@@ -1,0 +1,27 @@
+{
+  "slug": "hidden-words-5x5",
+  "name": "Hidden Words 5x5",
+  "variant": "Hidden Words",
+  "size": "5x5",
+  "rules": "Place the given words into the grid in straight lines of consecutive cells going from left to right or top to bottom. Words may not touch each other, not even diagonally. A letter outside the grid must appear somewhere in the corresponding row or column.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRrr5tGEP3Or1it1G+rKwN+8s25jyaS46TxrawIWdYa1jYKsHRZch2sm9+emYHExnalVmqFGM0e5nFg5lD+VUmjhNsTQ+GPRU+4cPXdsfCGQ+H1PLp77fWc2FQF7G0SxypnS23ikj0eZFakSkwru9cmYLP374T4mMpIMbtXbJd8hdAXCk1yqxvQJDGcWGmNTHZ7y9IkVyXTWxbpvFRRZSGLRSpNS7bTSb5jW6MzlqqtZVDCUI424Bd43mhrdXbXEsrkN5ZrDKyiPVMSjIam5jfvnnCFhOJE7nQu0/TbHZtCYWuVYbqyZRK3vJFiVpWWyaJQ0rBSZ+oFyigkjhGRNkaVhc5jJGj0CzKKdFpl+Z348PQktjItlRO69FH9lRNylwvuwe3y1fd6/p2Ayco51p+CY70OwtWrqP88ueOTuwiOYOfBkfseD0I+41AT6wju+wi84aIv+JCAPgJvTxF9Ah5OwMCliHcNNEZoOEBoOmsKEzSiTmd1RhMElh8+PSxOUeMhJf5sDyxd4voZuSK1keDSwOdZL2A/LCT+TBpcPYC0J0r2yD7Du4vaJ/tAtkd2QHZGMY9kl2TvyfbJDilmhF/PccL+gPaarmbF/4mLI1tUZgu7DEObV9kGlmSuTSZTDlPjpU7XZfs8oGkLwnKK7ECp1gUueQdMdrk26uYjBFW8uxW/gS2/qP4Ci9wBGlV3oCgxUdqFrEk6Z5pGB8mk3XeAjbTwCyj3SdGtpHLbJWBll6L8Ii+6Zad3fnX4gTs80lnBndDHPxCqYhLUU1H/Dut1JhxR/wGyeB/wTH+FsYAyQk5LBQtBgR64jyd3Sc/RuwcPirg98OdNAKZ9BvdyQeuPQVg/C47t3lABdJuWLR08A+ENvFTIcX6HFiyrWH+p2jDa6SkRrueXZH0Ov4VfZNFtyKJ3g+ykJdtMco1K/Q+ZTlavzRjcf/U/Otf7/yTfQys1bW6qDeAbggP0prBa/EpbgF+pCBteCwnQG1oC9FJOAF0rCsArUQH2N7rCqpfSQlaX6sJWVwLDVucaC1cOeT8A",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "LI"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "R"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the letters that appear, in order. Ignore empty/shaded cells along the way. If there are no letters, enter 0.",
+  "source": {
+    "booklet": "PR_202505_IB",
+    "date": "2025-04-18"
+  }
+}

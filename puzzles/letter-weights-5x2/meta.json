@@ -1,0 +1,20 @@
+{
+  "slug": "letter-weights-5x2",
+  "name": "Letter Weights 5x2",
+  "variant": "Letter Weights",
+  "size": "5x2",
+  "rules": "Write a number next to each letter (in each cell) so that the numbers corresponding to the letters in each given word have the given sum. Different letters must have different numbers. The range of numbers is given. [There is no size information for this puzzle.]",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRha+s2FP2eXyEEgw20EjuO0xj2IXtN10Ff9tbnUR4mFCVRElPbymS57Rza3/7uvXLrOsnb2GAkFsdH5+peSfe4/LOSRokQfoNz0Rce/PwwpMcLAnr6zS9ObaYidq2sVYbdqnSztSWbPsl8lykxqexWG5j++KsQtya1iklWVPkCtIV6ssxqpuRyyzIX/31auPelyrIfWKmZ3UpQbVUTVbKlNkaVO12s0mKD8Tjpwkv2Gr5JH1TBHrVZsa18UKRxXFnlZ+wiXa+VUYV9C8yr0jrp6m2uyXjGYog2stgoptdvdaSlW/HsO/8C/pOifIQN3Ku/2I9sWuBm/rbq18Rro3N43yG30Nbq/Ez8dnkp1jIrVS9pjnneS7jHBffh8fj8pZ69EDGe9/b1TbSv76Jk/izqP1p43sLP0R7GWbTnvs+jhO+9l+Ezh0vl53wu+IDIm0nMfmIeLPrGh8hPiICkggckjKeTG1RCLa/KgJTTVjkk5SSegvC81Q1Jd9XqQrfiFerGrS4k3U2rG5HuypXYb4UjEsavQtilR3v9gnsdwdxIcGmMfrz7DH1oQYeaS9L4NMZwRKIe0HhBY5/GIY3XpJnCap4/FN5gyCMfMg0ABw0OAA8bPAQcNjgEPGqwD77B06RY9FCDA8B4JhQLGPdNsYBxaz4kv6USPtAY0BhSaSO8214vwfXEuPtgu8ycy2ba5DLj0Ce81NldWZm1XCoeUX8J4lyPdqhM612WFl1duim0USenkFSrzSn9Akx4sPqjzLIO4T44HWqZmmXWpaxJO+90sR0ml3bbIRbSwuep3Ka77kpg724BVnZLlPfyIFve7vm5x594jy91vuNwAXDmAfpwHNUTUf8CDfnOqqL+HYz4Mapn6MOEYwtiX5HIBzht4S3NI/rgSK8PeNZggF8AHrSzqD9FSR0Ljql+pgUQ8lw/QLmuFHyHYhewoYS/OxI3U1YrfV81WvLH5NsVD9qKEbqKEZ2oeNxU7K7y7vp/KHc8f3aX4f2r7+D778R/+x78ozGfGsNpc9JzQJ+wHbAn7dXwRw4D/shLmPDYTsCecBSwh6YC6thXQB5ZC7hvuAtXPTQYVnXoMUx1ZDNM9d5pybxH6Cs=",
+  "answer_key": {
+    "A": {
+      "answer": "21345"
+    }
+  },
+  "answer_key_format": "Enter the numbers corresponding to letters from top to bottom.",
+  "source": {
+    "booklet": "PR_202505_IB",
+    "date": "2025-04-18"
+  }
+}

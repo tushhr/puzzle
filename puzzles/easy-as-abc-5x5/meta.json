@@ -1,0 +1,27 @@
+{
+  "slug": "easy-as-abc-5x5",
+  "name": "Easy As ABC 5x5",
+  "variant": "Easy As ABC",
+  "size": "5x5",
+  "rules": "Place letters from the range given outside the grid into some cells so that each row and column contains each letter once. A clue outside the grid represents the first letter seen in the corresponding row or column from that direction.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTfb+I4EH7PX2FZ6pvFQfi15I2y9HRSl927drW3ilDlBgNWE5uznaVN1f7tOx6HlgROWp10MgzD5/HMZ48/239KbgQbwxgMWZf1YPRHXfyGz2HcSpeLhMy5fSLckunljMwfebHLBZuWbqtNQq4//cHYl5xnguTCOWEsWRtdELcVxHC1EWQjfwhFdOmsXAnEN0auiFROE6sLQTKR5xZcmOOOCJ5tidF7wtWKZDovCwU/ynGpbJgMdYhWmeiQKcnyUpymN2JnhBXKWcTW0lh3WGkFEJIKJzJtIG6n1UqqDdbV5lC23giQWkkjMie16lzEH+EzVXYPiR7EU0KuYAHyKrh5EFBZ738LCS7iGQEGEOgrHY6nLvyWkug1AtzAyg75rPKnM6v20m3rlX5/PrXS7m3f/hBsh8xx3d9k7TkVO/cUDrfDPl9dsTXPrYhS324YyyilPcpoDN8eXb5Wi1cEJsvouforea7uknT5wqqv7+6Hd/cmeabxgCZ98Be1n9Lp64xCbjqiS0g8RAgBKADAyAOXlA0OEeMaeIuYeCDkQGDQa0UMMMdR0iHmAOCQdIw5jiImcRsIXA8A7KCXPIP97vfh848ZxWbc3cAVdxB3qDM8mYBlV7g4RnsLp8OqPtqPaLtoh2ivMWaO9hvaGdoB2hHGjP35RlHaH4U2wRj/mucbelOaNUgRWrooi3u4CgttCp5T6Cm1Or+z9XyCd4EhpjCyAeVa73KpmnFyo7QRZ6c8KFabc/H32qxa2fc8zxtAeJAaUCZNljchZ2TjP3aigRTcbRvAPXfwgNmt3DUzgbyaBBxvUuQPvFWteN/zS0QfaUQzXexolMYshlZ98KqZJNWUVb/D5ToSFqv+BNl8SqqFV01KKevjVcCgGNz5u/sN5703C2CvC/4C/BFccHC/g9u+mtWXJK1uGfWlLjGBd2mhfwDhQMX/B7r3sKWUHh1KmLHlSj+UdSxe6WmLsa9SM/bka8beDYy912aMT0lgHJp5d/2f6NotNOMc08nyJXSi+4sPVniqjuX+P6n3sVabNmcFB/AZzQF6Vls1fiIvwE+E5AueagnQM3ICtK0ogE5FBeCJrgD7F2n5rG11eVZtgflSJxrzpY5lli4j9H4C",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "BXXCA"
+    },
+    "B": {
+      "column": 2,
+      "direction": "top-to-bottom",
+      "answer": "CXXBA"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the alphabets in the direction of the arrow. Enter X for empty cells. Only enter the alphabets within the grid, not outside clues. Enter S for cells containing the snake.",
+  "source": {
+    "booklet": "PR_202403_IB",
+    "date": "2024-03-29"
+  }
+}

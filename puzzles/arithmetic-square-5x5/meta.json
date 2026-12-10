@@ -1,0 +1,32 @@
+{
+  "slug": "arithmetic-square-5x5",
+  "name": "Arithmetic Square 5x5",
+  "variant": "Arithmetic Square",
+  "size": "5x5",
+  "rules": "Place each digit from 1 through 9 into the white boxes (a different digit per box) so that the indicated equations or relations are correct when evaluating from left to right or top to bottom (ignore the usual order of operations). The results of the operations must be integers.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTfb9s2EH73X0HwqcW4TpJ/xBa6AW6WDANSr1syFIVhBLRMW0Ql0aOoJlCQ/O29O6kQJXsD9lAIpo8fj3cfyfuu/KeSVok5fOO5CEQI33gS0S8KFvQL2u9Ou0zFbGm1S3PldMJuaTe7epT5MVNiWbnU2JjdvP9diA+ZTBRTMknZTh+0Y3trchYyl1pTHVK2YLpwBqaKPaTaKbY1j6pkryS47/fKqsK1G4/K4uJrVqK7dLRHFzudSKd2TAEJp01RMmOZVVk7QWKJsVYlDhKogqkvMkPP4tBQydQeQhlm9SF1uNeZI863xjlYfqUPhYEYmKwqK5mByw6YmD0zwKjJ8voNu4N1q8oqc0BgT+7dOsur0rEt0nXqoGz5RvxxfS32MivVaN1e7Ga05iEXPIJfyDcvvKx25nPFXwhebEZP9V/xU30frzfPov67M+edeRs/wbiKn3g04zFsfFlweEo+4xvBx3OEllxMWmASIPBIHpARgAiBnzxggsDPHjClsEGHTMNBkOkYgR88gPZ4HjNK864jMqM0vgex9wHi/tYDFgg0pyPggrL86AEXAx4XtMULOqcslx2POWXxtizohnyAqP/iAXTaaOwhlMajGgZ0Rd4thgHt8pGQfLwwYUg+oXfEMKQzRlAODQRvHdKLf4IXp+edCi6tNQ/3tyBBB37frvvcAp3/dAHiXVPUiMY7KC1Rj2n8lcaAximNN+RzReNHGi9pnNA4I58LLM7RaD2GRoJf4P1h1d9SobOVsbnMoPrb+aWxhbLeHHqBVRyEwEuT3ZeV3UNv4THJSBBWVPkWtvhQZswx00XfrxH12SUE1e5wzn9L0u8tPMgs6wFNJ+1BibZJ1oec1b05vUAPyaVLe8BWOui7ZaqP/UhwKX0CTvYpys9ykC3vzvw8AkGMeGLyI4cHwraPjWYR10tR/4b113UkUf8JneZ9XK+w0aw5FREUADlFYF515kdaR+uyAcMA7BXYM5AbmJ/AHBZk/SFe13eCY6p3FABNnpsvQLehgnMgu4UDrbl3Jc1K2zHbjFjIS2L8beEM73HHG82GN1pD3u3BkHfzoPc334H0YvPcPEnw/9p905e8htJ0of/oOX7v+E6Kf2yVauxZsQJ8Rq+AntVli59IE/ATEWLCUx0CekaKgA7VCNCpIAE80SRg/yJLjDpUJrIaihNTnegTU/kSXW9GZH0F",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "direction": "left-to-right",
+      "answer": "563"
+    },
+    "B": {
+      "row": 2,
+      "direction": "left-to-right",
+      "answer": "241"
+    },
+    "C": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "897"
+    }
+  },
+  "answer_key_format": "Enter the digits in the squares in each row, from top to bottom.",
+  "source": {
+    "booklet": "PR_202406_IB",
+    "date": "2024-06-07"
+  }
+}

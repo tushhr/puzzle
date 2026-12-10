@@ -1,0 +1,32 @@
+{
+  "slug": "pento-loop-5x5",
+  "name": "Pento Loop 5x5",
+  "variant": "Pento Loop",
+  "size": "5x5",
+  "rules": "Shade some pentominoes such that no two pentominoes are orthogonally adjacent. Draw a non-intersecting loop through the centres of all unshaded cells. Given clues must be shaded and indicate the letter associated with the shape of the pentomino they belong to. A question mark can belong to any pentomino shape. Pentominoes may contain any number of clues (including none), and pentomino shapes may be used any number of times.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/yhy-r3b-nme",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRtayM3F/3uXyEEC31A6/ol8SbzpXjzshSyadqkLIsxQZ5RbD2ZkbySZp1MyP72PVczrj22W2hpGVtcHUnnvunIfymlU+IE33FP9EQf3xEs+g96p/FPOH13OuQqYTfKBMuurF2yiydZLHMlxmVYWJewj8pkys3KuRC3C5kp5m2h2JIOFNpY5Zkv0wULCxmYsSysbGsRkTDrQDW3Rub5M5PZ/2WKDV127uSKSRwyb7UJynmVBm3mLKcwwsLZck68itF2By77wEDBSuMpkAx4nvsu+6C/KsPSvMSWovSBzRBkvUOajGmT6VQGFalyFeCJSe9tqgFmbKVD7QVHloj1IU7+SIFmz2DMLSILtsvG7AscBW0NK6R7ZKk0m2U4fN46Gym7dXWbehTymaXWBKlN3GzKYoaA4LZO4AdtYGRUBxRG/e/N4CxmsUNaEyHR0sc0t4mCLpTvvhmc4zc2fgX0ETm8ZZfWMSXRLAocx5xd/ZjavCwMeYED7KyLZOZhEevt1VI6Kl5silfzAts8aho3ZtpRz1CKpmzSgbPLLiJVj+mI4gbQLaDQm/Nd8cvlpXiQuVedST9e0d60M+EDLuK/z6ffeGqLmebfJjzXRtknLobTzkv1W/JS3SeT6auoft+YJxvzNnnBeJ288GGPJxP+nosjwUd8KvhwSMDZBjjqE/Azh3/yCeCIgJsNMDol4KcN0O9H1vGaBL760ePntcd3gscy3N9CPwEn154PLdR0x3srILyMtIM43iE3UQ3jeB7HXhyP43gV91zE8VMcz+J4FMdR3POOqtPpTIan8T1Yf6N/f0aNvC3dA1SOVp7ZYmm9Doqje9zb/N43a0nsv4hYfXlbEF046nwL1HNjHcR2YIlAlc0P7Z9ZhyestbDCQ9IC6kezBaXapXkbCk635rFrLaSQYdECZjLgifULvWwzQQftAIJshygf5Y43yH8dzmuHP/EOaWTJ0VQxoLq/VKdJNRbVB1zQLSmJ6lfI42NSXZM6Jry+eUWZBw31W3htMFykCQ6IAcyLjfkprpN1VoP9Huxr2COoAOZnmLs3u7pJJtWd4OT+fSQgkxf2K1KILHFeixzAVpkgdORbZvaxbLZGPYxjEs2JdSYnf50JmNaZkFlnQtZuJk2qlEnd9vurf5TG5q3aSeF0+lr3rP+3HrHt5+U/ehOeGl1ad1CagA+oE+hBFTb4nhCB70mOHO6rDugB4QHd1R6gffkB3FMgsD8RIbHu6pCi2pUiudpTI7naFuRk2onWdw==",
+  "answer_key": {
+    "A": {
+      "row": 7,
+      "direction": "left-to-right",
+      "answer": "6"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "5"
+    },
+    "C": {
+      "column": 7,
+      "direction": "top-to-bottom",
+      "answer": "3"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "PR_202604_IB",
+    "date": "2026-04-10"
+  }
+}

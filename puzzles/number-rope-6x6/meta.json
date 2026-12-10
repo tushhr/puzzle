@@ -1,0 +1,27 @@
+{
+  "slug": "number-rope-6x6",
+  "name": "Number Rope 6x6",
+  "variant": "Number Rope",
+  "size": "6x6",
+  "rules": "Place a number from 1 to 9 into each white cell. No two orthogonally adjacent cells may contain the same number. Numbers along a rope must form a sequence of consecutive numbers, in order. A clue in a black cell indicates the sum of the numbers in the orthogonally adjacent white cells.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRbT9tMEH3Pr6j2eR58vazfgEJfKP1oqBCyosgJBiKcmDpOQY7gt3Nm1vkcx0aq1FaOZ0/Ozs5lvWfXPzdpmVGIx43IIhuPa3nyBhb/ds/Vosqz+BMdbaqHogQg+nZ2Rndpvs5GiS1rrckoUbYi5eC11eStHr8lSpE9GW3r7/G2nsbJ5JXqHy2MWjiOt8rVKvZIeZEMgSNDaMkQeTJoFwPcL+DuwD1Rx4rYWU1I1qME5AeDCkj5ITNHrQsHTZTjti4cGAwK3zGcI1HRjkA2O97C3uxyhqTSsiyep2NsRsUdNpn83gSWnXFnAblwwDyQZ5AXko9OgfyIfMRlpLHrgrD5oS0otClC1UDR/wifyzMrPE2+WeFb5JsV3j7yDPIdCtAXR3YpRM8cuUUOhc2sTaHJEWiKTOTIIm2iaJt0U4tL2qzVHmnfIJ90YGYbhPYd2bsrfGWqXbGfxVpifbHn4nMq9lrsiVhPbCA+IZ+T0SjBBvI5Nc8fYJxWHEy1LvLpelPepfNMxXKeSbjVZjnLyg6VF8VTvlh1/Rb3q6LMBqeYzG7vh/xnRXl7EP05zfMOYdTZoeaLcp53qapcdP7L+eswy7R66BCztIKa1w+Lp26kbFV1C6jSbonpY3qQbdn2/DpSL2qk5sXySeEr4UrQLHwd15dUf2FdtlcD1ZdQ/te4HrPwzSXBp0CcHMDTFl7LPKMTQ9oW8EWDAW8AzcZMzw3zX5zUV6Q4z7GsZqiWxS/Uaurg/6h0hm4StbcfZma9uS0eN42vaPjo43LdtlyGplxGA+VyF/+4XD15NV/C+s1b11ym+5ecubP+unRfGrUV5aDgQA9oDuygthq+Jy/wPSFxwr6WwA7ICeyhokD1RQWypytwH0iLox6qi6s6FBin6mmMU+3LDNeWoHc=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "6548X4"
+    },
+    "B": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "65X6X5"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow, including given digits. Enter X for empty/shaded cells.",
+  "source": {
+    "booklet": "IPC2023IB_round123_v2",
+    "date": "2023-05-27"
+  }
+}

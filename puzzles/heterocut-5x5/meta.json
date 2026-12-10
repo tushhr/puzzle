@@ -1,0 +1,32 @@
+{
+  "slug": "heterocut-5x5",
+  "name": "Heterocut 5x5",
+  "variant": "Heterocut",
+  "size": "5x5",
+  "rules": "Divide the grid into regions of orthogonally connected cells, each containing a number of cells within the range given outside the grid. No two regions may be the same size and shape, counting rotations and reflections as the same. Borders must separate two different regions, and an arrow on a border always points toward the larger of the two regions. Black cells are not part of any region.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=nVVtb+I4EP7Or7As3TerggTobb61bHt3Upd7aU+rvQhVJhiw6tic45Q2Vfvbd2YSFgL0RasIa/x4PM+M7Wco/i+lV2II36AruqIHXwwW/nr9Pv0Qx+9GB6MS9rsKyrusDOziQeYro8RZGZbOJ+zqyx9CfNb3eqZYWCq28HrGtA2OebXQzhbMzZnz4LxwVhrzyDJnrcqCmrFMGVP8Eo2YktkS8SC11XbBJLNlPlUe95ITW+uw1JYYvLQL4NH3yjJXhmKX+YSNHQvrLXkuH9m0Xi9kDoOu/lNM2hkrlnKlkDxzpQ3I6l2QgXbhuldzA2nW8+JHhBN27vxMeQhdFoEVaiW9DMAApDM9nyuvbNjQY3iMJS2T3rs1c2CwKQVg0qzlY8FWDk4L4ru19DOiMdIv6tpxtlMNcBuZ3TVHAnfIrAsMEgjoLO1j43gi/ry8FHNpCtVJe3TD3Ukn5REX9OvxyQvPXD7V/CXlarZQRTnlIp50nqp/kqfqNkknz6L6d2v+ujWvkyceRTyJBe+f8qQP0LiBUp5GL4MJBz4+5BMgGyJ4zkV/A8COlI+2wJC2nW0ACNZLnmD8hiFx96ngdHS31/DcAoTeRDm2EA9gIa1fLs5rh7krfdCr2qUf1y54LN1XXJCXzu11F8zg7SiD94kGTbpvuND5DI6UOvwRHi/3+N73wsM5X9JpRzTewAWLKqbxM41dGgc0XpHPBdxLL45ELwb+CJ5SH2w8U7QHYGPZZMeihzmiPUS73/hjf4HE0I4HOzbgeH20F2w8mwgIvxLtiMY+jUNK5xRfY6eTxhC7+YYfs1AJ47q9jJ3PpQFFNPNrMEcuX7lCB8VBDrxw5rYo/VxmiiekKEFY3Z9akHFuZbRt++mFdV4dXUIQtXfEv+4QrYU19M4WUHfxFpRpn5k2FLxuzekNtJBchmULmMoAPb9YwhtpRYK+1k4gyHaK8k7useXbmp87/IF3sOusONyagKeC7eZTUp2J6jfoATvNSVR/Q7/5klRjbDcpx9YkeF6aoDNnHLAiBk8cHmUKG0QE5sXW/ErraI1qsAfPH7pUCi2Gtn0Dc19R1V9JWt0IjvTnFABNnrt7KIGi0LxumwDsHBOlV5Qzd1c2rqStMyqi2bGpBIX5RiUQaVMJmnUlaO1X0pSKldTXfnv1U2XsdP+9Gj5NnutL637wb6H+J9ht4T/XYN5V/UMjTOePahPgI/IE9KgMG/xAiYAfaA4JD2UH6BHlAbovPoAO9QfggQQBe0WFGHVfiJjVvhaR6kCOSLWryHTSIes7",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "1112"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "32"
+    },
+    "C": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "13"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow. Ignore black cells.",
+  "source": {
+    "booklet": "PR_202602_IB",
+    "date": "2026-02-14"
+  }
+}

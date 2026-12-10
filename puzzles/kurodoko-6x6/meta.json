@@ -1,0 +1,27 @@
+{
+  "slug": "kurodoko-6x6",
+  "name": "Kurodoko 6x6",
+  "variant": "Kurodoko",
+  "size": "6x6",
+  "rules": "Shade some cells so that no two shaded cells are orthogonally adjacent and the remaining unshaded cells form one orthogonally connected area. Clues cannot be shaded, and represent the total number of unshaded cells that can be seen in a straight line vertically or horizontally, including itself.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tZRNb5tAEIbv/IpqznsAgz/g5qRxL0ma1K6iCCEL2yRGwV6XjybCcn57ZmZJYIEcqipaMxoexrvvsvOS/SnCNBJjHPZEmMLCYZsOXyOTfu9jEedJ5H0T0yLfyhQTIX7OZuIhTLLI8C3+rxkYPlggYICXBcFrOX/1AYQVGMfyl3csl54fnET5u04ndTr3jhivvSMMhuD5cAbCETCCQIDtErBxJpzXJOJMiOA6H2RiEhk1iUPEaRCXa6b1xK5NYPhRggIslnH/LmMsIExT+byc47Zz2kslZyJgHafrJFpeKcqSOnQ4QIqz65TFdmpZcIey6GGPDBbfKkfpM97AgOMCX60obY7fOZochxwvueaC4x3Hc44OxxHXjOlwDMO3R9wcavxHji2C3QCZTJZZkT6E6wg8biLBbF/sVlGqoUTKQxLv9br4cS/TqPcRwWjz2Fe/kummNftzmCQaUJbQkHrBGsrTWLvnw9HILsy3GliFOVoo28YHfaZon+sC8lCXGD6FrdV29Z5PBryAAWu5OwCeEvrQJbe5Xnkryh/Y3A0/ivIW7XbllXNym3ImdQEXDTC9qNM7fk7ZuYKWifl1lWN6j2nVeZeK3Hh+uRBA65zxvymFnfyLWpUOukelK9yND433oZ5kxUY+FVUtt/L0c7l2LZdSJZeyHrm0iy+W6wYndRLmP33qmt+bL7LuS+U2mfYaDnGP55D2eqviHXsh7xiJFux6CWmPnZC2HYWoayqEHV8h+8RaNGvbXaSqbTBaquMxWqppM/xscfYG",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "direction": "left-to-right",
+      "answer": "15"
+    },
+    "B": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "51"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit's digit for double digit values.",
+  "source": {
+    "booklet": "IPC2023IB_round123_v2",
+    "date": "2023-05-27"
+  }
+}

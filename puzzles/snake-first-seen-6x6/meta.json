@@ -1,0 +1,27 @@
+{
+  "slug": "snake-first-seen-6x6",
+  "name": "Snake [First Seen] 6x6",
+  "variant": "Snake [First Seen]",
+  "size": "6x6",
+  "rules": "Shade some cells to form a non-intersecting path of 1-cell width which does not touch itself, not even diagonally. A black circle must lie on an end of the path. A white circle must lie somewhere along the path, but not at an end. A number outside the grid represents the number of cells in the first shaded block from the clue in the corresponding row or column.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRtb+I4EP7Or7As7TdvxVuB5hvbbVcntb0XelqtIlSZxIBVx+ZsZ+kFtb99ZyZwNJCT7k46BUaTx+OZx+N5Ev4opVdiDM9gIrqiB8+gO6T/qIu/w/Ooo1EJm1n5rFh6q32IbKaUnbObF1lsjBLTMq6dT9jd/U8C/7O1zBULrlAsU8YEFh1bOl8wyayzH7WNygeVRW1XbCPjmrkl633EULbVObxv1zpbs9ypABsibC/hVcegzPJD/5ow9V1Zlmu5clYa8+cFm7KFkdkzy7TPjGJFCTSNVsxZJi1TNscqca2oIoZDkQgET8KR9XatvGLSOOB32IF1F2Wk2hJ+lPKCfeh/njJbFgvlmStj0HBw3LLyOmdebbwKykboAGCHsOW+K9oSvKSOBuxZDmdwcIaldwWtZaZUh7jMeci2cTbHvnm3Zc4DaMrCXjDx8+2tWEoTVCfFq4Rn3kl5jwveh3+Pz9+q2VvKuZjMO7vqt2RXPSXp/FVUvx/dydGdJTuwD8mO90c8STFJj9JAvgkCn7gYCj5C4LKPAJQ6RFyOT7aMaMv0uOWKtvwVAaV6VPAbFsTgseDSwxmfZjBZEeJg0xAX+oLXV/Z0X6OU+7IlfNI7D4cSt1SoT/YRDiuqAdnPZLtkL8neUcwN2a9kr8kOyY4oZozt6nTSwahuOjzjf+bh9cxKv5SZggu6dsXGBRhIDtfDgzNPYb+W0K0KwuoJakDGuY3RthmnV9Z51bqEoMpXbfEL5/OT7FvQVgOoPxsNqO5vA4peN97pbhpIAZJqAAsZ4TMT1nrTzATqaRKIsklRPsuTasXxzK8d/sI7PIPucrgk/Mbh+F8l1VRUX+qpPQhEVL/C/N8n1QOOP0plSENAQX1wb47uV1pH73o/+l3wH/Y+uN/APZ3I6pckrR4Fx1KfKAG6vHDfgW5NBd+B7AIOlPJ3LalXQpm75/IgNhzmac14dmA8OTIeHBmjWzNGr4UxHgQZ76Vy99/omo1rI3o1f62vofuvPjzvvwn/k2xf9lJzvlVtALcIDtBWYe3xM20BfqYiLHguJEBbtAToqZwAOlcUgGeiAuxvdIVZT6WFrE7VhaXOBIal3mssnXfI+wE=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "131"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "1121"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit’s digit for double digit values. (For",
+  "source": {
+    "booklet": "PR_202406_IB",
+    "date": "2024-06-07"
+  }
+}

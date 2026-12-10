@@ -1,0 +1,20 @@
+{
+  "slug": "arrow-flow-6x6",
+  "name": "Arrow Flow 6x6",
+  "variant": "Arrow Flow",
+  "size": "6x6",
+  "rules": "Place an arrow into each empty (white) cell of the grid, pointing in one of the four orthogonal directions. Two arrows pointing in the same direction may not share an edge. Each arrow must point to either another arrow or a number in the adjacent cell. All arrows lead to a number. Each number indicates how many arrows lead to it.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/shj-ebg-176",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRha+NGEP2uX7EsFFpYgiPZsqNvbuqUQi69NilHECZs5I29vZXWXa2aRObut9/MSD5FslrKQREej59mduZ55035VyWdEnMRi2ksJuIcniheiCgMRRhf0GfSPnfaG5WwpXP2mV0ZMKsXme+NEsvK76xL2PW7X4R4b2SmmCyYpEBdeMuUzHZM5Xv/yr5/3mmvfmCZMobZJ+Z3im2d3nwXXrK9hWhdbCGJ2UIdXz/ZyjHroMbWFtKwjXYq89oW5Rm7e7ZNobKXjWmlzFUXy3L5ygrrWbkDxtif2mzVGVtha02reVX65hSGPWs4xEGgbb4pxILDiip/BKQtIzd/AmHIQUZnbAm02oaMkhs86ZjRFvuavtGZ9KpkO6wti9dhnvZn4terK/EkTamCtL2HdZDykAv6nPP1Z57Z/FHzzymn9FsuonVwqH9PDvVDkq4/ifqPzl107m1y4OGcJ1PBFxF8AXQDUDThSQoHwyDg8YJHEJPyWQdMzxFYdMBsmBITMH0DXCAQdcAcKhKNI7CglK8ANHOeHMDeY5dTeAdtZtplRj1cQxD2NRtDp/EYOkMOJ2i8GEPn2OsAhUauqJ2Q7B38g6KOyP5EdkJ2RvaaYlZkP5C9JDslG1PMHO8gCNJwRpJrnvjbfRyKFcwzu7EulwZG47ba2I9V9/vS5ntbgvQ4TAcvrXkoK/cEk8sTmi9BWDObPchYuze66MfpbWGdGn2FIEprJP7Rus3g9GdpTA9oNlIPam6iB3mne79p9HniXdUCufS7XsSj9LC+yp3e9w8C5fbre9nvUH6Ug2J5R/lTwF94gBLc8yCNRIhXcagvknop6p+biT4qVdS/gfreJfU9ii/lXExh3PLKeJ1ZY6EqYjCCMEEkpxDcVed+oPfoXbZym4B/0/rg3oPbm+X6fZLWd4Jj7R8pG12e27+hf0qj380CAYC4w/oAmjQ9R1nj/C+p9zb2SGD27wTgpCMBdBsC6A0JwHZBXkiAbvIhc7Ysv4lDtwQHLC7Wn5rbmvzH7dgsxLeb6H9aAy+tIK0b1STAI7IEdFR+LX6iQMBPtIYFT+UG6IjiAB2KDqBWd33wRHuA/YP88NShArGroQix1IkOsdRbKabrgLwv",
+  "answer_key": {
+    "A": {
+      "answer": "213232"
+    }
+  },
+  "answer_key_format": "For each row from top to bottom, enter the number of vertical arrows, i.e. arrows pointing up and arrows pointing down.",
+  "source": {
+    "booklet": "PR_202603_IB",
+    "date": "2026-03-13"
+  }
+}

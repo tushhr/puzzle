@@ -1,0 +1,32 @@
+{
+  "slug": "balance-loop-6x6",
+  "name": "Balance Loop 6x6",
+  "variant": "Balance Loop",
+  "size": "6x6",
+  "rules": "Draw a non-intersecting loop through the centers of some cells that passes through every circle. The straight line segments coming out of a white circle must have equal length, while the straight line segments coming out of a black circle must have different lengths. A clue in a circle represents the sum of the lengths of these two line segments.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVR/b+I4EP2fT2FZ2v+8JQQKbaTTidL2dFK7t7fb06pCqDLBEKtJzNlO6QZ1P/vOTOAgJCfd3umUYCbP4zfPP57dn4W0Sozg6V+IQPTg6QcD+g0DfPfPg/apitiVTGUeK3ZnzJrdvMpsnSoxLnxibMTu7n8VifdrF3W7qVnpOJPOK+t0vtDyLDZZN9UvqvtzbHKvnP/p46cwCMNgKK6t3DDJcpO/19BlnYq9zlcsxSo+saZYJfCvWKyom5klcybD7zR10CM9W0vnFMZVtnpR9iuLtY1TdcbehdfwPgCD81bqVeJZqnP4UqsMKB0DcVjQFB65Jdsk2gM9DWdZ4TxL5ItiCtYrZanKVz55F04wDfpR2T/knacyfm7yLvRyqSyM2HG7muQiw8FYZde7+3RQemNOKhJppRNH5EU2V5bpvFo/KozK9ZKtYDPyfaFx7jaQ96y+svfs1limZJywTNpntWDWbLqxSYssx6G0B6dyZArrgtv1l5BdyYW2uJsm389BWqA7YzfEEqAQQC3ioNbksFtM/HZ7K5Yydaoz7dGxDGadKe9xwUP49fjsG4eVnWv+bcpx+q+A8llnW36KtuVTNJ29ifKPQ3hxCD9HW2g/RFveD3g05RMuBoIP+Uzw8xEC4yPgEoFzAqCm4CMCrg4ZFz0EBhwUYgYw94j/cc8/Epzm+/QZHOIhDwb1sU4oeLUZT/cVOkAqoKmjpOm8hYS0NUiGSNJEMbdBTZNpo6ZJnaTDnG5pZiG1D7CYouxTe01tQO05tXeUc0PtF2on1A6oHVLOCLej05n2h3TpVM9/iPF8TEy2Ng6Mi0eBO5M+ucIuZax4RIdJEFY5ogbhwcVjVAP1KjdWtXYhqBartvy5sYsT9g14owZUt24Nqta6Bnmra9+0TzUkkz6pAXPp4ZZ2iV7XmcCPdQFe1iXKZ3lSDa6tvZy3Dn/lHTTcmnfgdIVDEYIft+VlVI5F+Qs44MiZovwd3HYflY9otimnMwVHgpJCCG8O4Rfqx2hSgb0A4g+7GMJHCGuntvwYTcsHNLsor2g0hjwzL6C20oHf1eUAwNGKVD2uWJjnYpdL53pMcndDWjT3D5oxrDRj1KIZp3Kk+e5faT5caCdyL2dv1V4EP3TTHd9K/5OPX3d+M7bVcgC3uA7QVnft8IbBAG9YCQs23QRoi6EAPfUUQE1bAdhwFmB/Yy5kPfUXqjq1GJZquAxLHRttOutQ9B0=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "3"
+    },
+    "B": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "21"
+    },
+    "C": {
+      "column": 6,
+      "direction": "top-to-bottom",
+      "answer": "4"
+    }
+  },
+  "answer_key_format": null,
+  "source": {
+    "booklet": "PR_202303_IB",
+    "date": "2023-02-24"
+  }
+}

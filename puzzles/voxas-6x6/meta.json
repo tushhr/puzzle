@@ -1,0 +1,27 @@
+{
+  "slug": "voxas-6x6",
+  "name": "Voxas 6x6",
+  "variant": "Voxas",
+  "size": "6x6",
+  "rules": "Divide the grid into 1x2 and 1x3 regions. Borders must separate two different regions. Borders with white dots separate regions with the same size and orientation. Borders with black dots separate regions with neither the same size nor the same orientation. Borders with grey dots separate regions with either the same size or the same orientation, but not both.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/0rq-wyd-2js",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=pVTvj+I2EP3OX2FZ6jfrRBJ+RuqH3b1rVWmPa8u2p2uEVga8YG2CqeMsNKu9v/2eJ6GQwF57rQLD42U847HnTf5nIa0SQzy9vuiKAE806NK3+hyeO+1SFbPfzV7m7N1eZttUiavCrY2N2e37n4R4q5/0UjG3Vmxl9ZLpjTMs2IdMbpb4jZhVK202+Rt2bexS2ZxlRe5YrrbSSoeFO8OW+uFBWbVx58477dZst9bwXBqXH9fVnpWDz57LDEaXfyhKbaxGQOng1Io2T+Xi8WvRNgpW2XbUjTmhXg+/suqvr0W/HPyV2N+FN2xeOOR2bG7c+o34MBEPMs1VJwno5rqzTsJDLugb8NlnvjDZXPPPCVfLlcqLORfRrPNc/ho/l/dxMnsR5W9HODrCafwMO4mfedjnccKvuegJPuAzmJEnro5E1A088z0XA8H7FdNrM0F0xpDPnqPxDgylOmF6Qbe1qheEDR9sMqCtfjpsFby01uzup+hLx0V42HL/wouIwo0FX2i7SNX9dOp5hPuBgoZk73AkoozIviXbJdsne0s+75A+6A9F4FOFOPz+WARD7N7jATQ1RCKPh+BHNT/GnY1xdoThM659xiEwzotwBIyT8ngEfuR5JPxIaW/I9sgOaDtDf3+dThINSMnV8z+w76hJkc3RpRNjM5mis25MtjU5ZMjRSzw36X1e2Ae5UDymdhTEbWhVg0qN2aZ60/TTK4hJXXzlSd+4F/znJDMeO1vU/E6macOxmmwNqrrmBuWsbvynHmkwmXTrBjGXDpMwX+ttMxKE2tyAk8365aNsZcuOJb900NYdr9gtx/0JXLaX6jgur0T5I5r+RNii/AVafR+XEy/VhHP4Cp4VqdMLkxpkrTm0Z4IFvtnRo3/Dj/Teo5uKDLrAE+A+tAb4CbChCVH+HCflneA++TUt95Bn5gkFUAz6Xw0cECeHhJmDaouleSxq18Br7IpKqFf8yzoQ6VCHh1UdHrXrqAs9qeO2CvSNZZzMzVYN49lLdWXdbxuo7THXGGE9PxXLD/9tAv3jWNjXcjX2omJBXxAt2IvirPkzfYI/k6JPeK5GsBcECbatSVDnsgR5pkxwr4jTR23r0++qLVGf6kylPtWpUJNZh9AX",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "231"
+    },
+    "B": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "21111"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202603_IB",
+    "date": "2026-03-13"
+  }
+}

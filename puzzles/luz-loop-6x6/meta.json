@@ -1,0 +1,32 @@
+{
+  "slug": "luz-loop-6x6",
+  "name": "LUZ Loop 6x6",
+  "variant": "LUZ Loop",
+  "size": "6x6",
+  "rules": "Draw a non-intersecting loop through the centers of some cells passing through every circle. The loop turns on circles marked with L and goes straight through circles marked with U/Z. When it passes through a Z it must turn in opposite directions on each side. When it passes through a U it must turn in the same direction on each side. There is no restriction on the distance a segment travels after passing through a U or Z before turning.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVXdbuM2E733UxAE9o6fV/6J4+jO6yRFASdf240RbAQjoG3aIiKJLinFWQVZ9DX6en2SnRnJsX68F4uikE2PDofDM0Oesfszk1aJc3gGY+GJHjwDb0jfkYefw3On00j5bDZ/YDNjduzqRca7SIlJlobGwsTNr0JcWrlnkiUm+Z9OUmWdWqU62bIIV6ShNdk2hF/FVoqmmdkwZ2J8jyLHdtI5dD94qmdlv7KVtqtIddmH/uUdLC1iZTaB1Uk56Vgs7ZNas71OQzZjMlmzrQHYpVbqbZi+hzzlP//4QNHvQ5UwnRINcDkskewB0ThzEAb2ZTphZrczTqeKrbXFHE3BRslVyJxeF2x/GG/eioc1cRIK8R6vHQ6St4ppB+VlVkFm+t0Rl6+1S2WyUhDfqW0MBWaQ/LOCusoNFLtVXeRhLCS3VBsDkZELzHdhK/hMEreHRU/qq8+uwY24lFWzZv9xZaIsTj70p4yOkihEKtmmYXGqaiethALRcZWE3CHVSpYbAqSFmF02d4pliU7/+etvB05bKBNQY2uTLSNchcCzjDLluuyKtvWYpgjAHy4yluawV1f8//pabGTkVCfo0d32Fp2A97jgffj2+OIbX5l4qfm3gEc6US+A8kXnNf/Df80f/WDxJvL50Rwfzc/+K4y3/ivvX3A/4J+4GAo+4gvBBx4C0wpwhsDkCAzJY8aBEO95hIwRmVcRCvtQQc4IqfqM+k1k3Io8Jp9qnPGwvgry6FE2Xw7ZnAtOx/H4GYSdguMhq5MTmN3ZiQnKcix4IbjHmxLFTNsobttCKeMWSlm3UMq8jZ72xQo0UMj/mqrQp/EOjlnkAxovafRoPKNxRj5XNN7TOKVxSOOIfM7xonQ6wWBEPbV4/oWNN3dq4qLr4CXlzkSPLrMbuVLcp2suCEuyeKlsDUIN4gXnfmqzEtPbBER/nGm4q/W2Dhb+S2PXjeB7GUU1oPhPqUFFqWsQtK/aO12gGhLLNKwBS5nCf5AL9a4eCdReJ5DKOkX5JBu7xcec3zr8hXewE+w4nBc0iiH2gAs/n4j8F9BKpWGI/HdoAjd+fos9IOB0oeA+kFMfzKujeU/zaE0LsOeBfQv2CHoBmF/AbMom/80P8jtsQyL/RAHQ5LF5BroFFXwv2hYAlZIUMy5bm6es9KV7PSHG5ZITtAdH2mgWtNFq0i7zQtqldLDT/DznY6tt0L1YvBWH4f1UD652sP9Ixy+l3ow9KTmAT6gO0JPyKvGWwgBvaQk3bMsJ0BOKArQpKoDaugKwJS3AfqAujNoUGLJqagy3askMt6oqLVh0yPoO",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "direction": "left-to-right",
+      "answer": "11"
+    },
+    "B": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "5"
+    },
+    "C": {
+      "column": 6,
+      "direction": "top-to-bottom",
+      "answer": "0"
+    }
+  },
+  "answer_key_format": null,
+  "source": {
+    "booklet": "PR_202303_IB",
+    "date": "2023-02-24"
+  }
+}

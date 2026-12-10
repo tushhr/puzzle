@@ -1,0 +1,27 @@
+{
+  "slug": "soulmates-sums-5x5",
+  "name": "Soulmates [Sums] 5x5",
+  "variant": "Soulmates [Sums]",
+  "size": "5x5",
+  "rules": "Apply regular ‘Soulmates’ rules. Additionally, a small number in a cage represents the sum of the numbers placed in the cage.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/c5t-qm9-h2s",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVXbbttGEH3XVxAL5G1R8HZZ8U1x7KKA417kIggIwqAl2iZCiiovjUPBQT6j/b18Sc7sRSIlFUjRgtJiztndOTNLzmz7R581OQ/xBDa3uYPHg0V/x/fln3h6bouuzGNrWfdllXV5ayXLvkqty+es2pY5X/TdU93E1vXbnzhfbLflJ6vJH/sya6yvX/7a7/r65W+r6cu8/eGV+wa/xXpddEW9ycry0yv3wsqstoJtbfrqPm+sYgNmlT3mcLZt8jbfdK3VPeVW21dW/SBNtbS1tmW2yte0hVjaRBr856sr/pCVbT5LdCrpLGEO48zF32HpZ9b26/pDzz5Lep7OdsNv8W64i5P0hQ+/H0xxMJfxDuNNvGNuwOKEvWbc5yxkKWdeRAScO9I9Z74k4NoQgUeENyLkihERyhWjLZFLxOKgEk1XIBgHwQSeXOeDlm7DEQpd3wRG+22bkOWQC9r+3uQScZY1Tf3xbokX2unV5DY4mcC2K3kQrhxvcTZ88OT4Ro62HAM5Xss1l3J8J8cLFTEPPETm2HQwBJCZAh4AMlAgABAG+ACIVQF8vHTmCkQ88JGZAnMARK6AwLK5Br6NGccAB8CI+ohgDyK4joyoBEYngo4wOhF0hNGJBA8dEzVmQsfsERAVRlRAVJi0BTIVZo9ABMJEIJCpMJkKnIHYe0M4BkAQOjpQCALoTMGOgOvz0NU6CmjXMACMNxfeQh0bWACzLMBMYHQkMHsCWqYPJAyQdqgPBOuxzEQQ2pjRZwBjpBN6ACa20AXQZwB1AKMTUmwa4Bvmka11FNCuYQBo15HtAWjXWA+gXWMJgE4OBoBOLrIjHjk6H2zGzF5UAOh8YGCZEcWgAT5uX37iYZwk+I7xwXpByhP0Uz/gPl6dD0QHiJdA6QFFkIdOlKJWIuoysxltpZ5MT/h9FjW3Zd88oBeivd2oNnoNcymbnHVTN2iwDE2OtXV51+qlsWyRXHKqobK4a3rNlHW9LYvNdFnxuKmb/OwUkfn68dz6+7pZk/PRxEc0/AmhrqUJtSqaVTmluqaYYNmbJgxunKcJcZ91uMTap2I79YRrZRpAl01DzD5kR2rVIeeXGXtmM7aqqy3DK+MuvYXdMI+HBR9+VF3aXDZ8+BWXyNt4uKE7JGGqvVZ92RWruqyhqjm0S7nRhXl5MN/JebIudPu3Yd/ADnE3wHwP87h9D7/EyXDLGcm/lg7IZFX9J1JQ4RFGAvdIMmGjY+IeJvT9qAWp6y9kEmbiO1OBK5MKmSoVso5T0blSKuq93+ED/r/zmKcv6sXZ/+q+Vxetui//+/U37hP7sn/WtVk3Z8sTtKnQKXu2FDV/Uo3gT+qOBE9LD+yZ6gN7XICgTmsQ5EkZgvuHSiSvx8VIUR3XI0mdlCRJjasySWfS+gY=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "1X434"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "232X4"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow (Ignore clue cells in Slovak Sums). Enter X for empty/shaded cells. Use unit’s digit for any two-digit numbers. Puzzle Inventor(s)",
+  "source": {
+    "booklet": "PR_202602_IB",
+    "date": "2026-02-14"
+  }
+}

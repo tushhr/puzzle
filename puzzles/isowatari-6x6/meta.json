@@ -1,0 +1,32 @@
+{
+  "slug": "isowatari-6x6",
+  "name": "Isowatari 6x6",
+  "variant": "Isowatari",
+  "size": "6x6",
+  "rules": "Shade some cells such that every orthogonally connected group of shaded cells is of the size ‘N’ indicated outside the grid and the remaining unshaded cells form one orthogonally connected region. Cells with black circles must be shaded, and cells with white circles must not be shaded. No 2x2 region may be entirely unshaded.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/62y-wtw-r7d",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTtbts2FP3vpyAI9B+b2bLjDwH74brJUCDNPpyh6AwjoCXGIiyRHknFiYwUfYzt9fokvZeSZ8tSB2zDIJu4Oro895C8h/b3nBvBRvD0x6zLevD0uwP/H3bxd3jupEtFSN5ZveOOG0munni2TQWb5i7RJiQ3798xNk94LIjVmSCRSFNLbB4lxCXcEfEozDPRBrLXWvE0fSaRVkpETsRkbXS+JfqBWCSIq8nSIuQSYJTFb4J8+fzH7ZfPfxIiVSwjjhN17qyEkpi0NjImXMX+xYiMSyXVmuSqRvqgTUa0Et+SYsRaanVBZj57J11CVimPNiSSJkqFJVluHVmBJs/6Kpj5miW5T98l0sH6T9OVPplyQW41CZ6CqhTJ+DN+FMpJI0DLQfDFq+At/KbK7oQhG/FMXpNrbYjgsKcZNxtUq3ffRTrNM4VCgAIycfkqz1YQwvbByqyIcicfD/W93rNdkcpPi0FB5FBUtfHcQIULcuWJtQJ1iOZKOjgIC/lr6XBLSazzVSpel0BZ3V6wH6+v2QNPregser69usvOgvYoowH8e3T5qZh/WlDKxsvOvvgl3Bf34WL5wopfj+H4GM7DPYy34Z4GlzRc0NvvBxRI6ZguGe13EZpRNmB0iMBwjMD0CEx8xpsDAFQ9T/gRCP3sEaN+wfdzaGkH1EiLLFCjPM/795QFiE7a0AHmBufoEKmbaNCKIsNli4wRkjQKjlpJxq0Fx5jbYPB70lZw0kINe3Xtdyzw4x2cCiv6fnzrx64fL/1443Ou/PjBjzM/Dvw49DkjPNdOZ9Ef+qunfP5DjN01z80DjwSFjqJWp/e2eg+dyQXzUNmfNPStWUKp1ttUKkg7AeVaabBk2ycERbxuy19pE5+x7+CSqQHlxVuDyo2uQc7I2rs/pBqScZfUgBV3cFHbRG7rTHA11AXAJV7n3sCtXuc+rvmlQ59oh0Y621I4LRbgVu+LSVhMWfEDmOrE0qz4GRz7PqSZfhQUTYsGx5bK8tRJuK00VK4w6BI/GVoRWuWv8IP/jtGsBHtdiG8hHpfTPkJ43rLFT+GiuGMUJbzxBBiWMiqJ+A6LWMFCF3SV7hLK+gDZPNabvErqYZtP/RKK+UH++O/lA8lBPoalfIzO5VfrQ/mVsW7+nfbjMTdXMFm+lAfW+0eX6ul9+D85/anypDZHW550HMAt1gS01YIV3nAh4A2/YcGm5QBtcR2g58YDqOk9ABv2A+wbDkTWcxOiqnMfYqmGFbHUqRsXy46PvgI=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "321"
+    },
+    "B": {
+      "row": 6,
+      "direction": "left-to-right",
+      "answer": "213"
+    },
+    "C": {
+      "column": 6,
+      "direction": "top-to-bottom",
+      "answer": "42"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Enter only the unit’s digit for double-digit numbers.",
+  "source": {
+    "booklet": "PR_202604_IB",
+    "date": "2026-04-10"
+  }
+}

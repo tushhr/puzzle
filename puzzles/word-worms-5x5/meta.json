@@ -1,0 +1,27 @@
+{
+  "slug": "word-worms-5x5",
+  "name": "Word Worms 5x5",
+  "variant": "Word Worms",
+  "size": "5x5",
+  "rules": "Place the given list of words in the grid so that there is one letter in each cell and cells that contain the same letter do not share a side with each other (but may touch diagonally). Each word must be placed such that consecutive letters in the word are touching each other by a side. Each cell must be used by exactly one word, and all cells must be used. Some letters are given. If they are in a circle, they cannot be the start of the word. If they aren’t in a circle, they must be the start of the word. All starting letters are given.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tZRtb5tADMff8ykiv75JEBICvKNZOk3t6JZkqiqEIpLSFhVyHQ9rdVH72evzEREeqmmTpiiO+WH7fHf+p/hVRXnMHGYx02Y6M/Bj2jobWwgMm756/VknZRq7o2ue30qTFcyrygeeuyPG2NX5ObuL0iLWgjo+1AIwgMEYvwaEb8J/I+CE2kEs3YPYuEH4ysTPxrUbd+Ue0PruAcwxuAGcAZswsCBkMDkCgwojsCXwLrzlV4K2hNOZhD7gzlTU1KnBMc0yqI639FdNmkW1FFBRlOY1YDahCN+7WDRptl5HHZu01fKev7xqohxLQgWolqFT3pW/WqjGMAy3bdDmb46bnzGI8pw/b1Z42iXGHRec9l5g2jklj8mu8TCZMMl+JquTnZK9pJgF2Wuyc7ITshbFzOR1aFowMWk2DBwV9fsn79PUkhPgV9k2zkc+zkuU4iTUz3jAMOfZEy+SMgacCCh4uimq/C7axeDSJDFie0pooZTzpzTZt+OS+z3P48FXEsa390PxWxzmTvXnKE1bQGmkhXZJvkvbqMyT1jNdTItkUfnQAtuoREUVD8lTu1K8L9sNlFG7xegx6qyWNXt+1eAFNNjh6YIWmChFvIiDcFzhMfEFp+1ElEz8QMl9c4UvFRcAzRbOBQWN0V007jW9l95cQUNH30ffwrFH9wbd7pyK724g1gzkUmdUQLqQ8d/YrmpFPmOzW9xQACdHot4U1S1/rOpYmm/v447NpmPpqo6l1+2Y/oZUx+oqN5f/1K6cqqLaDvXqhK/qJvS/+rs7Vf9/EvNLrTaeDwoO8YDmkA5qq+Y9eSHvCUku2NcS0gE5Ie0qClFfVAh7ukL2gbRk1a66ZFddgcmlehqTS53KLAg18t4B",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "NENSI"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "NSASE"
+    }
+  },
+  "answer_key_format": "For each marked Word Worms, Word Nurikabe Word Worms, Word Nurikabe row/column, enter the letters that appear, in order. Ignore empty/shaded cells along the way. If there are no letters, enter 0.",
+  "source": {
+    "booklet": "PR_202305_IB",
+    "date": "2023-04-07"
+  }
+}

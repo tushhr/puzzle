@@ -1,0 +1,37 @@
+{
+  "slug": "pentopia-7x7",
+  "name": "Pentopia 7x7",
+  "variant": "Pentopia",
+  "size": "7x7",
+  "rules": "Shade some pentominoes of cells so that no pentominoes touch one another, not even diagonally. No two shaded pentominoes may be the same shape, counting rotations and reflections as the same. Clued cells cannot be shaded, and contain arrows indicating all of the orthogonal directions in which a shaded cell appears closest to the clued cell. At least one shaded cell must appear in the direction of an arrow.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVVhb+I4EP3Or7As7TeLI6GlkG8sbU8rdXt7R0+rVYQqE0yJmtg529m2qbq/fWcmSSFA1TvpViGW8zx+88b2M+6fUlolxvAMx2IgAniGJyG94WBC76B5blKfqYh9UdqbIpXs4lHmRabEtPQbYyN29fmTEPONXCnmTK5YgYF5qo1yzKxZorLMwQjzG+mZNp1xb8pkw4xWTGrjN8p+CGcQ45n6rjRbpfLOaJllT312DQQPhjnMs+pw5PKJLRXQQ34J+SGkUMiTmFL7VN8xa7z0qdEOsqyYVetMJc03SGjm9dksK4G61ptIjTKAt86IfDg5MdrLVDNprXlwLNWrNAFuSAIysVykMxZWhpRDCbbNBbMeNimUK9sqMBWTRaGkhYyZccp5WBLiSF7F9NnUs0xJGMOF2p2blwDWBEiP814TohjZCO1/CM/hN9XuQVl2r54idmksUxLU5NLeAx9E/ZaYrMw1lgrLC4HIl8mlyrA+oxPF1u0spwpppd/Z7Xp/22pwiXZVk1ySCPCrxj67oEQDlq7xaNAZI7KGp8/EH5eXYi0zp3pxQCd1sOjFPOCCh/AGfPGjmv+IORfjRe+5+it6rm6jePEiqr+33fG2O4+eob2Onnk45lHMZ1ycCD7iC8GHAwTOt8AoRGC6BcYjBD62ABAFRPetpTsTnBb8dg7W8FwELe3RgQkMxGgxtF9jN8DrwMQa5+rAU0wL1b8GvRVIgk+PpBqd/ksGqvAYw/isFUt78DbDJGhTvVNVEFDkjqC3I4d15Lvyg4Bkvlso7Nkl7VxI7Q2cDVENqT2ndkDtKbVXFHNB7VdqZ9SeUDuimDM8Xb1ePJw0hdfP6P//wtM/L+1aJorDiefOZLeu+Y7IKIIwXeZLZTtQZkwBXu7GpXfaWHV0CEG1ujsWvzR2tcf+ADdgB6j/ZDpQktok60Lepp1v2qkOkku/6QBL6eEvyW3SossEt0dXgJddifJe7mWDy6aV89Ljj7zHE5MXHDYSDs4Ib5RJVE1F9Tv4fufOEdWfcKV8jqprvFHw9oHTBweFgkLoXmy7X2kce7MaDOBAwg0UwxUiTqD7Dbr7fqu+RHF1Izim+kgE2OW5+Q5yayn4DWKXUFDMd5akHnHlytyXTSwd+GmteN4qHm8VD7eKsVsrxt6+4qYkVFxv5e3VL5A7WbzUmzH4Tzf67nX8iwz+2BjO2KOeA/iI7QA9aq8GP3AY4AdewoSHdgL0iKMA3TcVQIe+AvDAWoC94S5k3TcYqtr3GKY6sBmm2nVavOhR7yc=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "XV"
+    },
+    "B": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "ZW"
+    },
+    "C": {
+      "column": 2,
+      "direction": "top-to-bottom",
+      "answer": "XZ"
+    },
+    "D": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "0"
+    }
+  },
+  "answer_key_format": null,
+  "source": {
+    "booklet": "PR_202304_IB",
+    "date": "2023-03-17"
+  }
+}

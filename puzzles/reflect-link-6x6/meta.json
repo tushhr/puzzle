@@ -1,0 +1,27 @@
+{
+  "slug": "reflect-link-6x6",
+  "name": "Reflect Link 6x6",
+  "variant": "Reflect Link",
+  "size": "6x6",
+  "rules": "Draw a non-intersecting loop through the centers of some cells. Two perpendicular line segments must cross each other at given intersections, but nowhere else. Every triangle must be touched by the loop. Triangles reflect the loop at right angles, and a number in a triangle indicates the total number of cells that the lines coming out of it travel to before turning, including the cell the triangle is in.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTbbuM2FHz3VxAE+sYGlu/RWzabFAW8abubYlEIRkDLtE2EFl2SilMF2W/fOZRvst2Htihk0YdzRjzDy9D/WUqnxBBPdyTaIsHTbffiO2jTb/c86mBUyj6ruVF5YGNdPLO7V7laGyVuyrC0LmXjTz8L8dHJDZOssMWPugjKedB1sWDG2jULS2fLxRL/iuUqppmdM29X1DfGX7HHjWVr5daqmOm8NNIxowvFvFqs8IFnq9IHljvrPVMyXzKLsRyTgS30iyrYoaYt/A+dWzYtA8RsQFJMGa+u2N2Lcn+x4LQsFkbVA04VC7bMl2rGpshBHumFmi3LM7ed+S5HJZ1eLAOrCVRLFjOaermaQpIuEO+raJqODBiIBgg2SLMjYgHi3JHBmHF8zNiz3K5o4SwmAIpGyskXZfAx5M4t5hNKV4BCpXWRm3JG/HptDXhUaF/fg3Ilfrm/F3OJZWhlSdzv9qSV8YQL3sGb8Mk3jrJTzb9lnFS8AuWT1lv1OX2rntJs8i6q3w/h6BB+Sd/QPqRvvDPiacY/cNETfMAngg+vCbjZAaAloA07PYJ7gInT7VJvUPdGnf4+B/ofu1GHgkvn7ObpCw5c4CIBt0eJvqjGsdfvoNcVHBOv04M2gOQYSI75A+JD1z4dxfYv1BmR3P13IxJ4/N016T8Uhur7uCKd2D5ikUTVje3H2LZj24/tOHLuYvs1trex7cV2EDlDWuZWK+sOokvr5z/EtO+3drW2XgdFW8y9NU++dHOZK57GQyIiVh/TBkQGoOPRAPWiwKG8mCJQzRaX+FPrZiejb6QxDaC+phpQrl1umhCt/HE/7mADWcmwbABTGXCt+aVeN0fCTdMUEGRTonyWJ9Xg1Z2c9xZ/5S0y0ppjw+CzAVnoOq1uRPUTzvWR30T1Gzz0Ka0eyEIZj4cJByKSOgjvDuHXmKfotgaTNuIHxN1oG/gkOzu31a9pVj2Si0X1IQ5AIV/ZF8itpVC/dj2AoyWpM76c2edyy40H+yYq3n5yQXb3IJvCWjZFp7K38yLZ9X4+jf+V5sNNdSL3evJeb0b7H11h9Q1VXzz/k5Fft4az7qLnAF+wHdCL9triZw4DfuYlKnhuJ6AXHAX01FSAzn0F8MxawP7GXTTqqcFI1anHqNSZzajUsdOySStG3wE=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "12"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "3"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit’s digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "PR_202306_IB",
+    "date": "2023-04-21"
+  }
+}

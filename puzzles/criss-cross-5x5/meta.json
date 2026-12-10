@@ -1,0 +1,27 @@
+{
+  "slug": "criss-cross-5x5",
+  "name": "Criss Cross 5x5",
+  "variant": "Criss Cross",
+  "size": "5x5",
+  "rules": "Fill in the listed words into the grid, so that each word is read from left to right or top to bottom. Some letters may have been given. [There is no size/dimensions information for this section.]",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=rZRvb/o2EMef51VYliqtkjXlD39CnlFKq0ptYIWpmiKEDBiw6mDmmLYL6u+19+xASQjbb5qmKKfzx5ezL76vsz93VDHSIS0ShMQlHjxB6BK/BcAL7esenjHXgkWop3iWgZVg+x803QpGuju9lipCj08PhNxxIRDfIL1mSPBMswV6l2qRAdPS0pXiiyu/hzIzpBoxOl/bGMQzpBhdoKWSKRJsqRF8ovhqrZFU4G/NeCa1lumvV/7tSKawBtOaqQyl9C+0pm8MzRjboBV/YxsTQwZ3d2RJRcacxLMluhMnwR4m2IfXw5MfefzDgg7Bz3ji7PPnaJ9Po2TySfLfT254ckfRHjfbOGqAH4MfeDhK8A0mDYJbeEJws2FA9wQafkHuBxi2gEPLAkiR4Lg/LrGma9jwYVhircCwcbfM2i3DRvHDsF+iYaegg8F3LGzRi/Zg/zhutE0wVUq+T0dwahrijhtu1ibgszGUTPLA2ltrXWub1j7a1H1I7TUD4rVgV6EL5MXynrUNa1s2vm1+oOMkDd82m32KvvMOI5j4njEnFe/SGVMoliqlAk7sMB6Zk8KZFNNsp5Z0znBkT5lYtrFBFSSk3Aq+qcbx1UYqdnHKQLZYXYqfQa+eZX+nQlRAIa0KmnM1F1WkFa+M7e+vkJTqdQXMqAYhZmu+rWZiG13dgKbVLdJXerZaeqr508Ef2MFzmW6xkwTEJ4FRQifKuyS/h54qCYbkv4EUnqK8b5SQYOhy6KB0JzSfSyFhVcOgq6A77Ic+uP3ChcsFq9XsF99tEHQ01ybni/3KhPaKUM8FPwY/tK0M0jQ9nNR6Nx9GST4m2Mzf2CTGxal8g+KKjZsxlDaD8hNc+oFQJPyJ3UK+7g6htuW7RXnxsTwjkH8oD5IcyzNuUYjxzgv5vmOKQop+mD7+/1V0Jp/FgXr/8jYr7rHyVfFflG9OltqjPb7eNf7pZfBx0LFUF6UM+IKagV5U7YHXhAu8JlGzYF2lQC8IFei5VgHV5QqwplhgfyNak/Vct2ZX59I1S9XUa5YqCziZONb7Ag==",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "direction": "left-to-right",
+      "answer": "EI"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "IAGO"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the letters in order, ignoring empty/black cells.",
+  "source": {
+    "booklet": "PR_202605_IB",
+    "date": "2026-05-16"
+  }
+}

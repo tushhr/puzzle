@@ -1,0 +1,20 @@
+{
+  "slug": "tents-5x5",
+  "name": "Tents 5x5",
+  "variant": "Tents",
+  "size": "5x5",
+  "rules": "For each tree in the grid, place a tent in an empty orthogonally adjacent cell, connecting to it. Tents may not touch one another, not even diagonally. A clue given outside the grid represents the number of tents in the corresponding row or column.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTvb6M4EP3OX2FZ2m9WFRKStHzLZZvVSW3vdptTVaGocsBN2ALmjOkPovZv78xALiWw0q5WJ8RoeH4eP9vzKP4tpVFiAs/oVAyEC89wMqHX9Tx6B82zjG2ifLZUmS3Y+bNM80SJWWm32vjs4vJPIRbaMCXDLbNGKRZnzG4V25g4+jScszyRoWKSWZiPYzJjKs3tC9MGSmx0JpPkhcnoO9CAEaokwWmhzjIV2jjbMKtZbE8aAal8YZm2AJawoM6gNHxulcFJOKAeVcaiWDaVT9iMhUkJemIc0KUt4kj9p5AZlRtVUGnEsjJdK8P0Pekt9psJtQFWrrMIBRn9BOoBTMo0O2Hir8VC3MukUE7g0mEOVk7AXS74EF6Xr954qNN1zN8CTmUB5StnV33zd9WdH6xeRfXPIT09pNf+DuKVv+PDCfeppksVBR8NERjsAaC5RL4FMo15goexCRN1dwEknDEGFNiNBIS8XqLndYjjXuIYRbWJk17ipLv0tJc4nR4RYUcL2teQ4hLORVQjip8pDiiOKV4Q55ziDcU5RY/ihDhTPFnHCUYj6np8oOd/JsNLvS4j/VCyK21SmcA1znWa6yK2Cu+TFzq5K0pzD63MfeoIQVjdVS0o0TpP4qzNizeZNqp3CEEVbfr4a22io+pP0PotoDZ8C6oPvgVZE7e+pYFWbyGptNsWsJYWfg/FNs7bleD+2gKsbEuUD/JotfSw51eHP3MHXZNzuCo4fQ/9cuZXM1F9qY2wN5eovoJhLv3qFv0ScGokaAUiDSE9P6Q3NI7ZvHHTAPKrJof0FtJWR1Z/+0G1RL+K6g+ajSlP9SNorXXgd+1vAD6cRz1SUMfszYv9PCO5zZQezaODZkxrzZj1aMat/Lbmwz/pSO7Z6rW+CfeXflYf/0X/k3+fG7dp02s4gHs8B2ivtxq8Yy/AO0bCBbteArTHToAeOwqgrqkA7PgKsB9YC6seuwtVHRsMl+p4DJf6aLNg5VD2Dg==",
+  "answer_key": {
+    "A": {
+      "answer": "02111"
+    }
+  },
+  "answer_key_format": "For each row from top to bottom, enter the number of tents.",
+  "source": {
+    "booklet": "PR_202501_IB",
+    "date": "2025-02-07"
+  }
+}

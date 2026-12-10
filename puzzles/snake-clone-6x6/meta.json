@@ -1,0 +1,27 @@
+{
+  "slug": "snake-clone-6x6",
+  "name": "Snake [Clone] 6x6",
+  "variant": "Snake [Clone]",
+  "size": "6x6",
+  "rules": "Snake: Shade some cells to form a non-intersecting path which does not touch itself, not even diagonally. Black circles must lie on one end of the path. White circles must lie somewhere along the path, but not at an end. A number outside the grid represents how many cells in the corresponding row or column are shaded. Clone: Dotted cages forming a pair (i.e. same shape in the same orientation) must have the same shading pattern.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVbfb9s2EH73XzHw+R70g5JIvaVds5d2W5cMRSAIgZyojVE7ymR7LRSkf3u/I3myZasP2zAYIu77RN595Ol43v61b/qWDH6poYhi/FKduCeJrHui8Lte7dZt+RNd7HcPXQ+D6LfLS/rYrLftokowA0+9qFSsSCV4YlV/G66+VUpRXC+ehz/K5+G2rOoXGv48mOZgXpXPGH8tn1WaqLJSrxRpUrmqSemYCXiOnV+wKRPpgSg0ExeyBI5i5+5G3BWkmr7vvtxeQf6ONZHKCrxISN2t+rt1e/vOs85VNjPdmPPpCHHpAiVuvMZWaEjd+LMbIzdmbnzr5rxx4wc3voa8wmgqTK7KOEJwBzIBGQBEepCT4a14UADgEBiABYBqD1KA4M2kGQBke6ABgmtMAQiuYQBYAfgezOjNAsgaaDMiFCyAOGBto1CbU2FDUA/GNwVAiIMpZHSIAxZA4mjE0RJHI46WLWgIzSIBCKpFgWZvsgUNbxm+GQeyiIwVb1kMIGugzYhQsADigLUJsDgqK4foQXAAg6wOciyOyuqQH8zHNHGgI7wJcmAAhMxhPln+rDxIAWSNgQMrrg1cW3FgUaiRZBg0oyAIVsIwnKrAEI2to6WwMoYhPC9jGJLAThkGPTzvCFqkyEqKPAjrYACMW8IBSb4wH2/k6JAvK/mCgWmyP+TLSr7AAsga5MtKvsACiAPkK47kYwLNaNwIjh9DyIzAEI2to6Ww+IhkZ7yM4XiA2ByG8bSxI4EoZu1KOi+rKkso15SjeouaqiyjvKAcn1QEhPT5nFEc48DjjDl8BhwX3mO4jIsat0XB1+Jiwc74YvY/5OTf2riccQ+rbbe+3e77j81dq0p3fZPjHvebZdtPqHXXPa1Xj9N5q0+PXd/OvmKyvf80N3/Z9fcn3r806/WE8O1oQvmrdkLt+tUEu2t6wmya3cOEWDY7NK/tw+pp6ql93E0F7JqpxOZzcxJtc9jzy0J9VQt1122e1KJK0QEt9zlbDu9p+MX3K+mENLxHo3tXDlfc53xP5H7gJiUw3xzMD+49W69D08Nng77obZg3MEMPeuuZ38tquCbFcV651WyqTfc3tHodjKF0id1U6ug8/Jvt/r77vJcey03t4sdy04NcNr1ctmbk8i7+Z7m2fvGZiP7Rn4zjfwj/vYkfV/9Yul9DtXX9bMGBnqk5sLO1Ffiz8gJ/Vkgc8LyWwM6UE9jTigJ1XlQgz+oK3A9Ki72eVherOi0wDnVWYxzquMxwbTnrOw==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "12111"
+    },
+    "B": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "411"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit's digit for double digit values.",
+  "source": {
+    "booklet": "IPC2024IB",
+    "date": "2024-08-10"
+  }
+}

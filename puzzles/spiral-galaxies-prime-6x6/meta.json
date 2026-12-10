@@ -1,0 +1,32 @@
+{
+  "slug": "spiral-galaxies-prime-6x6",
+  "name": "Spiral Galaxies [Prime] 6x6",
+  "variant": "Spiral Galaxies [Prime]",
+  "size": "6x6",
+  "rules": "Apply regular ‘Spiral Galaxies’ rules. Regions containing a black circle occupy a prime number of cells. Regions containing a white circle do not occupy a prime number of cells.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVVta9swEP6eXyEE+yZK7LzW39L0hUHbdU1HKSYExVETU9nyZHtNHVr6M7a/11/SO9lZ4pcxyhiKj/Mj6fT4dM8l/p5yLdgARmfI2syC0Wl3zdNv4287bvxECodMIl9zSc645GtfxMS90n4gpuRkzYNICjZKk5XSDjm/+MzYKIrkE9FimUquydvrz8rut9dfRKdSxAef7GP4XYulr8KYeCpMuB/64ZJwMpfceyCerz0piPK8NHoCNMJjSZgGc6GJuieekDI+II0RHld+IrYRFoqEKvlbICDDvpyesnsuY9FyLZOa9rTlUpsy81h0+kI9Fcx9+uJSsViKOJ0DTqetTXbtbLKZ406fWfZt5w537sTZgL10NtQeUMelY8q6jPbplNGeAUY7oD9E4GgLwD7L7L7b7h4wyrVWj7MJpD6hzIZNXdw0ZDT/6tkkR3ttQO0aajWidiOKB/YaDjQsmyYGnaY4Q2RS4zdsZDJEJrW1HbtfhyEtpyY5trE3kG2WdYw9NrZtbM/Yc7PmxNhbY8fGdo3tmzUDvK9Wy+30jTby8Q8+ltBYBZGKoSaxVmis5CxO9T33BHVMvTGD5SVZgqRSkfTD8jp/GSotGqcQxMpsWD9XelGJ/silLAF5cyhBea5LUKL90rspgBIS8GRVAuY8gWYSr/yoHEmESZlAwssU+QOvnBbsvvm5Rde0hZqMKFwYZLuLWjx0shHLzkBCe9Jl2VcQ44WTXaIWXUrhZrAgXJjE6oKq+O3emnn0xjlotcG/BL8PmgT3Dtxq2WdXjpvdYDtg2ZEJgC4N1A+ga6KY97yBALCXknwmThfqIS3WWljYI8O42NJAu7OjjW5OG70q7eK7kHahnfM80Ac57ze9CuHD6XN+HdaHuuF+b/tPUl4XklO6UXUANwgP0EaBFXhNY4DX1IQH1gUFaIOmAK3KCqC6sgCsiQuwP+gLo1YlhqyqKsOjakLDo/a15tLY/Jkvi/9y6GVm5h0=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "3111"
+    },
+    "B": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "33"
+    },
+    "C": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "3111"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202504_IB",
+    "date": "2025-03-28"
+  }
+}

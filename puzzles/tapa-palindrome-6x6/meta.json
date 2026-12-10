@@ -1,0 +1,27 @@
+{
+  "slug": "tapa-palindrome-6x6",
+  "name": "Tapa [Palindrome] 6x6",
+  "variant": "Tapa [Palindrome]",
+  "size": "6x6",
+  "rules": "Tapa: Shade some cells so that all shaded cells form one orthogonally connected area and no 2x2 region is entirely shaded. Clues cannot be shaded, and represent the lengths of the blocks of consecutive shaded cells in the (up to) eight cells surrounding the clue. Palindrome: Shaded cells along each line are a palindrome, they read the same from both directions.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNb9pAEL37V1RznoM/wMa+kTT0kqZNoYoiy0IGnGDFYOqPJjJKfntmZkFmsXOo2mrx6PF2duftjp/LX3VcJOjRcEZookXDMQfyuCb/jmOWVlkSfMJxXa3zggDit8kEH+KsTIzQkrVmZIRgAYJNjwXRWzN9CwHQiox98yPYN/MgjF6x+dnCUQunwZ7iTbAH24MghAvAAYILEYIjhOXQVggDZlynw4yYGbeLXF9SSMsxxR8yo9aQPKpmSc37Y00PIS6K/Hk+pTNWLPyw77AzQcsmtGzg0yVBQPN0V55CnokjS9DQQtdWszZ6Cnk2jkj8kDawpfqMjo+NI/GzRFPiUOK15FxJvJN4KXEg0ZUcjy/QMELHlQaq8ReY2kgdgzLP5mVdPMTLBAJpNAq3rTeLpNCoLM93WbrV89LHbV4kvVNMJqvHvvxFXqzOdn+Os0wj1GurUcu0WGY6VRWp9l86qDGbuFprxCKu6DUv1+lO3ynZVrqAKtYlxk/xWbVNe+ZXA17AgGW+2QF1ibzisyP8oLnF5gu/pK1nsLklS3wNmik7QrmH3wJJsgletfBO5hldKtIyCd8cMMF7gupi5teK+R6EzQyB61zIaoawyX+TVqWD/5PSBZ0mhJP7UDNlvcqf6kOuuGD8sVynlctQyWXUI5dP8Z/l+tGr6oT5R5+j08+Ecv0/t+7LwW150Ws4ons8R2yvtw58x17Ed4zEBbteIrbHTsSeO4qorqmI7PiKuA+sxbueu4tVnRuMS3U8xqVObUafLUHv",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "111111"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "11112"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit's digit for double digit values.",
+  "source": {
+    "booklet": "IPC2024IB",
+    "date": "2024-08-10"
+  }
+}

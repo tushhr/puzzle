@@ -1,0 +1,27 @@
+{
+  "slug": "castle-wall-6x6",
+  "name": "Castle Wall 6x6",
+  "variant": "Castle Wall",
+  "size": "6x6",
+  "rules": "Draw a non-intersecting loop through the centers of some cells. The loop may not enter outlined cells or cells containing clues. White cells with outlines must lie inside the loop, while black cells with outlines must lie outside the loop. A number represents the sum of the lengths of loop segments in the indicated direction. Optimization: Minimize the number of cells visited by the loop.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRbb5tMEH3nV3ya533gZhx4c9K4L2na1K6iCCEL2yRGwSbl0kRYzm/PmYEIY4hafVWFGZ89O7tz2N2z+c8yzCI1xmOdKV0ZeCzdltfR+ff+zOMiibz/1KQsNmkGoNTX6VTdh0keab4hY/VA88kkJa9BwWs1e/WJlBFo++q7t68Wnh8cVPWjhWctnHl7cnTybEWOgT9Q16BMlzyfzkkxT4Ei22Fi0hKc7ZOx0IUyiSczvD3i3fv4saIwy9LnxQziC1bUzDPqdWDYVAabEucQpypL4ieJusSRxCvJuUQZw8UKuFBi4tNdQ5m6KdjUW8w5aDfYQr7dYBv8qMlvMeegDYwit1LqQqIt0REJY149TfMtR3avfv4CYw+xXZSnySIvs/twFZEnu6yE25XbZZR1qCRNn5J4182LH3ZpFg12MRmtH4byl2m2Ppn9OUySDlGf2Q61irNV0qWKLO60ZZc7zDYsNh1iGRY44/kmfurOFO2KroAi7EoMH8OTatv2mw8avZBGq3T7RNglGMVlO7hedaOqzzi4R4ZR1Q388MWrZmyH2jp8yHC6SZmAly28lX5GFzVp6MDXDQa8A6wXZnFVM988v5or4jrnMpohbdNf0CrDpA2lS3yNT0frUffk5Tp9LJtcccrkY7lWK5dhLZfRgFz+in8s1w0O9U7of3gX1dfP8VXy/26G31r3pXFbmg0aDvSA58AOeqvhe/YC3zMSF+x7CeyAncCeOgpU31Qge74C94G1eNZTd7GqU4NxqZ7HuNSxzXBtCXoD",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "direction": "left-to-right",
+      "answer": "1"
+    },
+    "B": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "2"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit's digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "IPC2024IB",
+    "date": "2024-08-10"
+  }
+}

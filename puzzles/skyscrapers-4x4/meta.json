@@ -1,0 +1,27 @@
+{
+  "slug": "skyscrapers-4x4",
+  "name": "Skyscrapers 4x4",
+  "variant": "Skyscrapers",
+  "size": "4x4",
+  "rules": "Place a number from 1 to N into each cell so that each row and each column contains every number from that range with no repeats, where N is the side length of the grid. A clue outside the grid represents how many cells in the corresponding row or column contain a larger number than all cells before it in that row or column from the direction of the clue.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRdb6s4EH3nV1iW9s2qQj5b3tJsu1qpzXY3XV1VKIoccAIq2Lm2aVqi9rd3PBAlEPZhH64Qw3A8zBx75mB+FlwLNoZrcM16zIerPx7j7Q+HePfq6zm1mQjI4vXDRJrvhDbk7p3nu0ywaWETpQPy8PgnY08ZjwThRBb5Wmiy0SonPrGKzEkq4SF4lJBIZBkxitiE2wrRak+4jEmksiKX8JCWp9IQ8Sb0RyMZfqO53AqyT21CpCJa7AS35rf+jOwToYWrZSBQEJPGgmRCbiFQbRDa6jS+IlMSZYUgqrAYclxwqbQwQlpDEqCUc/mBbA2wx6hIaQjYKRmncou0lW6xht1nXG+BcM0bKAMIW64yrcVGAcnUVjnddhpp6m0KEqdaRDZV8sjdcb5if93fsw3PjPBC1zG4ll5IfcpoH26fLr+oKWL1WtAvhG+W3qH8JziUqyBcfrLy35N7fXIXwQHsPDjQ/oAGocvlYzZIO2wDozYwdsAtZUNGxw4Y9h0wPQMmrU9GGHEGTLAK8K0AIOMjpRdHyeWfMMo1HNVqAeNmIe5YZ3SxAJ/d48d9tM+wRVYO0P6Otod2hPYBY+7Q/kA7QztEO8aYiTskzwsHg+rE2aT76TqxwMMnc6VznkFH6veZ0lLos3eYMi0oNIcala1MoTcgHRpgaxli1fw0oEypXZbKZly6lTBRnUsOFPG2K36tdNzKvocpbQDVL6IBRamOsiZkddp4x240kJzbpAGsuYUfiknSXTMTHEqTgOVNivyVt6rlpz1/evSdejRS+Y5Cs6AjQzf8N0E5ZeUf1XgdVcLKv2H6H4Ny7oY/pDhQMAwY1Af37uT+wHXnzeoZ7YE/B38MIw7uC7jt4SyfgrB8ZtSVusUEzqW5egO6FRX3DmTXsKGQnh1JtVKruK7ohnqKjI8LHbwHJ97OrXg7r8273pjjXTV09fALSN8sP6uW+P/rF3Su/V8k5fdadkp3Kg/gDvEB2imyGr/QGeAXinIFL0UFaIeuAG1LC6BLdQF4ITDA/kNjLmtbZo5VW2mu1IXYXKlzvYVLD71v",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "direction": "left-to-right",
+      "answer": "4213"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "4321"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow, ignoring outside clues but including given digits inside the grid, if any.",
+  "source": {
+    "booklet": "PR_202601_IB",
+    "date": "2026-01-16"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "guide-arrow-loop-6x6",
+  "name": "Guide Arrow [Loop] 6x6",
+  "variant": "Guide Arrow [Loop]",
+  "size": "6x6",
+  "rules": "Apply regular ‘Guide Arrow’ rules with the following modification. There is exactly one loop of unshaded cells (which may be a 2x2). All given stars (if any) are on the loop. Arrows must remain unshaded, but not on the loop. An arrow indicates the only direction in which one could begin a path to the loop without going through a shaded cell or backtracking.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/77w-ra4-wsp",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTvbho5EP/OU4wsVbpKbg42CST7jdCkX9LcH3KqqhVCZteAFa/N+U8hi1L1Me5er0/SsRcOFriT7qqTl9Hw88x4Zjw/2989M5z2cF22aZt2cF202/HXjd92PQoneQrvvCg49I3RS8jutV6M4HbFyoXktO/dXJsU3nNVcDPxM0r7i4V8BsNnXjIDX7/8sef+9cufYLzkFpbCzcHNOUy1lHop1AxKXYipyJkTWp29St7i9zjnhoOwwFcsdxhWKw4SMwA9Ba/snBW8gJxLaeGH5VzkcyjZM0w4MEhWyesz6EsJM/GJK7COGbQSU2Dq+TVgCzBaTCEEPINbht4sFll662ChhXLg9JKZwv5lBxPvQkJKu4Z7nW9f2SU38MSf4Q3caQM8BC2ZecI0MfKPuZa+VK+SAXDl0DL4K19OUMWKcq0sz73DfGFTG1PFYaGiPrYQhuehV8EzADF3rCMG1gq7FVCvhMO2W7SfCYftNlBoP5H8TQ3Up9sz+tPdHZ0yaXkr29z/qJWRDqEkwV+HjD5Xw88ZIfRq1FpXv6brapxmoxda/bZTr3bqMF2jfEjXJLkmaUYGhF5Q0iUjSi57AejvgF60uNkC6NeJ3h+33j1KYnXjIU6bI7SDTufd/Y2bMboH+OIK4YSScN01Eo+7PBGh28aN86MIveQwQszvVITrkMNhBEz8LqafRPmI/aDVeZRvo2xHeRnlfbS5jfJDlIMoL6LsRpte6GirlZ13I1fr9R16uNehN1OWc7zZgS4X2grHCd4rsVqO7WYvdcZz7ANC9ZSQNA5IDYWxl0Kh2R4oZkobfnIrgLyYnbKfaIOvR2NjyaRsAPWr1YByYXLZhJwRjf/xYhpIydy8AUyYw1fOzsWiGQkJ2kwgjEMj9hM7OK3c1fzSIivSIjk2l+DN0SS0fV1dp1WfVu9w2veIRatfkDfv0+oh0CZQLMxW6aUT+F5oPHWD4bRExwTV2536Ie4HbVCDnTbqD6h3kVKofkT1cHarn9OseqQkHH8TAwSVlPoTllCnF/5jARMsMiN7baLnuGF9oZ/8xjQOfb8uYrgt4uqfi8Ag2yKCWhcRtMMiNlWGIuobH9//pwrCRK5OJH89eqlvq/Ov3rX9V+p/ovxqQ0htdpzcGzeET/AS0ZP82+BHFET8iGzhwGO+IXqCcogesg6hY+IheMQ9xP6GfiHqIQNDVockDEcd8TActU/FbNSK2jc=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "111111"
+    },
+    "B": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "11211"
+    },
+    "C": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "411"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Enter only the unit’s digit for double-digit numbers.",
+  "source": {
+    "booklet": "PR_202604_IB",
+    "date": "2026-04-10"
+  }
+}

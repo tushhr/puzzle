@@ -1,0 +1,27 @@
+{
+  "slug": "symmarea-6x6",
+  "name": "Symmarea 6x6",
+  "variant": "Symmarea",
+  "size": "6x6",
+  "rules": "Divide the grid into regions of orthogonally connected cells. All regions must have 180° rotational symmetry. Two regions of the same size may not share an edge. Clued cells must belong to a region containing the indicated number of cells.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNb9pAEL37V1Rz3oON+bJvJA29pGlTqKLIstACTrBiWLq2k8iI/PbMjE3N2s6hqqKF0ePtzu7bnXmkf3KpIzHC4Y6FLRwcrt3n79Cmz2nM4yyJ/C9ikmcbpREI8WM6FQ8ySSMrcDjXDq0AeiD460D4VszeAgDhhNah+OUfioUfhEdR/K7huIYz/4Dxxj9AzwM/gAsQfQFDCAW4YyIc3In3FdBnYlATA5sI94xopox4hXdGOESg1L+ES0S/JjxOmdQ6vJ5xLMp1WPT9SfRIgNRavSxm+EgZ3bzaZdCawLQpJ/c4zvERROFy/MrR5jjgeM1rrjjecbzk2Oc45DUjekbLCtwhl7Ec/4GxmFg3SFWySHP9IFcR+Fxuwdwu3y4jbVCJUvsk3pnr4sed0lHnFJHR+rFr/VLpdWP3F5kkBlE2r0GtYr1KTCrTsfGby2AwW5ltDGIpM2z2dBPvzZ2iXWYKyKQpUT7Jxmnb+s5HC17BgpXa7gGrhI7xyBeeX9yK4lvZiifniOIWjfHdL2bki9JD1AXc0T2EVzW843lCl1XH24hvKozwHmH5MIvrkvnpB8VcAJ1zwdkEYaueUSun8W9UusTbBHD2HuVMmq/VU34yGLXy5GO5bi2XYCmXUIdcusUny/XCY1kJ+5/+lM69/knWfa3cpnSn4ZDu8Byynd6q+Ja9kG8ZiQ5sewnZDjsh23QUUm1TIdnyFXIfWIt2bbqLVDUNRke1PEZHndsM/7YYvQM=",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "direction": "left-to-right",
+      "answer": "51"
+    },
+    "B": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "11121"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow. Use unit's digit for double digit values.",
+  "source": {
+    "booklet": "IPC2023IB_round123_v2",
+    "date": "2023-05-27"
+  }
+}

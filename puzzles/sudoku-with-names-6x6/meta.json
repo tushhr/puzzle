@@ -1,0 +1,27 @@
+{
+  "slug": "sudoku-with-names-6x6",
+  "name": "Sudoku With Names 6x6",
+  "variant": "Sudoku With Names",
+  "size": "6x6",
+  "rules": "Fill in the grid with the given letters so that each letter appears exactly once in each row and column. Words outside the grid should be read in the corresponding direction in the same order, with possible gaps.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVVrb9s2FP3uX0EQ2DeisF5+6FuaJkOQ1NscG8EgGAEtsbFQSvT0aFIF6W/v4ZVcW7aHrcMgiD46vLzkIXmuy79qWSgxEVPhTcRQOHg838XHUAR+QO+wexZppVXI7uvEfK7ZQ1pt2ExmqmRXLzLbaiUu6mpjipDdfbwR4jrVmqU5qzaKPRVpwp7tAPpKv6icaVVVqihZaUDKiikZbzqSye1WSfSpFxlX+iszeaxsLoopzDOTecJio+ssf8ceTJGUzNRVmSZqP125MbVO2FqxQslkt5LYFIUqtyZP0vyJJWmh4io1+a67hB6GfKr4xb1sV7w1ZZmuNbLKbflO/HZ9LT5JXapB5GJP8K4GEXe44C5eh6++NbNvREwFn/PV4LWZh6/NYxit3kSz3MPJHt6Hr2hn4Sv3hjyM+O1yvuA4CD5Byg98JbjnWH55u7jq875v+fdc+IKPLDFyLbFYzm+7QHBjCkLS3WBwk7HlLvYDPb+d+uZ4Zj+gjFe7hB0fjEZt/HyfNJh6FCuWYi5uxY34MSHkOSTyT4ikRY8FlwWO8vEeV6ZC3G5RwUkHhi2wUaLxqP1A7ZDagNo7Sn2F1K4zFa4LJS7Ow8XxuNg4wg4w9oawC4yVEvaAsR7CPjDUAjvTiXCdLo9j8xyM9bp4D/E+dsFifyTcYNLiAGPH3Vgf+a1ewja+zY/f/lgf0gmPgbs8PvL4U2CIeyCJl9T61I5I+tjeoMEgClyybvuM/zu2l3lWZ2uYcGaKTGqcd/d9by8zL41+LOvik4wVD8kIgricgnqUNmar07wflz7lplBnuyypkqdz8WvyZK/jWWrdI9pS1qPitIh1n6qKtPdNd63HZLLa9Ii1rFD4yk267WdSedVfQCX7S5Sf5dFs2V7z24C/8AGPTbblgwjXRHi2WEzD5kI0v8JGBzVFNH+gWnwMm5ktFhFv7ZLVukpRBQ1m7ThYgQa6gFd7+ED9Fl22pDMEngGPqAKgTllrRieWbH4Po2YhuO1/T0ks5Jn5AhntEu03RKwhNOIHWwU50Ez/FV0oOfni54QgyU6Iha0Qi46F/Ci4rZD25B/v/n8V09Vbe3TDnyrthxXw3xe0f3T+S2dJU5x1JegzxgR71oAdf+JB8CdusxOeGg7sGc+BPbYdqFPngTwxH7i/8Z/NemxBu6pjF9qpToxopzr0Im6Mlvijj1HkiPoO",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "IETKRU"
+    },
+    "B": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "EKTRIU"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the letters in order, ignoring empty/black cells.",
+  "source": {
+    "booklet": "PR_202605_IB",
+    "date": "2026-05-16"
+  }
+}

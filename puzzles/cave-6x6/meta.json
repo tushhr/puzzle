@@ -1,0 +1,27 @@
+{
+  "slug": "cave-6x6",
+  "name": "Cave 6x6",
+  "variant": "Cave",
+  "size": "6x6",
+  "rules": "Shade some cells so that the shaded cells are all connected orthogonally by other shaded cells to the edge of the grid, and the remaining unshaded cells form one orthogonally connected area. Clues cannot be shaded, and represent the total number of unshaded cells that can be seen in a straight line vertically or horizontally, including itself. A ‘?’ stands for any positive number.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRNb+M2EL3rVxAEeiMW8kecWLfETYoC2fTDKRYLwTBoibaJpUiXorKJjOxv35mRXFuye2iLQvbg6ZGceSTnqfyzkl6Ja3iuYhGLATzjOKb/hH6H51kHoxI2ky+K3b/KYmeUuK3C1vmEPX78WYj5VuaKla5QLFPGlABZ2MoAAWgczNsBqMikMSxz1qosAO88JNo4C+wbW70xB2t8d1HAbIqpfKOYWxPeeJ3/MJwxaXN696qQ2mq7YZXtrF07XzBnYeFpnWN5ECQ/sJmpVMkyaa0LbHXQfCjg1c6rUtlmP8EFaZitihXoBDm9grRvyERplLJMWyZZGbzUm21gRoOWF+WDzkiJ8wzOUdfOQlbzhiW1zUyV4150KJVZfxC/PDyItTSlitIB3VS8iFI+4IIP6b/4Vs+/pZyLwSLa178n+3qZpIt3Uf9xhDdHOE/2EJ+SPR9OeJLyOy7Ggk/4QvDRNRIjyCQgPxDjGAko8xdBM06Iq2FvyeQGidtj0ptBb8bNuJdj2p8xJWHjAwFyByT680H0teDSe/d1OYfjC7jztvDV2QAse6DFQ4rPcAiiHlH8kWJM8YriI825p/iJ4ozimOKE5lzjMUZROpqQaZrnP2C8zHnl1zJTcJ0zV+xcqYPicJm8dGZZtmMJ9YAgrum/DmWc22F7dUi9sc6ri0NIoqcuzF85n/eyf4X27BDN96NDZdpnpksFrzvvdDcdppBh2yFWMsD3ptzqXTcTGLArIMiuRPlF9qoVxz2/R/yVRzyD0+VwdWCjMZplmtS3ov4Jmu3ETqL+DdzyMamf0CxorBG1Bk0aArw/wk80jmjWkIMY8BPgCTgA4GeA/Vatf03S+llwLHVHCRDywr2A3EYKvoPYFWwo5SdH0oyUVe6+VO1cavHbRvH8oBirtIpRPCoGOyFsFCPqK263hIqbq1w+/iu52FVltbqkdbp4b24i/kdfqtMPwP/k59fWbc5fNBzQFzwH7EVvtfyZvYA/MxIWPPcSsBfsBGzfUUCdmwrIM18B9zfWwqx9d6GqvsGw1JnHsNSpzdJFROg7",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "1113"
+    },
+    "B": {
+      "column": 2,
+      "direction": "top-to-bottom",
+      "answer": "1311"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202405_IB",
+    "date": "2024-05-03"
+  }
+}

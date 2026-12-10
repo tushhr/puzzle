@@ -1,0 +1,27 @@
+{
+  "slug": "skyscrapers-odd-even-4x4",
+  "name": "Skyscrapers [Odd Even] 4x4",
+  "variant": "Skyscrapers [Odd Even]",
+  "size": "4x4",
+  "rules": "This is a variation of Skyscrapers. Apply Skyscrapers rules. Shaded circles must contain odd digits and shaded squares must contain even digits.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTfb5swEH7nr7BO2ptVJZCSlre0TadJbbotmaoKocgJboMKODPQH0Tt396zTRVM2MOkTYTL+bvL+fOdvxS/KyY59fHxTuiADvFxfV+/w9FIv4PmWSRlygMyf3wt1pJtuSxIeBPHZPrE84hMX1i2TTmdVOVGyIBcXX+jdLFJCoIfRp6YTFiZiJyI+3aJIzLZbtNXq6qsUo6BL+4FfuYbFvOYrBO5RpRkVVGStchLlmAp3D1OHpISd8hjUphUc6ZOKkeSTe4Rvbm8pPcsLbgTqgPjEzkhDIGCi+8Qoncoqlg8VvCu4dPI2dU/g129DMLojda/9u7J3p0HO7SzYAeeC0EIE6AjCj5EFI41cPYJYNpQJ99hsutjzKNgaC+vANlQU+KYApNSPC/n2NKyCYz60keeQU2bPlG9bV8RXwUOivgNE7uIP+7LHffk4oEu9bFcbRfYFlp72l5oO9D2WNsrnTPV9lbbc21H2vo6Z6wa6zih55kp0XH/t5reXA+MzITMWIpTbNbnQuZcttY8LyUHHCgUIl0Wlbxnaw6Bvg54SMTyKlvhT9pQKsQ2TXI7L3nIheS9IQXy+KEvfyVk3Kn+zNLUAkyrLcj02YJKmVhrPWULyVi5sYAVK1HDxSbZ2pWwKTaBktkU2SPq1669P/ObAy/gwFpkW8Bh4UQ8JZjToJ7Q+ite/JayaP0DFXMd1DMlmBD0bcLLoJNcdKd791bHlXduwOEA/Rn6PioJ3Tt0u3e7/h6E9YKC2upMF1AuZOIJ6Roqao1kV3igEFotMZFG+c2O6lJPNOPPQA9vb89buYa38rq8m4Mp3pbI/i3p0+jNjGTwV39b7X+l/yTll0Z2QvYqD+Ee8SHaK7IGP9AZ4geKUhseigrRHl0h2pUWQofqQvBAYIj9QWOqaldmilVXaWqrA7Gprdp6CyNHex8=",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "direction": "left-to-right",
+      "answer": "2413"
+    },
+    "B": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "4132"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow, excluding digits outside the grid.",
+  "source": {
+    "booklet": "PR_202401_IB",
+    "date": "2024-01-19"
+  }
+}

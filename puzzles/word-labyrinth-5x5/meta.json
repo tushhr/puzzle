@@ -1,0 +1,27 @@
+{
+  "slug": "word-labyrinth-5x5",
+  "name": "Word Labyrinth 5x5",
+  "variant": "Word Labyrinth",
+  "size": "5x5",
+  "rules": "Write all the given words into the grid. Each word must be readable following the spiral inwards and all letters of a word must appear in consecutive cells. Different words must be separated by at least one empty cell. Letters cannot appear more than once in any row or column. Some letters are already given.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=nVRhj+I2FPzOr7As9ZuF4gAh5Bu7sNVWHG0P2tUpQisTzBJdElMnHEtWe7/9xk5YCFCpPQFmMn5+b17scf7PTmjJuMM81vGZwzg+Xe4z1/OY67j259SfeVwkMiBPSq/IRCwPOs6KDRm/inSbSDbcFRulAzL59MjYk44LSUSSkGIjyUv8TWZkj3U5wRpVkTpetclYRBs7Q9JdXpClJFqKlVgmkqxVkqh9nL3Y8Hwba5Fg+V6YNCJb2fSJLAqpc6LWRJzlEdutFBrRJFJZLqNdAQkkkkmSt8koXq+llllRSzpWzuVWaFHIFVkeiCiQW2BCZZLIdFsc7PI2mdQVI5Fl6qNSqrSETpEhPpKmsMgORKs9URoakl2atckv7gjfmUrlh268ffRhej5Ur6nNfn94YGuR5LIVcrsj3UUrpJwy6uLH6eJ7Of1uicGi9VZ+Dt7K5yBcvLPyrxP0T3AWvGGcBm+006FBSO8o6zLq0QWjPW6I38aj4ZSiEPUN6fUMOfp7eKL6nqHGloAAEANDzD8/nmJ8G4NFx+QDW+1+PH88D+OOpT9yQRq3Ar8cBfYZFRpv7nmG81Qg7pi8dzWBZQ92sWvHORpmZceOIzs6duzZcWJjxijD/S7jPtp0IcHvASO9xR5wv8Z9YL/GMITjWmxNwat4/DO341TYHZxhxLt4RRb3gas8Lu8A1/kHiOfo94ideq3jAGNfLOaIqXS6vFtjNPFkW7m3Y9c01Mc58bs04CA8223fbH6rFXbR3vFT2fu/QHPiZju9FpHEmZvu0qXUZKp0KpLT84zi/NFcJc95HRrYc8ssl9mgBpUotU3irBkXv2Twzs0pQ8rVy634JZx7kX2P+6BBVJdbg4piHSVNqtBx49kesQaTimLTIJaiwE2Yb+JtMxOulKaAQjQliq/iolp66vm9RV9pi0Yq3dJW2IH1PePvQVAOWfkrPHN2BbDyTxj8U1BOjb9DSlnHnvCQ9ihzAcdVvIFPdt6g+4rkDvAU2INZAb8AXjqu/CMIyzmjptSdTWAgTdU3yK2kmGeIXaKhkJ69kmom363U110da506vFDs14rRUu+k2PRRKTboUrG99CrF1VY+T35Krjlqr7eUDhbv1T44/+tqPb/Ffu5Sunb1hZVfa68pfdNuoG84DuxNZ9X8lbnAX9nIFLx2EtgbZgJ76SdQ15YCeeUqcP9iLJP10ltG1aW9TKkrh5lS5yYLFy2LfgA=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "NRITA"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "RIE"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the letters that appear, in order. Ignore empty/shaded cells along the way. If there are no letters, enter 0.",
+  "source": {
+    "booklet": "PR_202505_IB",
+    "date": "2025-04-18"
+  }
+}

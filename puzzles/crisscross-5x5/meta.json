@@ -1,0 +1,27 @@
+{
+  "slug": "crisscross-5x5",
+  "name": "CrissCross 5x5",
+  "variant": "CrissCross",
+  "size": "5x5",
+  "rules": "Place a letter into each empty cell such that each of the words given outside the grid appears in the grid reading left to right or top to bottom.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRdb+o4EH3Pr7D8bF0lhM+8US6tKrXAXVhVVYSQAQNRE5x1nLY3qP3tHY/phhAq9aWKMh4fj2dO7DnJ/su5EsxzWZv5XeYyD56m12WNdps13Aa+7vGZRToWARmoKMsGSmYZGb7yJI0F6+d6J1VA7u5vGZvEfCUIJ7HQWigS7bUkgq92RCSp/ktWIo5JlsNc77i2K3IDE0FepFpnZBs9iz2Ruc6itUB8q6I14WkquMogX4kpwdfRfgulNppAGRVtd5pIBX5q5kuptUx+sfH1NdvwOBNOaD+lOXdC6lFGG/B6dP5ejN4R6M2dQ/FPcCgWQTh/Y8W/pdst3WlwoK0eDZqMtj07+Dh0jkMHh+5x6OLQc+1gNkCOEeTwITykV5SZDHTOqA87Qtq/GVO4B9o1UAviQzoazk4gSAhR5bZ2ywCT20kZ0wF6IZ31T6AeVpuObifDEvRcLDkdjcf/hwI7LziAffzk2GGUKyVfFlO4Zw1xnyxatQXYdo2bG2hncGKs8NH+RuuibaG9w5gh2ge0A7RNtG2M6Zgzd5yw2cLuxMc26ndcuGi4UprJeJHlagOtSQNsBYbYPk+WQlWgWMo0jvbVuGi7l0pcXDKgWG8vxS+hoc+yv/A4rgBWghVoFalVXIW0iipzPPQKknC9qwBLrkGv2S5Kq5nEXlcJaF6lyJ/4WbWk/OY3h75Sh65kklIn9OGIfSOZXlD0WXEDnXSiKlb8Ac3cB8XISCak0LB45xjUAHdYug+4bryBBT0X/BH4bbvtEdzzHiwmQVjMGDWlrjCBcWkin4GupWLmQHYJHxTSkyOxK1m+lk/5MRZ7t/81Y79kbFzL2HjnjPE/Yhnbq1zc/QDd3vzNXob7zV+W/emcivuHtPp6FJxUFzUH8AXZAXpRXke8pjDAa1oyBetyAvSCogA9FxVAdV0BWJMWYF+oy2Q9F5hhda4xU6omM1PqVGnw50LvAw==",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "direction": "left-to-right",
+      "answer": "EI"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "IAGO"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the letters in order, ignoring empty/black cells.",
+  "source": {
+    "booklet": "PR_202404_IB",
+    "date": "2024-04-26"
+  }
+}

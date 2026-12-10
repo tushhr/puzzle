@@ -1,0 +1,32 @@
+{
+  "slug": "bhai-bahan-6x6",
+  "name": "Bhai Bahan 6x6",
+  "variant": "Bhai Bahan",
+  "size": "6x6",
+  "rules": "Draw a non-intersecting loop through the centers of some cells that passes through every circle. Consider the loop split into segments, such that within a segment, it either turns in each cell or goes straight in each cell, and segment types alternate along the path. When two circles are orthogonally adjacent, they belong to different types of segments (even if they are not directly connected along the loop). Numbered circles indicate the length of the current segment.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/wa1-g6y-iae",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRtb9s2EP7uX0EQGLABXCDbiZ3oW+Imw4A0e2mGoBCMgLZpi6tEeiRVJzLS3967kzxZlgasGAZZ9Onh8d54z/m/CumUmMJzEYlIDOE5jyJ6J/Q7PI86ZCpmN6nU7Eam0rDbF5lvMyWui5BaF7P79z8L8c7JHZPMWPOjNkE5r5ZBmw3LrN2ykDpbbFL4V2ypaJvZNfM2x+8s87AjA9tK7xXKlbb6rNwrW2q3zNQZm1nj9Uo5MkJW/TbTgYE3y7za5GDXfzeaMV8s0RPY2+mQagNR1du4CycUwGincMbDcaYkHMAwmHVsYyECH5zUmxSNN7t4WprVwRgLr1tQlRlkY2RQIFnIF6PbypCesadUGRZ2ts4AVJ0CD1CzjTUyy16ZXP0psRxoGc69soWqbFi20uu1co0brFadI/seCmOYXldn0KqxAU44KDlYXVpjQFKro4iwXj+csYciX4DV1d8habPSSwyelJTZhBRd0T0VjvzXbs/EL3d3Yi0zrwbJkDommg8SPuKC3iGff+FLmy80/5LwTBtlX7gYzwf78vd4Xz7HyfxNlH804mUjfoj3sD7Eez664HHCb7g4F3zC52D6CoFZA5xfIjDm4B99AkAaR8BkjMDwCKAj142NKWlMG42rNgDBDCmkj4eQpoJL5+zu+QN0fAC9Q2h9GxQiWKqK/Hxfo6jeQS960UnUi2KUXRS9XfSEQVl21C97USrACQr531EVRrQ+wl2JckzrO1ojWi9ovSedW1qfaJ3Rek7rhHSmeNuDQTKe0Lipnv8gY/vNbL61XgfFodO4t9mzL9waWMVj6lVBmKG+b0HICOzSFqg3xjrgYM8Wgmq16dNfWAdzqbWxA363gGretqCq1i0oON36pjttITmMlhawkAHms0/1tm0JKNsOIMh2iPKTPPGWNzm/DfgLHyCftxwuTIyw2vvyKi6vRfkTcOWI9qL8Daj8Pi4fkMkJrzoqL7Kglzaz4LXGoEmIlyMQbxvxifZRmtW8jUB+AHkClAXxI4in3V3+Giflo+Do/oYMoMhz+xlSICv0XQ0kAI7KBEMJ8i1W9lNxGBTY69eURH3iX2YClg6ZoFhlgtJpJnWqmEmLeN+aRjNXT1K4mr9VdxZ908A9nnT/E99fal5a10tNgHvYCWgvC2u8Q0TAO5RDh13WAdpDPEBPuQdQl34AdhgI2D+QEK2e8hCjOqUiuuqwEV0dEzKZD0j6Cg==",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "21"
+    },
+    "B": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "21"
+    },
+    "C": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "1"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit’s digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "PR_202602_IB",
+    "date": "2026-02-14"
+  }
+}

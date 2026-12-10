@@ -1,0 +1,27 @@
+{
+  "slug": "shikaku-6x6",
+  "name": "Shikaku 6x6",
+  "variant": "Shikaku",
+  "size": "6x6",
+  "rules": "Divide the grid into rectangular regions of orthogonally connected cells. Each region must contain exactly one circle. A number in a circle represents how many cells are in the region the circle belongs to.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tZRta+M4EMff+1MIvRat7SZpYziObLc9Drq93rbHspgQFEe1RW0rJ8ltzqH72XdGdi5+yHFwy+FkmPw00ow184/5s+JasEt4pj7zWQDPxPfdd+Y+h+dJ2lxE5DGTL/ylIjc7XmxzwRaVzZSOyN2nX1lm7TY6P89VKpOCGyu0keVG8rNEFee5fBU/J6q0wtifHj6Hfhj6AfsoX+VGEJsJkmq5IbK0imiRWF6mVc41+KlUpSHqmSgNqVJV8jz/i8BJJYSJDUlEnpszcsOTrI0mRWUsRlguSyJ2PLGwQ5WCJFInuTgjC1JWxVpoyEd4S2HzVgsjSmtIpt5IwUtIg4cTuCKMxCrbDOi229YiV2VqiFVn7LfbW/bMcyO8OHC36S+9mIaUuW9Al98o3MVa0m8xFZtUmGoNnC69ff052terKF6+s/qPo/sY7cHeR3sazmgU0w+UTRid0SWjF3MEVxRaRwMfycSRWYdML5EsjpuufASTTsjVBEkHzMMhcJn/BlBP4Kr6eqgKFrjW6m31CKNgKQsOmaejBdh26zaHzj7BW7L6wtmPzvrOTp29czE3zn5x9trZibMzF3Pp7NXhxt49L76YuTFunh/wsXXXqtgqI63AHlGj8pWp9DNPBI1cn5ljzTD1UK7UNpdlP06mpdIwLieWEOJEnIhfK70ZnP4GGuiBRsc91IxnD1kte79dc3qk4DbrgTW3oHuTyW3/JJBJvwDL+yXyFz7IVhzf+d2jO+qhFrbUi0MWwrVPUQXzqF6w+heYt45oWP079PdTVN+jIHAUYcJgOmJYZCG4N0f3i1tH77qBgQ/+Pfo+jDD4X8Efjmv9EMX1EyqR1R/cCejSQr1Cxe4Y97vRLoDOrTQrptqol6qNdWO+cCW3W07UfXGsG92mbvRGdTevg2U3LV3d/aeau/83g4LnKBzsiP/vf0Rd+f//at61qlP6pPAAn9Ae0JMaa/lIZsBHgsKEY00BPSEroENlARqLC+BIX8D+QWJ46lBlWNVQaJhqpDVM1ZVbvPSc9x0=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "1221"
+    },
+    "B": {
+      "column": 2,
+      "direction": "top-to-bottom",
+      "answer": "24"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202501_IB",
+    "date": "2025-02-07"
+  }
+}

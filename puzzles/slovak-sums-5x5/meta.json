@@ -1,0 +1,27 @@
+{
+  "slug": "slovak-sums-5x5",
+  "name": "Slovak Sums 5x5",
+  "variant": "Slovak Sums",
+  "size": "5x5",
+  "rules": "Place numbers from the range given outside the grid into some empty cells so that each row and column contains each number once (not counting clued cells). A clue contains a number, which represents the sum of the numbers in orthogonally adjacent unclued cells, and/or some quantity of circles, which represents how many of the orthogonally adjacent unclued cells contain a number.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/gzt-jxb-1ah",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVRhb9s2EP3uX0EQGLABRGdLsd3qm5slw4A0a+cMRSEYAWMzthaJ9CgqSRUkv73vTvJs2d4WDIMg6umJvHcn3mP5Z6W9USNcw77qqwGuGIjuwckJ38TTdZWF3CRimrt7fSemVVGKs0ddrHOjJlVYOZ+Iiw+/KPUx13MjbFXcGF+KW+8KEVZGeG2XRiyze2OFq0KZLQzzS58tRGaDE6UrjDDFOnwVc5PnJQjM0EEYPV8J7x6Etgsxd3lVWDxs0Jktm4+NmnAWyt9bF/C5siGzSzHPK4NFFO+HN2LC79vFul35XXQqHlYZyZi1N6WxoeTsyqoQ7pbhpqIM+XvUu3RW5/lXoRd/oGAbRGV3xCgi0v3R+aYu/GgkhNIQbZ75eW54yoHoCmUW2vI8Un2F1Kacv6p5o349P1e3Oi9NLx3wtvZnvVQOpJIR7oGcvciyWri7Sr6kRL2b9Z7q35Kn+jpJZ8+q/n0L327hNHmSUSSTWMl4xI9RzI/xGA9MuGwnQOollpCVIzmD5pCo91KdtMSQ50y2BMVJ5VteMugTQyE545ZB9EHyhPELaVDAsZLaoyuup+i9gIlYRWmhYllykzYciw2PTGZRZL+djPDnLBLxeIWyVR3z+BOPfR6HPF7wnDOkM4iGahAjpwi5xoSRBuFotMUj4PEOHqFAxhEwMiE8jHcw+CFhiHxmqVMeT3gccQpj2pdeL42xrr0Q+TWI2mFa+Vu0Expiyr0gLp0vdL59P3XeGr/zjtbzRqJXZOny67Jdn3Cn4T+CaxqwQ+XOrfPMdudlS+u8OfqJSLNYHpt/4/xiL/oDjNEhmiOtQzV+61DBZ513bo4OU+iw6hA3OuAALFfZuhsJP6WbQNDdFPWd3lMrtjU/9+Sj7Mm5K9YSG6mw6+TFd0k9UfXPjQU2plX1J5jxQ1JfkhdTKVWMNi6qPGQ4FR1UiUNrozd5YQR4toWf+Tuh09ZbfeBL4FGz7AvgjnXqj0laXylJyu95LUFZuHtk32RG78j9BvWlcucPcWbtEdNqkbsmnP/mw6YKMuM/VIFQmyoINlUQ2q+iLZOqaLb8+uJ/roOPyudmz/qvPDKbc3H3/Ppvx8y/ngOPrS+dP2pN0EfcCfaoC1v+wIjgDyxHgoeuA3vEeGD3vQfq0H4gDxwI7m9MSFH3fUhZ7VuRpA7cSFK7hkxnPUbfAA==",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "2XX31"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "X3X12"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow (Ignore clue cells in Slovak Sums). Enter X for empty/shaded cells. Use unit’s digit for any two-digit numbers. Puzzle Inventor(s)",
+  "source": {
+    "booklet": "PR_202602_IB",
+    "date": "2026-02-14"
+  }
+}

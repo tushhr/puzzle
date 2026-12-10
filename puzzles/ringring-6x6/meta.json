@@ -1,0 +1,27 @@
+{
+  "slug": "ringring-6x6",
+  "name": "RingRing 6x6",
+  "variant": "RingRing",
+  "size": "6x6",
+  "rules": "Draw rectangular loops through the centers of empty cells so that every empty cell gets used. The sides of different rectangles may intersect each other, but not turn at their intersection or otherwise overlap.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTfb9owEH7PXzHdsx8Swk+/0a7spevWwVRVUYQMpCVqwMxJ1iqo/dt7dw4Ck1SaNFUmx5fP5/izfZ/zP6UyiRhgC4fCFwG20O/y0/fpd2iztMgS+UWMy2KtDQIhfkwm4kFleeJFAY/1Yy+CDgh+AojfqulbBCCC2NtXv+S+mssofhXV7yMcHuFU7qEXgOwKGIb2r8t/IyIx4QYTOgOQEVyAQL4PMYYhEeMDgWmB3GO8PyQPBChj9PN8iroLElMP6jU6cNiEB3c4zlCXqEKOXzn6HHscrznniuMdx0uOXY59zhnQyjwvCvu8s7b9B8b9xa2EXGfzvDQPapmA5BMQzG3LzSIxDpVpvcvSrZuXPm61SVq7iExWj235C21WZ19/VlnmELaeHGqZmmXmUoVJnXc+BofZqGLtEAtVYP3l63TnfinZFq6AQrkS1ZM6m21zXPOrBy/gwVJvdoCnhEU8olIdyepWVN+wrk6KWVS3WKvfZTWlUrVlTVUQYafoILw6wjvuJ3RpycBHfFNjhPcI7cbMry3zU0bVTADNc8GjCcJG/0WtPIzfUekCVxPByX7Ynrxc6aeyzuVSHn8sNzzKJWjlEmqRS6v4ZLmj+NWehP+P94S9DE69/knWfandpk2r4ZBu8Ryyrd6q+Ya9kG8YiSZsegnZFjshe+4opJqmQrLhK+Q+sBZ99dxdpOrcYDRVw2M01anN8Npi9A4=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "4"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "12"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit's digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "IPC2023IB_round123_v2",
+    "date": "2023-05-27"
+  }
+}

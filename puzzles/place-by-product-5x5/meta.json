@@ -1,0 +1,27 @@
+{
+  "slug": "place-by-product-5x5",
+  "name": "Place by Product 5x5",
+  "variant": "Place by Product",
+  "size": "5x5",
+  "rules": "Place each shape from the bank given outside the grid into the grid so that no two shapes are touching, not even diagonally. Rotating and reflecting shapes is allowed. A clue outside the grid indicates the product of the lengths of the groups of consecutive unshaded cells in the corresponding row or column.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tZRPb+M2EMXv+hQEgd7YQP/iOLo5aVIUyKbpOsViIRgGLdGSEJp0KWqTlZF89p2hlNiy1QI9LGSPhz/RM48Un+p/Gm4Eu2QTFk2ZzwK4oqnPwgmAYOq+fn89VlaKhDxIngly9Z08GJ03mSU3L3yzlYLNGltqk5C7T38w1s0SPCtJXfKtIGujN8SWgqy4eiJF9U0oohtbV7lwuDBVTipl9X5UY84tUfD7rLs6NQG9xOomKytV/BJew11LBFbLK15oxaX8fkY+a8stTCBc5cSItRSZG/Y1KigjpX4W+RmZkUw2YkxLXmXcwmxE236xeu2GUqjClvX7sDC62bpRplUtssbC+kijoF0ucpIJKaGpcnMzbYyotxrKgyCjn4k2AGWzUWfsz9tbtuayFl4auMcRL7yUBpTREL4BXby187eUUhYsvF37Odm1yyRdvLL273063afzZAfxPtnR8JImKZ1RFjM6oQtGIx/B1QEIEECbABr5joRI4kMSIQE5HyR2/4oOyHmM5PyDgIDAyfj6LuOCUW5g4cs5nBeLa+nljN2I8R8ho91JXc47eoFNTmjgY5UTHAaTMRz5o6Xj6GIUT3DtI3hUSTwdqQ17cOt2InTxEZ4RayMXf3PRd/HcxTs358bFLy5euxi7OHFzLvApe14ah864cHUO/s/k13OI0ccHz9e8MWuwK4UzRWstl3U/TtxRhEUAU81mJcwASa23slLDeVWhtBGjtxCKvBibv9ImP6r+DA4dgG4rByirTCaHyJpqMHYHakA23JYDsOIW3mx1WW2HlYSyQwGWDyXyJ37UbbNf86tHX6hHM73ZUi+FrUYv79rLpJ2x9vfORu+uZu1fYNpPSXuPnu38jUfATQohvdmnX9x9zK57L/qQ30M+ATND+hXSYxu1D0naPjKKra5cAUzpRn8DuZ0UHIPYFSwopQdb0t2pm1w/Ne/ux6M86xTPRxRHe8WYdooxO1bcLwkVd49yefcT5F4uXruHEfyvd+bhi+snWfelN5w2o54DPGI7oKP26vmJw4CfeAkbntoJ6IijgB6bCtCprwCeWAvYv7gLqx4bDFUdewxbndgMWx06LV14LvsB",
+  "answer_key": {
+    "A": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "41"
+    },
+    "B": {
+      "column": 2,
+      "direction": "top-to-bottom",
+      "answer": "212"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow.",
+  "source": {
+    "booklet": "PR_202503_IB",
+    "date": "2025-03-14"
+  }
+}

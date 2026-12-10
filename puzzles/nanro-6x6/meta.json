@@ -1,0 +1,27 @@
+{
+  "slug": "nanro-6x6",
+  "name": "Nanro 6x6",
+  "variant": "Nanro",
+  "size": "6x6",
+  "rules": "Label some cells with numbers to form a single connected group of labeled cells; no 2×2 group of cells may be fully labeled. Each bold region must contain at least one labeled cell. Each number (including any given numbers) must equal the total count of labeled cells in that region. Two cells labeled by the same number may not share a region border.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVXtbuM2EPzvpyD4qwWIQJJtWVJ/5dKkKJBLP5zicBCMgLZpWzhKTCXqkijIvUYfqC92Q1KCLNlF0RaFbGI0XO4OSc+6+r3mpWALPNOIeczHM/Vm9ht65tM995mWIiF3vCgVuX7m+aMU7LLWB1Um5Pb9j4zd8rWQpFK5IBshZUWeMn0gRZ2vRVkRrchOlTnhpMqKvUSMKgqx0WJL9qWqH4naEWkygLDLvyOFIsGffwT9vEub8xeyFmRXS/nSLbkg13xzIGslt6QU+0wVJK8rbYponhWEayIFB6EKMSjTLnQqyTdZsZH1FgIJL17IPvssim4H37qMAicmiT4I7EgDbVRdIO1IPEFNfUBVJ+aC3D+pdqaLW7/YLBXHebXlzc4KpUl1wKXgpNqdrFW5FeUF++nmhu24rMQkbW9lNUlpQJn9+nT1pVl+SSll0Wry2vyavDYPSbp6Y81vPYx6uExeMd4lrzSIaJLSd5TNGA3pitGpJWYUvwaTl9GZPyIWJ8TMENOeiLwxYZccEbGNuOzKQoxvJX3sJC0Y5WWpnh6W+JVpLOwWzU8msOzGLg7seI8tsmZqx+/t6NlxbsdbG3ONMn64YH6IWgE0hRFw7PB8hOctnh3hMGb+AnIMXsA75kwshosWQRszwmGLo4D50bSPjzp+xvx43uIpMI7V4PiYx9q4XRsfY+SJuzzQE3d6oNPcRrfHRasfawPPrQ28Y+wDuzyB5wG7PIE/Y4HvNCAW2Gmz2OswYrwuZg4cAuOwP9gjv7LjzI6hvYqF+S1OJuk0tL3HPf8BG0cs63LHNwKeWNZb9akmd2g8XPbvV6LQpaBwCa2UfKja+MSai1nOOXJASaUeZVYM47J9oUpxdsqQYrs/F+8cPZh44lIOCNeaB9QmKzdySOkyG7xbWwyYnOvDgFhzjVZeHbLHYSYcylCA5kOJ/BMfVcv7Pb9N6DOd0I3KHymu0/yPmC4UJ80la36Az4/6FGt+QRt6n9DK3gc1vcj0Lfgb3kwRwgLA6x5+sPMGXTnS94DvgEO0D8CPgONe0fycpM09o6bgO5vAQJqrzxBts9h3SF5jWyk9Ohg308prK5oec2l1N8tOcdQrnvaKDXSKDRorbrdkFLsLfbj9H+TGqzd3Jd4/+i84bsL/rqf+rdmfW9up8qzzQJ8xH9izJmv5E5+BP3GUKXhqKrBnfAV2bC1Qp+4CeWIwcH/hMZN1bDOjauw0U+rEbKbUsd/S1cSirw==",
+  "answer_key": {
+    "A": {
+      "row": 6,
+      "direction": "left-to-right",
+      "answer": "X22333"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "X4X423"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow (Ignore clue cells in Slovak Sums). Enter X for empty/shaded cells. Use unit’s digit for any two-digit numbers. Puzzle Inventor(s)",
+  "source": {
+    "booklet": "PR_202602_IB",
+    "date": "2026-02-14"
+  }
+}

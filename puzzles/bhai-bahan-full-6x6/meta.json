@@ -1,0 +1,32 @@
+{
+  "slug": "bhai-bahan-full-6x6",
+  "name": "Bhai Bahan [Full] 6x6",
+  "variant": "Bhai Bahan [Full]",
+  "size": "6x6",
+  "rules": "Apply regular ‘Bhai Bahan’ rules. Additionally, the loop must visit all cells of the grid.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/0lj-wjh-zou",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tZTdauM6EMfv/RRC0DtR8tEkje+StFkW2u5Hu5RiTFASNRGVoxxZblOHlj7G2dfrk3Q0jnFsZ+GUw2JnmPwsz4c8f8X/JNwI1oOr02AN1oTrpNHAXxfv/LqRVgmfDJdckiFf8hUJxolSITnf8GitBBskdqmNTy4uvzI2WK/VMzFikShuyPvbv8V772+/iUmUiI+PWmdwD+ZzaaVecaWej1ojYpeCKK3XJEpiSx5lLC2BZ2QmlIqJvscFCyPnx+zbeMzuuYqFF+zKDL2AtijDX5OGr3Smo6mkrwFVciX0hrJ26G3Tn/42nfhB+MLSX4V7WrjX/hbslb+lrR71Azqk7ITRLg0h9KkDowK0uw40KWydywkAX9kDHQSD4pV+xwEoMl/RxxidHEDuJlZwl1fQY5Qbo58m17DJFtbllRx6gBVBpJk0MyUmFzvq4tQo1tY5EARrrC3HQisU6hxjtS20N7CFLG2jPUPbQNtBe4FrztHeoh2hPUHbxTU99xE8L2h3cSCz63/4bipGOlprmCVBYQBorNUkTsw9nwnq4wgxZKskmgpTQm4W3fCUoFystBEHHzko5otD66fazCvRn2C0SyBTZAlle11C1sjSf/x6JRJxuyyBKbeg4Hgp1+VIYmXLBVheLpE/8Eq2qOj5xaMb6jmZrSl8MNZyu71N+346YOmXbMhzNbL0Byjs0k+vnMACmk1UlCgrZ1ppyLpjMCSonxa454V7i8+dN9rpqwH+FfhdkBa4d+BW5zj97gfpDaMu/RADOJdG+hFawCj4PzsnAOxtE5wV0G8y1w9JLmg36wNsYvfGf+wEIuWdODfrxHnVTnatuk5KwvtsG8VxV2mhH75k36zxqXNw/0T6S3rf7HSpzUFpAj6gTqCFCq1JyrimQ+A1xbl8ddEBPaA7oFXpAaqrD2BNgMD+oEEXtSpDV1VViS5VTYwu1b4eg9BD7wM=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "3"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "11"
+    },
+    "C": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "11"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit’s digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "PR_202602_IB",
+    "date": "2026-02-14"
+  }
+}

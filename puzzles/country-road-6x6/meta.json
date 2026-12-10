@@ -1,0 +1,27 @@
+{
+  "slug": "country-road-6x6",
+  "name": "Country Road 6x6",
+  "variant": "Country Road",
+  "size": "6x6",
+  "rules": "Draw a non-intersecting loop traveling orthogonally through the centers of some cells which passes through each region exactly once. A number in a region represents how many cells in the region are visited by the loop. Orthogonally adjacent cells across a region border may not both be unused.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRdb5tAEHznV1T3fA8cYL7enDTpS5o2daqoQpaFHZJYwSbFuImwkt+e2b1zAENUtVWFfcwNc7vLcbObn9u0zGSAyw2lLRUu1/b479v021+XyyrP4g9yvK3uihJAyi+np/ImzTeZlShea0+tRDhC8l+J6Us9eUmEkGpq7epv8a6excn0WdbfGxg2cBLvMJ7HO+HaIk7EkZCeFL6YShFERIz3BGQKMt8JifYoAXiPV430LFA+zZSZBc0Mi3/scwRSpGVZPM4meKfKaCnXqPcAy065QIfHS9Qsa5fHjzzaPI54PGPNCdIoL5RqhJAOdmQUSeUjL2E/AEb9jKHxW5pgr2ljbHCgGj2VSTgAHxo+wOcLHY1DB9g12AX2jAYxIxMzhD5q6aOWPjL6yAMeGWxLx9a5cAc2ayMHWK8F94YRD1jHwR1Yx8EdGF+EMTSKNNiwK962Yx49Hn3ezoAOiGUlrs8HVF//gHFMcSLFpshnm215ky4yEfNBlsytt6t5VnaovCge8uW6q1verosyG3xEZHZ9O6SfF+X1QfTHNM87hLZlh1osy0Xepapy2Znzie0wq7S66xDztIKNN3fLh26kbF11C6jSbonpfXqQbdW887MlnoQlFsXqQeAroRdE5Pgori9k/QnGa/UEWV/A8p/jekKO192BDMPudABPGnjFzwkdG/fawOdvvoaRE6E3Znamma9xUl9KQXmOeDVBsSp+oVZexnNUOsfbJKK1H/rJZntd3G/bzWL8frluUy5BXS6hgXLpLf5zudH0WX8J+4/are6mui3+XZf7rXWfjNuKctBwoAc8B3bQW4bv2Qt8z0iUsO8lsAN2AnvoKFB9U4Hs+QrcO9aiqIfuoqoODUapeh6jVG2boW0xegU=",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "1"
+    },
+    "B": {
+      "column": 6,
+      "direction": "top-to-bottom",
+      "answer": "3"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit's digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "IPC2025IBR1R2R3v2",
+    "date": "2025-05-31"
+  }
+}

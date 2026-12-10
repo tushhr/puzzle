@@ -1,0 +1,27 @@
+{
+  "slug": "snake-regions-6x6",
+  "name": "Snake [Regions] 6x6",
+  "variant": "Snake [Regions]",
+  "size": "6x6",
+  "rules": "Shade some cells to form a non-intersecting path which does not touch itself, not even diagonally. Circles mark the ends of the path. Regions with numbers must contain the indicated amount of shaded cells. Optimization: Maximize the length of the snake.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTdTttMEL33U1RzPRdeO/69CxR6A7Q0qRCyrMgJBiycmM8/BTmCZ2dm1mlwbFR9rapNRsdnxztnPXu2+q9JyhQ9GraPJioatjmRv2vybzfmWZ2n4SecNvV9URJA/Hp6irdJXqVGpORdMzYisADlryB+bWevEQCq2Ni238Ntuwij+AXbH3vo7+Es3FK8CLdgORBGcAQ4QXAhRvACJqY7gtIUpbkTn2mTCxDvWfxEpRUnXO/W8RCSsiyeFjPSXetcm9ezEFZZucrTxXm3wigrtZ3BIlTiVARbEue0B2xtiZ8lmhIdiWeSc0KSlOOicjwIqY5y6KO5qsMeYdoPY5fawLsR7BMmCYw9C5Vva+zbhCcdH6AKzI7fYSp4JWWPJU4kuiLH4w9uGJFNWn6Nv8DUduowVEW+qJryNlmlEMrBQOE2zXqZlj0qL4rHPNv087K7TVGmo1NMpjd3Y/nLorw5WP0pyfMeoY95j9JN7lF1mfWepeM9Zp3U9z1imdRki+o+e+yvlG7qvoA66UtMHpKDauv9nl8MeAYDVsX6EahL5K2AHRSE7SW2X/Qh33kM20uy0HnYzthB2m184CKaRIvgyR5eyTyjY00qk/BFhwleE+xO/5lmvoVRO0fgOkfyNkNYFz9Jq7wmz6R0SbuJ4N330DNVc1M8NF2uuGb6sVx7L5ehlstoRC7v4h/LDeIX3Qnzf11f+nbSV9Cf3RK/te5z57aiHDUc0SOeI3bUWx0/sBfxAyNxwaGXiB2xE7GHjiJqaCoiB74i7gNr8aqH7mJVhwbjUgOPcan3NqNrS9Ab",
+  "answer_key": {
+    "A": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "2121"
+    },
+    "B": {
+      "column": 1,
+      "direction": "top-to-bottom",
+      "answer": "222"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit's digit for double digit values.",
+  "source": {
+    "booklet": "IPC2024IB",
+    "date": "2024-08-10"
+  }
+}

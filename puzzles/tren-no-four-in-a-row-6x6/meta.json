@@ -1,0 +1,20 @@
+{
+  "slug": "tren-no-four-in-a-row-6x6",
+  "name": "Tren [No Four In a Row] 6x6",
+  "variant": "Tren [No Four In a Row]",
+  "size": "6x6",
+  "rules": "Apply regular ‘Tren’ rules. Additionally, there may not exist a horizontal or vertical run of more than three consecutive cells either all belonging to blocks or all remaining empty anywhere in the grid.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/ymz-f21-a68",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tZThbts2EMe/6ykIAv1GDLbsyLG+eWkyFEizrXVRdIIR0DJjE6FIjaISW0aKPsb2en2S3lF2ZcnagG0YZB9OP4rHO+n+V/xecivYhEVsHLEBG8I1ii7ZKAxZGE39f3C45tIpEZO5FZokd4bcmNKSN5rMyDvzvCDXW57lSrBZ6TbGxuT27RvGZnmudsSKdam4JV+//IG7v375k9hSieKHV+Fr+M1WK+mk0Vyp3avwiriNsIJkfEe0cURsZeEIJxBUVr8Z7bgixpInYZ1MwbelJuaBZAb2uA3XYKwQJDW6EGnp5BP4QqmCCImBCZxClkIZvZZ6TZwhS2XSxwJj4pIVGZcal0SWux3hevfs85EYWZC1lSvMm/18c8MeuCpEkBze0CJIaEiZ/w/p4jNNTbaU9HNCxWottkZSNloE++pdvK/u42TxwqoPjXvZuO/jPdi7eE/DCxondEDhs2BIiB0hGDZgPEAAR34HQwTjEzDtbIm6YBIiGDXg0oPvQSGZoU/pE6Y0hrUxo6m0qRL3t/AQ7Bhhomd0jNme0YtJH40u++gEc+1QSOTGpxN6O4eXxqqRt6+9HXh74e2tf+ba24/eXnk79jbyz0zwtQdBEl54AdRX9O99bIRbqQW5MzbjCtrhfbkyj2Vzf2Wy3BTSCQoNQQuj7ovSPvBU0Nj3FPNMl9lS2BZSxuQKQregXGvo/t4lhNh9Pc8vjV11oj+DAlqgng8tVH+JFnJWtu65tea5RTLuNi2w5A6mSbGReTuS0K6dgOPtFPkj75yWNTW/BHRLA9RdToNkxEL8FvtqGlczVv1Ut/RRnqz6FRT3NqaF/zYUZZfQuuuyUsFwMcrA2QcGjeQ1E4J73bgf/Tp6VwdNDcC/O/jgfgK31dLVL3FSzRnFDH70u9GlmXmCKvw2f1/PDgAnbwrGB5Rcp3s8AZp4VtdR7ziWMfn7MiDSsQx06zLQ6ykDq/vPZZyMwE4N08VL/d0G/2g2ng6l/2kibA/aNLZXnoB7FAq0UaKzZRvXWmzhM9Hhcee6A9ojPaBd9QE6FyDAMw0C+wsZYtSuEjGrrhjxqDM94lGnkkwWgfe+AQ==",
+  "answer_key": {
+    "A": {
+      "answer": "333122"
+    }
+  },
+  "answer_key_format": "For each row from top to bottom, enter the number of blocks occupying at least one cell in that row.",
+  "source": {
+    "booklet": "PR_202603_IB",
+    "date": "2026-03-13"
+  }
+}

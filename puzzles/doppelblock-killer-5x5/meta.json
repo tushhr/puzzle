@@ -1,0 +1,27 @@
+{
+  "slug": "doppelblock-killer-5x5",
+  "name": "Doppelblock [Killer] 5x5",
+  "variant": "Doppelblock [Killer]",
+  "size": "5x5",
+  "rules": "Doppelblock: Place a number from 1 to N-2 into some cells so that each row and column contains every number from that range with no repeats, where N is the side length of the grid, and shade the remaining two cells of each row and column. A clue outside the grid indicates the sum of the digits which appear between the two shaded cells in the corresponding row or column. Killer: The number at the top-left corner of each cage is the sum of digits inside the cage. Digits do not repeat within a cage.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVVbT9tMEH33r/i0z/PgW7wbvwFf6QulpaFCyLIiJxiIcGLqOAU5gt/Omb2QOAlSq6pyvJpzdrxzvOszWf5cFU1JElekyKcAV+TH+k58/rnrctZWZfofHa3a+7pBQPT19JRui2pZelmIDNy5l4lAkAhxByJ/7UavmRAU5N66+56uu3Ga5S/U/diEahOO0jXG83QtQiXSTBwLikkkIicRDZmIsJJel8RAMnG0yRjoRwYuAwsFWCiRCdOQEyBHGsRJnHDtKkkSRdPUT+MR3qw1ubrAYG8Cj51qmaEeL6GcukiP/+vR1+NAj2c655Mer/R4YjRRIlE38KFdA9QyQFKifAeGAKEDCmnYBA0UDkYFDgQAkQMhyTB2IAIYGAAWAK9vwADAKpAhDj+yRZGCGSsHKQC2KAKk2aLIJymtNrAAVgFYAKsALIBTIKFgA1DH7YEBrij2QLo9kNgD6fYA+aTCrRkVOjnYEOk2BAGAk8Mb4oAKElKBLWqALYpgs7QKeGlbFPmkku2ZxNZBdaS5pcNwC8A1KnELJEhL3meQZgA+hlh/EkmaZbGiGKeNY4X2MKeMNy4mHKCKaRjn+JYke8TzOJU9ypf8vQiehP3Esq7Gy1VzW0xLkWrXkuYWq/mkbHpUVdeP1WzRz5vdLeqmPDjFZHlzdyh/Ujc3O6s/FVXVI0wP6lHTWTOt+lTbzHpYG7PHzIv2vkdMihY9a3k/e+yvVC7avoC26EssHoqdavPNO7944ll4YlrPH4WXRWh8Q25vw7S7oO4z+stWA6TuAv3tS9qNuL2ZVsh9QSfhoNEc3sMrPc/RiSEDH/G5jRFeIzQbMz4zzLc06y5JcJ1j/TSHYl7/glajgzGUTvA2mdjaDzOzXN3UDyubq5vb0cdyo41cDo1cjg7I5bf4x3KH+Ys5Cf+P/lvMH4Pp/n/fzLdd/G7SZ+u2ujloONAHPAf2oLcsv2cv8HtG4oL7XgJ7wE5gdx0Fat9UIPd8Be4Da/Gqu+5iVbsG41J7HuNS2zZD29LRGw==",
+  "answer_key": {
+    "A": {
+      "row": 2,
+      "direction": "left-to-right",
+      "answer": "1X23X"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "12X3X"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow, including given digits. Enter X for empty/shaded cells.",
+  "source": {
+    "booklet": "IPC2024IB",
+    "date": "2024-08-10"
+  }
+}

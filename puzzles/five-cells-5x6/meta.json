@@ -1,0 +1,27 @@
+{
+  "slug": "five-cells-5x6",
+  "name": "Five Cells 5x6",
+  "variant": "Five Cells",
+  "size": "5x6",
+  "rules": "Divide the grid into regions of five orthogonally connected cells. Clues represent the number of edges drawn surrounding the clue (up to four).",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTtbts2FP2vpyAIFNgAIpXl2E70z3WSYUCafTRFUQhGQEu0TEQiPYqKUwUp9hp7vT1J771ypkj2fnTAIPvi6pC895A8R9UftXRKzMRUnE5EKEbwjKehGI8mIpqe0z/cP7faFypmV/pBsYUqiopdPspyWygxr/3Guphdv/9ZiAv9oDPF/Eax3OmMaeMtcyrX1lTMrtka11sHK3JrZFF8Yak1RqVeZSzFsidsUdSqgjVbpyplPNUydblSDguoLIfRzMmdYVXtnK1Npk1Os1JYyX6otwx6rm3tfjx5E13Ab26qHay+V19gA9YxJdMNK6W7h6bO7t6mtqhL8yZaMOgHE/sdgWCl0tojc6LIVqqwJqeullVqK5306p9dakMFMu1gW4BgDQQkkN2dsI+VYrXR/u8//4J96Fx74OpYZutVgasQeJB4Bifil6srsZZFpYJkfw/LIOERF/Qf8eVXntpypfnXhNPB1CvA+TJ4an6Pn5q7OFk+i+Zjl5516Yf4CeJN/MSjGY8T/o6LU8GnfCn4eILAvANOQwTGHPSBXQWfnCMQdsBsjMCoA84IAJotAK1G1PDzS8OZ4HQidx9APR7mvTSeHAzAsitaHFG8hQ2IZkzxgmJIcULxmuZcUvxEcUHxlOKU5szwCIIgGU9J8+3znTnexMKWW1tpr/DIeWWLO5DkWqaKx3RtgrBWSj2osHZbaNOfp3NjHUjryBCCeMFH5q+sywbVd2CsHtAavQel2qVFH/JO997pFnpIKf2mB6ykh89CtdHbfiXwUZ+Al32K8l4OupXdnp8D/sgDlPaWB0kE3yExOkNRn8fNXDQ/tcJ68YBofgNVv4+bGxR1wklKIAOSYwTpZZd+onHMFnu5hpDfQD4FtUP6GdKhLJtf46S5RV+J5h0VwJSX9gEIUxV6b50IwKtDaUeqOrP39YtBUM5zYrxfcoT2uKONaUsbsyHt/b6Qdnujd9f/ifPrr8eA8Pnyub2Q8Ls+K68d/z8Z+HFvOuuO+g7gI9YD9KjF9viBywA/8BM2PLQUoEdcBejQWAAdegvAA3sB9i8Ow6pDkyGroc+w1YHVsNVrtyXLgLJv",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "direction": "left-to-right",
+      "answer": "411"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "1112"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202405_IB",
+    "date": "2024-05-03"
+  }
+}

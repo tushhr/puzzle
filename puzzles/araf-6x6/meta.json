@@ -1,0 +1,32 @@
+{
+  "slug": "araf-6x6",
+  "name": "Araf 6x6",
+  "variant": "Araf",
+  "size": "6x6",
+  "rules": "Divide the grid into regions of orthogonally connected cells. Each region must contain exactly two circles and have an area that lies between the two numbers in the circles, exclusive.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTbbuM2EH33VxAE9o1NZfkW683rJEWBJL1sFouFYAS0RNtEKNElKduRkUV/o7/XL9nhSK4tywW2LQrZxOhoODOHnDP2t4IbwUbw9AMWsC48vTDA/xB/h+dJOiUiMjF8QW53PFsrwSaFW2kTkfuHHxm7kRuZCuJWgiyNTInMnSZGLKXOLdELog04L3XOlXolic5zkTiRkkQoZa/ILU9WtTfJCuu8h+MyJ2LHEwc73FaTRJpECUt4npIV3wgwCJTPISl3REn4NBduK0SOZfgteZHNhbFQDUJ1hHfhFAInqrByI67ehTfwm+R2Kwx5Ea/kO3KnDRG+pIybF6jS6O33iVZFluPW3IGnj1eF9/SgXiuSwkHAihOUonS+lPmSwEFYseaGO/HXidQFpdLAOXjWEMMD3ECuK/LRClLk0v35+x8WnJbSkQXUlOpirvwuD2y4KoS9Yj/d3bEFV1Z04i7eYTDrxDSkDP9dOvtCE53NJf0SU5EuhS3mlPVmnX35a7Qvn6N49sbKj0fz+mh+iPawPkZ7Go5pFNMpZX1Gh3TGaG/ogTFlQ8gRIHJ9jvRH58gAkckxzADjjsGnWyPDwCP9k02j0CNA5oj0WgjGeX8MfD3wQPfEZdz3SO8UQQ5HH+DaRcafD4xHjOKNPH+ATndQ5IHD4NIHvwNoVF32/FChWFnbHbLcYa4Q1yc4cFb2cL3BNcB1gOs9+tzi+gnXKa59XIfoM/JX1unEvSHKuHr+g+2baKqztbbSCQrtQq1Wz7YwC54IGmHHMcQqFTQgpfVaybzpJ5e5NqCKC5886Hvzgv9cm/Qs+haGSAOo5lgDqi6hATkjG+94Iw0k427VAObcwdyzK7luRoIR0CzA8WaJ/IWfZcuOnN86dEc7XpVrChfGQn/a+3IclRNW/lB19kG8rPwF9PgQlY9ejjGtmiorlJMwkTRkrTFoEuzlEMzbo/kJv3trWoHdAOxHbwfQ+GB/BrvRsuXPUVw+MeqTv8ft3qSZ3gABjIHv1VAB4OSQYK4A2yLVL0Xtip0+QQr1jm/kAZEOPLxZ8fBWi0dF74TG/b+icTIbzziMZ2/VlQX/aGiejpP/Se67WpbaXFQmwBfECehFEdZ4S4eAtxTnE7ZFB+gF3QF6Lj2A2uoDsCVAwP5Ggz7quQx9VedK9KlaYvSpTvUYw3jmC5hy+P4V",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "11211"
+    },
+    "B": {
+      "row": 5,
+      "direction": "left-to-right",
+      "answer": "141"
+    },
+    "C": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "132"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive cells belonging to separate regions in the direction of the arrow.",
+  "source": {
+    "booklet": "PR_202601_IB",
+    "date": "2026-01-16"
+  }
+}

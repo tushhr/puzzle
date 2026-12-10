@@ -1,0 +1,27 @@
+{
+  "slug": "remembered-length-6x6",
+  "name": "Remembered Length 6x6",
+  "variant": "Remembered Length",
+  "size": "6x6",
+  "rules": "Draw a non-intersecting loop through the centers of all cells and define its direction of travel. Each time the loop exits a region containing a number, its visit to the next region must consist of exactly that number of cells.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRdT9swFH3Pr5j87Ic4nx9vhcFeGBsrE5qiqkpLgIq0YWk6UCr47Zx7nZCkCZq2aUprHR8f+15/nLv9uUuKVPr47ECaUuGzTYf/nkm/5rtclVkafZCTXXmXFwBSfjk9lTdJtk2NWPFcc2bEwhKS/0rMXqrpSyyEVDNjX32L9tU8imfPsvrewqCF02iP9jzaCysUUSyOhHSk8MRMCtcnYtIQkCnIPCsgGsEUNJ7tUc/WPV9xT9U9y6Seo3uBHqvnBXqMe1j4RxPflyIpivxxPsV+S63lPNzBAKadcvIWt5fYj6xsbj9ya3LrcnvGmhOEUY4vlYs9WDgtJwBGXMIeeK/mXfBew3ewG0rlI3PmO9jHRfiq1fu13u9g0geNvotx/YGlcWAB2zW2gZ0aY/2wXj+EPuzow1ofdjDNDeu5YRc7wO6b3jKbuTaw1oCTlmqwA0x6HN4VH+Extw63Hh+tTw/JMGLb44esv3/AeM54uWKbZ/PtrrhJlqmI+MFL5ja79SItelSW5w/ZatPXrW43eZGODhGZXt+O6Rd5cX2w+mOSZT1C27dHLVfFMutTZbHq9fn19ph1Ut71iEVSwu7bu9VDf6V0U/YTKJN+isl9chBt3e752RBPwhDLfP0gcEuoGSFVhjCqLmT1SZuwqR2yukBp+BxVU6oMuoqQedjTFuBJC694nNBx7XkT+PzN/zB1LPTBzM808zWKq0spKM4RzyYo1vkv5MrTuI9MF9hNLDrnoUe2u+v8fvdWYvAEJ++na7fpEtTpEhpJl3bxn9MNZ8/6Jsw/Ksu66uoS+XcV77fWfardlhejhgM94jmwo96q+YG9wA+MRAGHXgI7Yiewh44CNTQVyIGvwL1jLVr10F2U1aHBKNTAYxSqazOULUav",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "11"
+    },
+    "B": {
+      "column": 5,
+      "direction": "top-to-bottom",
+      "answer": "21"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the lengths of separate loop segments in the direction of the arrow. Use unit's digit for double digit values. Enter 0 if there are no segments.",
+  "source": {
+    "booklet": "IPC2023IB_round123_v2",
+    "date": "2023-05-27"
+  }
+}

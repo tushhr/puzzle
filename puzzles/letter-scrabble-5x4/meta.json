@@ -1,0 +1,27 @@
+{
+  "slug": "letter-scrabble-5x4",
+  "name": "Letter Scrabble 5x4",
+  "variant": "Letter Scrabble",
+  "size": "5x4",
+  "rules": "Place all the listed words exactly once in the grid going across (left to right) or down (top to bottom). Each word intersects with at least one other word and all words are interconnected. No words of two or more letters can appear anywhere in the grid, except the ones listed. If a letter is given, all instances of it are given. Shaded cells cannot contain any letters.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=nVTvb9o6FP3OX2FZmrRJFiIBQpJvrKVPlQrbK52mKUKVCQaiOTHPMYMGdX/7rm+o8gOmPU0h5ub4+N7jH8f5f3uuBfOZx/o+6zEHnv7AZa7nMWfUx7d3fp4SI0VIHoQxQpN5rPlyKQWZHHm6k4KN92arNPRP7xn7LHksCJeSmK0gMsmNWJGD0quciCOPjXwhKgNGkiFho5MV2agk2xAea5Xn5L0Ua0OMIjrZbM0HojRZqUNG3hu1s/BSGaPSD10y4fEWM0Mu0JWL2OTkkJgt4YZIwXMDlQRRUEaXPJ7BC8pKOTD9cmSssgwGi1WXzNS5U62JOShbPFXAkzj1nMQ8I3y3E1xDspcDZG7M5J17A7OMxQ4mABCUz89L0CX3a8LPeUiSk03yQ2SWbwUlWW44rArWTQxKQ0KXvHNv4Tff8hWsYyykRBGZMgRkGw7FQcibvi5hn+7u2JrLXHQiB7e1v+hE1KGMuvA6dPGzmP1EIFh0TsVjeCqew2jxyoovVehX4Tw80ZFHQx/iGcRuQMOIfqRswKhHF4z2XQtMv0wpFKM+QsgpAajI6KDk1ICBBR7HtUFDKBLR20+PNcxDrDbO8xEY39dII8w1rhT5PSRNppOK5I9amfy2xqDUOL6tRMGUnfAE7be3iY8Y5Vqrw/McTrwB3lv94UUHDLvDwS62T7CcrOhje4ttD9shtg/ImUAZxwfv+ZDSBV3+gDkBrIGNg2EVW04whBgGfcWhN9gOsPUw5cjuX6cT9QP0tsP+8G+PyXyv12BfOCizfbqEgzpTOuWy+p5TODQ0V/I5P1NDPGwMsQxJDUgqtZNJ1uQlmwxMdbXLgmK1ucZfgjFb2Q9gngZQ3moNKE50LJuQ0UnjG3eugaTcbBvAkhu4A/NtsmtmEplpCjC8KZF/561qaTXn1w490g6NVbqjsFPgV8+aMgiLMSv+geNY8y0r/gVXTsNiZk0ZUcp8PDhIciGcVOFX7LfRTQk6PYhnEHtgEwi/Qdg+yMXnMCqeGLWlPmICG9JU/QC5pRT7DWKXMKGI1pak7Mn3K/V9f+aiAca/V9yvFNuwVGyjtmK8qUrF5VY+P/yVXHvUjteUBovXch96//M+LG/C+uXwd17/o3mPZ68pfdVuAF9xHKBXnXXGL8wF+IWNbMFLJwF6xUyAtv0E0KWlALxwFWC/MZbN2vaWVdW2ly114TBbqm6yaNHB6Bc=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "AA"
+    },
+    "B": {
+      "column": 3,
+      "direction": "top-to-bottom",
+      "answer": "IRAM"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the letters that appear, in order. Ignore empty/shaded cells along the way. If there are no letters, enter 0.",
+  "source": {
+    "booklet": "PR_202505_IB",
+    "date": "2025-04-18"
+  }
+}

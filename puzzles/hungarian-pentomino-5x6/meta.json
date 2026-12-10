@@ -1,0 +1,27 @@
+{
+  "slug": "hungarian-pentomino-5x6",
+  "name": "Hungarian Pentomino 5x6",
+  "variant": "Hungarian Pentomino",
+  "size": "5x6",
+  "rules": "Place the given twelve pentomino pieces into the grid so that they do not touch each other, not even diagonally. Pieces may be rotated and reflected. Reading rows from left to right, from top to bottom, every third cell occupied by a piece is marked. Note: The example uses only the L, P and W Pentominoes.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tZRPb5tAEMXvfIpqznPgT0wMNyeNe0nTpnYVRQhZ2CYxCvam/GkiLOezZ2bAwgvkkEOEGD3/GO++ZfeR/yujLMZzdNEZo4kWXY55hrbr0u3JbTbXPCnS2P+Gk7LYqIwE4q/pFB+iNI+NwJJ/m6ERgAUINt0WhG/V7C0AQCs09tUff18t/CA8YPW3leNWzvw91Rt/D44JfgAXgGcILoQIjsfAEUDjIoykw22BazPwTsCYwaQdYywdFlk7toxHQkZHQrNb4uH+6OEcIcoy9bKY0ZoLXkjjxUZYJdkqjRfXNRVDPSqu+pStjQaGFou9drHZoWRyKlZtqXN6g1g5Ur9LNaWOpF5Lz5XUO6mXUs+kutJzzntgGIHjyimor09q2n3aaMhVusjL7CFaxeDL+UBhu3K7jDMNpUo9p8lO70sedyqLBx8xjNePQ/1Lla07o79EaaqB+rxrqH6pGiqyRPst26SRbVRsNLCMCkpHvkme9ZHiXaEbKCLdYvQUdWbbtms+GPAKBqzU9hloZyhiHgfJ86tbrH7w0W2jhtUtJemnX804SHXoeOelySZ51co7ec7qsoaWSfqm0STvSWpnsPrtB9Ucgee5kH+zhK36T15rH/ybnC5pNQGcvI/6SV6u1VPZ9MrxnXxs12ntsqztshqwy6v4YrteeKh3wvzUV+z0a/JFcX1t0qaywcARHsgc0cFsNbwXL+K9IPGE/SwRHYgT0W6iCPVDRbCXK2IfRItH7aaLXXUDxlP1MsZTncaMPlui3gE=",
+  "answer_key": {
+    "A": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "213"
+    },
+    "B": {
+      "column": 6,
+      "direction": "top-to-bottom",
+      "answer": "2111"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit's digit for double digit values.",
+  "source": {
+    "booklet": "IPC2025IBR1R2R3v2",
+    "date": "2025-05-31"
+  }
+}

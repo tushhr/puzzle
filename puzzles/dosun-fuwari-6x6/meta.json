@@ -1,0 +1,27 @@
+{
+  "slug": "dosun-fuwari-6x6",
+  "name": "Dosun-Fuwari 6x6",
+  "variant": "Dosun-Fuwari",
+  "size": "6x6",
+  "rules": "Place one iron ball and one balloon in each region. Iron balls may only be placed directly above the bottom edge of the grid, a black cell, or another iron ball. Balloons may only be placed directly below the top edge of the grid, a black cell, or another balloon.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=pVZdj9o4F77nV1iWeudO40A+7+ZzVWna7e50taoQGiUhDBEh5g1hmcmo/e19jhOHBNjuu10Fgp/Hx+fLPsds/7eLylR4eMa+sITEM7Ym+uta9DHP56zK05DdqO2ueHu320dlxm6fo/UmT8XlrlqqMmT3H94L8SmPkpSpImVZqQoWR3nOomKuGQIKZFawNEqWrEyfMlVcsPdGcsvW0QtE8xcWp2xDquZsnpVpUoGKYvVXyqolFKmqUmuWzp9gaqGppzKbv7GvWcRiLFuxJM1zwqqEeQWJ8uDQBbtqPPmxvTjN1V4rr9Tm3xprY714Y9/gc1ls9yBX6Qt7y+4gpuNfR+UKBku1f5eofLcuSEdaVJAkK4nCsKi2ZFXLkxm2KBF5ni4qeMXK7GlZvSP3AJqsXLBbrUGyBbnTLFJJsttksBUjjcY3smb/WEpvndXKINZiRTEegr4Qv97diUWUb9PRVOoTZM1GUy654Da+ks++8USt44x/m/I43y9B8tnotf49fK0fw+nsq6j/OAz9w/AhfOWOzcOJ4K6lf7wG+YQg8BECts/DKb/igqT4THDHI+LSEBCT4SveX4ywJ3hUIuOPDzizFRfSLHJOJrDsTi+29fsz/BL1WL9v9NvSb0e/77XMLczIiSPkxOWhLZGAiQsA/Q3wAOBFA3yAwIBASAeBaeAgj440AEXpInINXFtIb9wCbyykP2mBPxEycFoQOMK2Wg8wELZsPbDlAEBMGjE5AWgV2HIM0Kq2pQ3QGrWlBGjdsS0LwDjqBzBqQvAQnG+CcxG2Z8J2kBC3SwhS5ZhUkZjbifUBJZE2qZtxOjHYcTs7SKLXJbEPKNeOEaMZOlLNGuTaMyF4yDWdsmbmGHS74A12ATO+mfExE5iZAPsTmP0JkF7LpNca7M9gBom3ujVIvNVp66v2YTTojPY98BCP321JH1B2qHYasQFAdjyTHWyjDMxMgA22WgW21XNHg+5QWDgUVv9QNGtQEH/qsrjW74l+u7pcPCry0Wg6xs52z38YU9N52JULdHB0mGu13qhtVqXUavhW5Y/bdi7UvUportit47QcUGiLmzwrhnLZU6FK3AVnpoiki+GMfKzK+ZH2PTrqgGju3wGVZGWSD6mqzAZYt6kBs46q5YCIowr39XaZbYaacJ0MHaiioYvRCjf7UPch5q8j/sxH1M83HFuHvE+olQdhfSnqX9B3e21f1L+hl38I6wdq5VOOjqy7pBayMbxth2jAOCUkQOx1w0oL448Yu826Lxget+36UzitP9N1IuorrYCGfI0/CXQHkC+Em9sHRC8nzcx2N1erXSur2/2ldrldYvwmU63f44PfNGzcptGx222M5HazoY/3P+ezuTGPvA1mX5vNkP/nVdrcl/3r8Odut38s6ee24FR5tuZAnyk7sGfLq+VPKgz8SS2RwdNyAnumosAeFxWo07oCeVJa4P6mukjrcYGRV8c1RqZOyoxM9SttOhvp0Xc=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "200201"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "112011"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the contents of each cell from left to right/top to bottom. Enter 1 for a cell occupied by a balloon, 2 for a cell occupied by a ball and 0 for a blank or black cell.",
+  "source": {
+    "booklet": "PR_202502_IB",
+    "date": "2025-02-21"
+  }
+}

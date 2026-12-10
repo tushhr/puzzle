@@ -1,0 +1,27 @@
+{
+  "slug": "doppelblock-5x5",
+  "name": "Doppelblock 5x5",
+  "variant": "Doppelblock",
+  "size": "5x5",
+  "rules": "Place a number from 1 to N-2 into some cells so that each row and column contains every number from that range with no repeats, where N is the side length of the grid, and shade the remaining two cells of each row and column. A clue outside the grid indicates the sum of the digits which appear between the two shaded cells in the corresponding row or column.",
+  "tags": [],
+  "short_link": null,
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVRtb9s2EP7uX3Eg0G9sZsmOk+ibm5dhQOp1S4a2EIyAlmmbMEV6FFUnCtLf3uNJmi3bA7YBg6zz6eG9PHx5WPxZCif5CJ/BJe/zCJ94NKI3Gg7p7TfPo/JaJnBjNxupZ9pma7h9FvlGSz4u/cq6BO4//sL5Jy0yCQJMmc+kg4WzOUTgLUzex6AMOoXNJWRS6wJd8CvhQYpsBc5uQZg5ZFaXucE/44UyBchv0r106lGOE2YpYav8CowFJzdS+OJdfA3blXQSJqAKDJRQqLkELc0SA+2CoKVT8xAZuhUrgeMBdTLHfsoswW9tQxATTnA7gzFkupRgS0/l26I4wbnKhJdN6zJvW87VUvkCuSmsJnANhYOZ9FspDY2HlkQFe1BnVeOZdU4WG4t1kVigYV3L4l18g7+xKba4MGv5Au/hDkeJcC7cGmthwk91dJivNB4jQ9l6Nf/qMldOZl5Z09IVDjPP4PZEQnfC1uiXNu4LLLD9/izO+K93d3whdCF7aUQnrD/tpSxinMX4Rmz6nRXl3K5L9p3gq2nvtfo9ea2eknT6xqs/du7lzn1IXtFOklcWD1hCiRFVw7LDAIz2gFEAPjA+5AgjMIgPUoYE7KWcEzDepYwIGOwiLgjAKdQAkomI0tdAKTS84IzW8OkBpeExri17fjSAaXeUHJN9xCnyakD2hmyf7DnZe4q5JfuZ7DXZIdkRxVyERer10sGAFB0e1PM/8cLePJRugRLG3XmgjYGJdbnQu+9r64x0e994rJxkuHGssPqpaPIT2nZOWH16OpC2dqOV6cappbFOnhwKoJwvT8XPrJsfVN8KrTtAfdV1oEy5THch71Tnm3aqg+TCrzrATHi8GIuV2nQr4aJ0CXjRpSjW4qBbvpvzW489sx7LbL5hvTTGG5lHJI2rpBrz6uf6ALca4tVvqI2PSTUJ0kgZHTc8KhQUo3vbuAH+TAEBvW5k0Ed/UitgiO5XdA/PbvUpSatHzkKvD1QguCy335BxzSV8I98Zzille6tSjzQibzqGMz8myu1AS/xyR3ywIx7cmnfwDnk3kwy86z19uv9PpMPxKsrZKcZX07d6S/r/6nravxf+J5k/N7Kz7qTyED4hPkRPiqzBj3SG+JGiQsNjUSF6QleIHkoLoWN1IXgkMMT+RmOh6qHMAqtDpYVWR2ILrfb1lk575P0A",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "12X3X"
+    },
+    "B": {
+      "column": 4,
+      "direction": "top-to-bottom",
+      "answer": "X231X"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow, including given digits. Enter X for empty/shaded cells. Ignore outside clues.",
+  "source": {
+    "booklet": "PR_202402_IB",
+    "date": "2024-02-23"
+  }
+}

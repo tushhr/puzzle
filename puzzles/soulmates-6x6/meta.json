@@ -1,0 +1,27 @@
+{
+  "slug": "soulmates-6x6",
+  "name": "Soulmates 6x6",
+  "variant": "Soulmates",
+  "size": "6x6",
+  "rules": "Place a number into some cells such that for each numbered cell, exactly one other number of the same value is able to be reached by traveling through only empty cells. The value of each number must be equal to the distance of the shortest possible path from it to its partner.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/ycp-0yn-va6",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVTfj+I2EH7PX2FZ6pt1CgEC5I3b7laV9ui1UJ1OEUImGBKdE1Pb2R9Be3/7jSfhSAKV2lMrxGjyefzNjD2fzV8l14JNWMiGU+azAfyG/ogFYQj/Gf795rfKrBQRWapS5twKQ+5feH6Ugs1LmyodkccPvzL2UfJEEE6KMt8KTbLCKmJULkgipDTElElKbMot2StNBIevOlLsMOKn4I6IF55Y+UpUIYiyKbA0ZGoPWwUxHOieuCwFyQzhWykIJNkKoh0fEG1fidX8ScisOMAOrcpDCmxAKfKjfa1LeUdWwFXTAHGrFJKXxjo+AacjHbfLusuM5QX0dq4CeoZTsOSojMlcEUduU7LXKieZdbsyawDTthD6Hfvt4YHtuTTCi5sDXXsxHVBGA/gP6PorNeVOfSnpV4Rna+9U/RGdqk0Ur99Y9efFnV7cZXQCu4hONBjRKKZzykaMhnTN6HDiAGAaID2jI98BoxYw7UWMBw4YtwDkeH8hDWe9iAluaXFMgl6WCRY2vABT3AJdfwcw4jsADQ2wrc/ntsaMcq3V82bpzhzizqVdL8C2B9wcoF3BMbFqiPZntD7aMdpHjLlH+wntHdoR2hBjJu6gPS8OxiiO+hf+uO9ufVnqPagE7n1RD9wjuEu8fbJQOueSwu1To+TGNKERzg5DrJ5SGlldNohU6gjD3g3LDoXS4uaSA8XucCt+q/TOkbcWnrmUHaB+NTpQkulEdiGrs8433lQHgWck7QBbbuGNMWl27DKJwnYLsLxbIv/Ce9nyS89vHn2hHk1UfqRePGSBu4VTNYuqOat+qcf3rEJW/Q7q+hBVCyeumNbDlpfSZomSCrI2GAwPbgzAvb+4n3DdeXeNLnzwF+CHoCJwP4PbH+bqYxRXK0Zd+vdI4FyaqydooS7PfUMDW2gypq1jYkNYaB6OJqHTwBybOC/8w1aA6tyKc+tWnNdvZeC796nupb74DUzwf93IbP1W35z/r17C9vPxP70GL404lb6pT4DPEu2iN7XY4FdyBPxKeC7htfYAvSE/QPsKBOhahABe6RCwv5GiY+2r0VXVF6RLdaVJl6oty3jtofcN",
+  "answer_key": {
+    "A": {
+      "row": 1,
+      "direction": "left-to-right",
+      "answer": "X53XX5"
+    },
+    "B": {
+      "row": 4,
+      "direction": "left-to-right",
+      "answer": "X23X2X"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the digits in the direction of the arrow (Ignore clue cells in Slovak Sums). Enter X for empty/shaded cells. Use unit’s digit for any two-digit numbers. Puzzle Inventor(s)",
+  "source": {
+    "booklet": "PR_202602_IB",
+    "date": "2026-02-14"
+  }
+}

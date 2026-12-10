@@ -1,0 +1,27 @@
+{
+  "slug": "regional-polyominoes-6x6",
+  "name": "Regional Polyominoes 6x6",
+  "variant": "Regional Polyominoes",
+  "size": "6x6",
+  "rules": "Place each shape from the given shape bank exactly once in the grid, such that each region fully contains one shape. Two shapes cannot touch each other, even at a point. Shapes may be rotated and reflected, but not scaled.",
+  "tags": [],
+  "short_link": "http://logicmastersindia.com/s/swz-gdd-np3",
+  "penpa_link": "https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVVdb9s2FH33ryAI7I0IJFm2Jb2lWTIUSLqszlAUgmHQMh0LoURPoppERvLbey8pzZbNbdg62KYPjy7vB8lzVf/R8EqwGYtZOGEe8+Eznnow8djMx6/XfR5yLUVCPovHXJVcknslX1WRl0rU5PqFFzsp2GWjt6pKyO3dR8buJc8EETzbknrLd4JsKlUQvRXkMf8myo5c8fKJiBeeaflKVAkr8tIaVfn6p+CK1A040FuuravKxCebRoJ9pkrN87KGhcL6uyAPz8rCmmS8LJUmWqELs1qB5wq9CswAfHKyU3mpL8jcLin4K1kJUinNtVgTXq4h4kaKDGa4btVogj7rjEuxvmC/3tywDZe1GKWwcbB53mKU0oAy8/Pp4r2dv6eUsmgx2refk327TNLFG2t/P8DoAOfJHsZPyZ6OPZqk9ANlIaNTumB0MkPi8kD4/hiZ2yOTMETm7piZIvOxZ8C5b0J87UPMGOVVpZ6Xczg5TZnfh5o4HtiQAaP22iznPT1x0xj8jA5CdO+gYyc9cTuZYvJn9DiKnHTsto59N+3MJPSc1qEXuGh7Fg7aUQ6cx405lcCMD3AXWDs2489m9Mw4MeOtsbmG8wv8gAV4IuAu8A7Yj30G8z+xH/c4ANzZRICjHoNN1NlEcIljSN34nIAfyBf5WQw2sIvGBvpEBJvR87i7hj9gsxbP3+AQMFwRxP6Bh1zAv42F+BDXA976h3+wx9yg6C+m9Cszhmacmi2ZoXhGo3Q8Nf3Lfn4Ao4TnTbWB/kVBtrRWcll388SoHc4PuLIpVqIaUFKpnczLoV3+WKpKOB8hKdaPLvuVqtYn3p+5lAPC3qIBleVVJoeUrvLB3Oh6wBRcbwfEimto9/U23w09iVIPE9B8mCJ/4ifR4B3Rp/M2oi90RDNV7CgcF4M7iG0xTtpL1v4CjeqocbL2N+iLdwkt1DdBsTViG0UNFY3UeaakgsgdB6pIYRELAF4f4BfzHNGVJX0P8CfAU+iIAL8CPO1y7X2Stg+MYgofjAOENg3rxcyhiBUUmtKjrWJjeFA3a/XUdKZG3JemkHbeFxH9fRHgpC8CoS0C0WkRXZVYhD31JbwM/u8K4sWbPTbvX73Ajt80/62//aPgXzppqsqpTqAdAgXWKcSOP9Mi8Geqw4DnwgPWoT1gT+UH1LkCgTwTIXB/oUP0eipFzOpUjRjqTJAY6liT6WJk0Hc=",
+  "answer_key": {
+    "A": {
+      "row": 3,
+      "direction": "left-to-right",
+      "answer": "114"
+    },
+    "B": {
+      "column": 6,
+      "direction": "top-to-bottom",
+      "answer": "213"
+    }
+  },
+  "answer_key_format": "For each marked row/column, enter the number of consecutive shaded and unshaded cells in the direction of the arrow. Use unit’s digit for double digit values.",
+  "source": {
+    "booklet": "PR_202603_IB",
+    "date": "2026-03-13"
+  }
+}
