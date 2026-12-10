@@ -1,8 +1,8 @@
 {
-  "slug": "pento-loop-5x5",
-  "name": "Pento Loop 5x5",
+  "slug": "pento-loop-7x7",
+  "name": "Pento Loop 7x7",
   "variant": "Pento Loop",
-  "size": "5x5",
+  "size": "7x7",
   "rules": "Shade some pentominoes such that no two pentominoes are orthogonally adjacent. Draw a non-intersecting loop through the centres of all unshaded cells. Given clues must be shaded and indicate the letter associated with the shape of the pentomino they belong to. A question mark can belong to any pentomino shape. Pentominoes may contain any number of clues (including none), and pentomino shapes may be used any number of times.",
   "tags": [],
   "short_link": "http://logicmastersindia.com/s/yhy-r3b-nme",
