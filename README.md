@@ -6,7 +6,7 @@ puzzle and solution as images.
 Useful when you're writing an instruction booklet, teaching a new genre, or just want to see what
 "Choco Banana" or "Remembered Length" actually looks like.
 
-**[Browse the examples →](https://tushhr.github.io/puzzles)** · Looking for sudoku variants?
+**[Browse the examples →](https://tushhr.github.io/puzzle)** · Looking for sudoku variants?
 They have their own page: **[tushhr.github.io/sudoku](https://tushhr.github.io/sudoku)**
 
 ## What you'll find
@@ -88,6 +88,6 @@ into this page so the examples are easier to browse and anyone can add to them.
 ## License
 
 **Puzzles, rules text and images:** free to use, as long as you credit this repository
-(link to https://github.com/tushhr/puzzles).
+(link to https://github.com/tushhr/puzzle).
 
 **Code** (`index.html` and `tools/`): [MIT License](LICENSE).

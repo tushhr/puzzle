@@ -15,7 +15,7 @@ it on the GitHub website.
 
 ## Before you start
 
-- **Search [the page](https://tushhr.github.io/puzzles)** to make sure the genre isn't there yet.
+- **Search [the page](https://tushhr.github.io/puzzle)** to make sure the genre isn't there yet.
   Sudoku variants have their own collection: [tushhr.github.io/sudoku](https://tushhr.github.io/sudoku).
 - **Use a puzzle you're allowed to share**: your own, or one whose author has agreed to it.
   Everything here can be reused by others with credit to this repository (see the [README](README.md#license)),
